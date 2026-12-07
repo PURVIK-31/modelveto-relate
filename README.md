@@ -152,7 +152,7 @@ The Relate CLI is optional; the backend uses the `relate-db` Python package. Set
 anonymous CLI telemetry.
 
 ```bash
-git clone <this repository> && cd <repository>
+git clone https://github.com/PURVIK-31/modelveto-relate.git && cd modelveto-relate
 
 # Backend: API on http://localhost:8000 with the six demo applications loaded
 cd backend
