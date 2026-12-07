@@ -1,0 +1,38 @@
+[project]
+name = "modelveto-backend"
+version = "0.1.0"
+description = "ModelVeto: proof-carrying AI model dependency firewall (backend, Relate-powered)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+# Exact pins: versions verified on 2026-12-06 (see docs/RESEARCH.md). Changes are shared-contract changes.
+dependencies = [
+    "relate-db==1.5.0",
+    "fastapi==0.165.2",
+    "pydantic==2.14.4",
+    "uvicorn==0.55.0",
+    "httpx==0.29.0",
+    "pyyaml==6.0.4",
+    "mcp==2.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra -m 'not network'"
+markers = [
+    "network: test requires live network access to public sources (excluded by default)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"

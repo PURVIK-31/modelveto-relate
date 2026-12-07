@@ -1,0 +1,16 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence (model-coverage scenario 5).
+# The application is invented; every model fact comes from pinned Hugging Face evidence in data/modelveto.rl.
+# Requirements use only constraints the captured evidence can check (task, architecture, parameter budget, format).
+application:
+  id: app:support-server
+  name: Support answer server (illustrative wiring)
+  description: Server-side answer generation with a transformers checkpoint (no format restriction), at most 7.5B parameters.
+  synthetic: true
+slots:
+  - name: answer
+    model:
+      repo_id: allenai/Llama-3.1-Tulu-3-8B-SFT
+      revision: 'f2a0b46b0cfda21003c6141b1ff837b7e165524d'
+    requirements:
+      task: text-generation
+      max_params: 7500000000

@@ -1,0 +1,23 @@
+# Render Blueprint for the ModelVeto API preview (docs/DEPLOYMENT.md). Free instance type; nothing is
+# created until the owner connects the repository in the Render dashboard and applies this Blueprint.
+# Render sets PORT=10000; the image binds 0.0.0.0:$PORT. The API refuses to start without MODELVETO_CORS_ORIGINS.
+services:
+  - type: web
+    name: modelveto-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: 'off'   # replaces the deprecated autoDeploy field; deploy manually from the dashboard
+    envVars:
+      - key: MODELVETO_PUBLIC
+        value: "1"
+      - key: MODELVETO_WORKING_COPY
+        value: "1"
+      - key: MODELVETO_MANIFESTS
+        value: data/manifests/demo-local-assistant.yaml,data/manifests/edge-summarizer.yaml,data/manifests/workstation-copilot.yaml,data/manifests/research-notebook.yaml,data/manifests/support-server.yaml,data/manifests/visual-qa.yaml
+      - key: MODELVETO_CORS_ORIGINS
+        value: https://modelveto.vercel.app   # required in public mode: exact frontend origin(s), comma separated
+      - key: MODELVETO_TRUSTED_PROXY_HOPS
+        value: "3"    # measured on Render 2026-12-06: Render appends client, Cloudflare edge, internal LB (DEPLOYMENT.md)

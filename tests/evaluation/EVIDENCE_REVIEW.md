@@ -1,0 +1,27 @@
+# Evidence integrity review
+
+Reviewed against `main@ca4d67a` and Codex's acquisition changes. This is a source review and regression check, separate from the pending product benchmark.
+
+## Certificate verifier
+
+- Existing tests exercise evidence-byte modification, missing evidence referenced by a bundle, and removal of a claim or an ancestor when the corresponding evidence remains. The offline verifier recomputes evidence and manifest hashes and re-evaluates the supplied policy and closure. [Existing tests](../../backend/tests/certificates/test_certificates.py)
+- The bundle's hashes establish internal consistency. They are not tied to independently fetched source contents, a signed source manifest or a trusted producer identity. Whole-source omission remains outside the offline guarantee when the corresponding claims and ancestors are also absent. This is documented in the verifier. Source hashes or an independently trusted reproducible acquisition manifest would be needed for an omission check beyond the bundle. [Verifier scope](../../backend/app/certificates/verify.py#L1)
+- A license or ancestry claim should be bound to the matching subject, eligible source, accepted status and value. On `ca4d67a`, the forward check in `_check_closure` compares field and value but leaves subject and status out. Claude's `f4890a5` preview re-derives expected claim IDs using MV-007, which improves the evidence binding. It still compares IDs without comparing the full derivable claim payload. Check canonical claim content or replace it with the derived values before recomputation. Foundation claims should also bind the asserted source to the evidence kind and status. These are source-level findings pending coordinator verification. [Baseline claim back-references](../../backend/app/certificates/verify.py#L218)
+- Validate the nested manifest containers before reading their fields, and convert malformed shapes into a structured failure. The current verifier uses several unchecked `.get()` calls before type validation. It stats files before reading and has per-file limits, but an aggregate byte cap and a bounded regular-file read would better constrain a mutable or large bundle. [File reads and manifest checks](../../backend/app/certificates/verify.py#L53)
+
+## Acquisition
+
+- Checked exact origins, scheme and paths across redirects, plus pinned revision claims in API data and explicit `X-Repo-Commit` headers when returned. Metadata reads stop at the approved path allowlist. GGUF reads require an identity-encoded 206 response whose offset, extent, total length and body agree. New regression tests cover mismatched reported revisions and cumulative redirect-hop budgets. [Hub tests](../../backend/tests/test_hub_ingestion.py) · [GGUF tests](../../tools/gguf-reader/test/header.test.mjs)
+- Added acquisition-wide Hub request/body caps. Exhausted 429 retries stop new Hub traffic for the run. HTTP counters include body chunks already delivered to a reader at cutoff. Node's parser expands tokenizer data in memory within the input cap, and the outer subprocess watchdog guards elapsed time. Consider a dedicated child memory ceiling and per-run GGUF budgets before exposing concurrent ingestion remotely. Current feasibility GGUF queries run serially and use a fixed selected list.
+- Hub metadata redirects to canonical renamed repositories are deliberately refused by the same-path check. This can leave real parent links unresolved. Any future alias resolution needs a revision-preserving identity check and visible gap handling.
+
+## MV-007 preview interfaces
+
+- The preview accepted the current card license and ancestry fields. Its relation map accepts unprefixed model-card `base_model_relation` and prefixed Hub API `cardData.base_model_relation`. Ingestion now also emits prefixed `cardData.base_model_relation` from pinned model cards. Accept that source-and-field pair so a relation survives when only the pinned card supplies it.
+- The preview corpus loader caps a snapshot at 300 models. The expanded file has 565 pins. Use bounded batches or an explicitly higher loader limit before promising that all 565 are in a real graph. The first smoke slice uses eleven revisions.
+
+## Integrated independent checks · `59507fe`
+
+- Six normalization cases covered an exact allowed alias, a Unicode confusable, an overlong license value, a WITH exception, a grouped expression and a generic license label. The exact alias passed an otherwise supported synthetic root. The other five stayed UNKNOWN even when the root had accepted evidence. [Independent tests](../../backend/tests/realdata/test_independent_integrity.py)
+- Exported a certificate from the real public pack. Changed evidence bytes returned TAMPERED, and a missing listed source returned MISSING_EVIDENCE. Native replay refused both before creating a store. Integrated regressions separately cover omission with retained declaring evidence and replay of a synthetic simulation. In the real MCP pilot, simulation restored the original state and a second project audit returned the original BLOCK.
+- A malformed decision container raised `AttributeError` instead of producing structured TAMPERED. An expected-failure test records this behavior pending Claude's fix. The source-review findings about full claim payload binding, foundation source/status validation, and complete original-input omission still apply to the integrated code at this baseline. Changes to certificate acceptance belong to the coordinator.

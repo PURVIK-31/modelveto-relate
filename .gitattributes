@@ -1,0 +1,9 @@
+# Force LF everywhere: policy files, evidence and certificate bundles are hashed byte-for-byte,
+# so line endings must not change between checkouts, worktrees or operating systems.
+* text=auto eol=lf
+*.rl binary
+*.gguf binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.parquet binary

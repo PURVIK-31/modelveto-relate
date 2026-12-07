@@ -1,0 +1,25 @@
+name: publisher-documented-origin
+version: 1
+description: >-
+  Same license allowlist, traversal bounds and slot enforcement as strict-permissive. A foundation root may be
+  evidenced by an organization attestation OR by publisher documentation that declares the publisher pretrained the
+  exact root revision, when the document is bound to that revision (a file of the repository at the root commit, or a
+  versioned external document cited by that pinned card) and no source contradicts it. Publisher documentation is
+  publisher-declared evidence, not an independent guarantee of training provenance. Policy decision support, not
+  legal advice.
+license_normalization: default-v1
+rules:
+  - key: license-allowlist
+    kind: license_allowlist
+    allow: [apache-2.0, mit, bsd-3-clause]
+    deny: []
+  - key: ancestry-complete
+    kind: ancestry_completeness
+    accepted_foundation_sources: [org_attestation, publisher_documentation]
+    accepted_publisher_assertions: [pretraining_declared]
+  - key: traversal-bounds
+    kind: traversal_limits
+    max_depth: 12
+    max_nodes: 500
+  - key: slot-fit
+    kind: slot_requirements

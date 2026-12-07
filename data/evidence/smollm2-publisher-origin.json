@@ -1,0 +1,40 @@
+{
+  "type": "publisher-training-documentation",
+  "publisher": "HuggingFaceTB / Hugging Face Smol Models Research",
+  "paper": {
+    "id": "arXiv:2502.02737v1",
+    "title": "SmolLM2: When Smol Goes Big — Data-Centric Training of a Small Language Model",
+    "attribution": "Loubna Ben Allal et al.",
+    "url": "https://arxiv.org/html/2502.02737v1#S6",
+    "hash_scope": "complete HTTP 200 HTML response without the fragment",
+    "sha256": "5e02bd224ac721e08cc2380f6a9296da6ebceb79fffc5e4576466b13addbf756",
+    "bytes": 280310,
+    "license": "CC-BY-4.0",
+    "summary": "Section 6 describes distinct 135M and 360M base training runs using one-stage pretraining, mixtures built from filtered web, code and mathematical data, and subsequent SFT and DPO. It links both base cards."
+  },
+  "roots": [
+    {
+      "repo_id": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "source_id": "HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2:README.md",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/README.md",
+      "sha256": "d1ba68cae64a89b6b434b11526e6e2271ee5ffd2c914ec35ed515f9d84c6085c",
+      "bytes": 6340,
+      "retrieved_at": "2026-12-06T10:35:27.983117+00:00",
+      "pretraining_tokens_reported": 2000000000000,
+      "checkpoint_initialization": "unspecified in reviewed size-specific sources"
+    },
+    {
+      "repo_id": "HuggingFaceTB/SmolLM2-360M",
+      "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+      "source_id": "HuggingFaceTB/SmolLM2-360M@f8027fd0eaeea54caa13c31d31b9fdc459c38b49:README.md",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/README.md",
+      "sha256": "631f842e4a02262e07fc522ede86c816114541319dea53dbf86bac4539a24ac9",
+      "bytes": 6623,
+      "retrieved_at": "2026-12-06T10:35:29.188174+00:00",
+      "pretraining_tokens_reported": 4000000000000,
+      "checkpoint_initialization": "unspecified in reviewed size-specific sources"
+    }
+  ],
+  "policy_status": "publisher documentation captured for review; no accepted foundation claim under strict-permissive@1"
+}

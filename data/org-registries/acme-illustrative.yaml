@@ -1,0 +1,70 @@
+# ILLUSTRATIVE ORGANIZATION REGISTRY — fictional organization, fictional approvals. NOT REAL EVIDENCE.
+#
+# Shows how an organization would configure `strict-permissive`-style evaluation by recording its OWN reviewed
+# decisions about which exact model revisions it accepts as foundation-model roots (POLICY_SPEC §4.3,
+# `org_attestation`). An organizational approval is a governance decision ("we accept this root for our use"), not
+# factual provenance evidence: it does not prove how or from what a model was trained.
+#
+# Isolation (D-035): this file is NOT part of the canonical evidence snapshot or data/modelveto.rl. It is applied only
+# inside a native Relate rollback-only transaction while `policy:acme-illustrative-strict@1` (which names this registry)
+# is evaluated. The genuine `strict-permissive` and `publisher-documented-origin` policies never see it, and the engine
+# accepts these registry-tagged attestations only under a policy that names this registry. Every verdict produced with
+# it says ILLUSTRATIVE in its reason messages, evidence records, certificates and the UI.
+format: mv-org-registry/1
+registry_id: acme-illustrative
+illustrative: true
+organization: ACME Corp (fictional organization; illustrative example only)
+effective_date: "2026-12-06"
+notice: >-
+  ILLUSTRATIVE ONLY. ACME Corp and every approval below are invented to demonstrate the organization-attestation
+  workflow. Results that depend on this registry are not genuine independent attestations and must not be used for
+  real deployment decisions.
+authority: >-
+  In a real deployment the organization's AI governance / model-risk committee (for example the CISO or Chief Risk
+  Officer as accountable owner, with legal and ML-platform reviewers) authorizes each entry after reviewing the
+  publisher's documentation and the organization's own requirements, records who approved it and when, and keeps the
+  registry under change control (signed commits, two-person review). ModelVeto never creates or edits entries.
+entries:
+  - subject: hf:Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: Reviewed the publisher model card (base model, pretraining stage) and the Apache-2.0 license file; accepted for internal assistants.
+    publisher_evidence_considered:
+      - https://huggingface.co/Qwen/Qwen2.5-0.5B/resolve/060db6499f32faf8b98477b0a26969ef7d8b9987/README.md
+  - subject: hf:Qwen/Qwen2.5-1.5B@8faed761d45a263340a0528343f099c05c9a4323
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: Same review as Qwen2.5-0.5B; accepted for internal assistants.
+    publisher_evidence_considered:
+      - https://huggingface.co/Qwen/Qwen2.5-1.5B/resolve/8faed761d45a263340a0528343f099c05c9a4323/README.md
+  - subject: hf:HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: Publisher card and technical report state the pretraining token budget and data mixture; accepted for on-device use.
+    publisher_evidence_considered:
+      - https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/README.md
+      - https://arxiv.org/html/2502.02737v1
+  - subject: hf:HuggingFaceTB/SmolLM2-360M@f8027fd0eaeea54caa13c31d31b9fdc459c38b49
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: As SmolLM2-135M.
+    publisher_evidence_considered:
+      - https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/README.md
+  - subject: hf:HuggingFaceTB/SmolLM2-1.7B@effd688a12921b4cc83e3312b6feb579f70f9c71
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: As SmolLM2-135M (11T-token pretraining stated by the publisher).
+    publisher_evidence_considered:
+      - https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/resolve/effd688a12921b4cc83e3312b6feb579f70f9c71/README.md
+  - subject: hf:microsoft/Phi-3.5-mini-instruct@2fe192450127e6a83f7441aef6e3ca586c338b77
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: Instruct-only release reviewed as a unit (publisher pretraining and post-training); MIT license.
+    publisher_evidence_considered:
+      - https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/2fe192450127e6a83f7441aef6e3ca586c338b77/README.md
+  - subject: hf:allenai/OLMo-2-0425-1B@a1847dff35000b4271fa70afc5db10fd29fedbdf
+    decision: accepted_foundation_root
+    approved_by_role: AI Governance Committee (fictional)
+    rationale: Fully open model (data mixture and training recipe published); Apache-2.0.
+    publisher_evidence_considered:
+      - https://huggingface.co/allenai/OLMo-2-0425-1B/resolve/a1847dff35000b4271fa70afc5db10fd29fedbdf/README.md

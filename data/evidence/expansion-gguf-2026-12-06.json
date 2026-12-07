@@ -1,0 +1,565 @@
+{
+  "artifacts": [
+    {
+      "cache_hit": false,
+      "id": "mradermacher/Glistening-Gem-31B-v2.2-GGUF",
+      "path": "Glistening-Gem-31B-v2.2.Q4_K_M.gguf",
+      "result": {
+        "base_models": [],
+        "bytes_transferred": 16000000,
+        "elapsed_ms": 19608,
+        "error": "Range exceeds the remaining byte budget",
+        "general": {},
+        "keys_present": [],
+        "kv_count": null,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 16,
+        "schema": "mv-gguf-header/1",
+        "status": "byte_cap_exceeded",
+        "tensor_count": null,
+        "url": "https://huggingface.co/mradermacher/Glistening-Gem-31B-v2.2-GGUF/resolve/397f644d5391f4c3db8f7b62e8b3226558ddcde1/Glistening-Gem-31B-v2.2.Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:12:00.492704+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+      "path": "Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "Meta Llama 3.1 8B",
+            "organization": "Meta Llama",
+            "repo_url": "https://huggingface.co/meta-llama/Meta-Llama-3.1-8B"
+          }
+        ],
+        "bytes_transferred": 10000000,
+        "elapsed_ms": 8569,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.base_model.count": 1,
+          "general.basename": "Hermes-3-Llama-3.1",
+          "general.file_type": 15,
+          "general.license": "llama3",
+          "general.name": "Hermes 3 Llama 3.1 8B",
+          "general.quantization_version": 2,
+          "general.size_label": "8B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 38,
+        "parameter_count": 8030261312,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 10,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 292,
+        "url": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/223c8e24dec0f863b6abe4c89bf20f6941b805e2/Hermes-3-Llama-3.1-8B-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:12:09.219841+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "path": "Qwen2.5-7B-Instruct-abliterated-v2.Q4_K_M.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "Qwen2.5 7B Instruct",
+            "organization": "Qwen",
+            "repo_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+          }
+        ],
+        "bytes_transferred": 8000000,
+        "elapsed_ms": 3098,
+        "error": null,
+        "general": {
+          "general.architecture": "qwen2",
+          "general.base_model.count": 1,
+          "general.basename": "Qwen2.5",
+          "general.file_type": 15,
+          "general.finetune": "Instruct-abliterated",
+          "general.license": "apache-2.0",
+          "general.license.link": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2/blob/main/LICENSE",
+          "general.name": "Qwen2.5 7B Instruct Abliterated v2",
+          "general.quantization_version": 2,
+          "general.size_label": "7B",
+          "general.source.url": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.finetune",
+          "general.license",
+          "general.license.link",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.source.url",
+          "general.type"
+        ],
+        "kv_count": 42,
+        "parameter_count": 7615616512,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 8,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 339,
+        "url": "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/547a4a51bed92fbf03d9ccadb88820d3eac3aef4/Qwen2.5-7B-Instruct-abliterated-v2.Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:12:12.485372+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "unsloth/gemma-4-E2B-it-GGUF",
+      "path": "gemma-4-E2B-it-Q4_K_M.gguf",
+      "result": {
+        "base_models": [],
+        "bytes_transferred": 16000000,
+        "elapsed_ms": 13058,
+        "error": "Range exceeds the remaining byte budget",
+        "general": {},
+        "keys_present": [],
+        "kv_count": null,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 16,
+        "schema": "mv-gguf-header/1",
+        "status": "byte_cap_exceeded",
+        "tensor_count": null,
+        "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:12:25.716026+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "tiiuae/Falcon3-1B-Instruct-GGUF",
+      "path": "Falcon3-1B-Instruct-q4_k_m.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "Falcon3 1B Base",
+            "organization": "Tiiuae",
+            "repo_url": "https://huggingface.co/tiiuae/Falcon3-1B-Base"
+          }
+        ],
+        "bytes_transferred": 6000000,
+        "elapsed_ms": 6573,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.base_model.count": 1,
+          "general.basename": "Falcon3",
+          "general.file_type": 15,
+          "general.finetune": "Instruct",
+          "general.license": "other",
+          "general.license.link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+          "general.license.name": "falcon-llm-license",
+          "general.name": "Falcon3 1B Instruct",
+          "general.quantization_version": 2,
+          "general.size_label": "1B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.finetune",
+          "general.license",
+          "general.license.link",
+          "general.license.name",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 38,
+        "parameter_count": 1669408768,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 6,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 165,
+        "url": "https://huggingface.co/tiiuae/Falcon3-1B-Instruct-GGUF/resolve/fc404df7cfbd32eaefbcbeb2079aba684e894d39/Falcon3-1B-Instruct-q4_k_m.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:12:32.458549+00:00"
+    }
+  ],
+  "cycles": [],
+  "discovery": [],
+  "finished": "2026-12-06T10:12:32.479744+00:00",
+  "gaps": {
+    "NousResearch/Hermes-3-Llama-3.1-8B": "depth_limit",
+    "google/gemma-4-E2B-it": "depth_limit",
+    "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2": "depth_limit",
+    "sophosympatheia/Glistening-Gem-31B-v2.2": "depth_limit",
+    "tiiuae/Falcon3-1B-Instruct": "depth_limit"
+  },
+  "metrics": {
+    "gguf_body_bytes": 56000000,
+    "gguf_requests": 56,
+    "hub_body_bytes": 112012,
+    "hub_cache_hits": 0,
+    "hub_requests": 17
+  },
+  "models": [
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "pipeline_tag": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "sophosympatheia/Glistening-Gem-31B-v2.2",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "sophosympatheia/Glistening-Gem-31B-v2.2"
+      ],
+      "hub_tags": [
+        "base_model:sophosympatheia/Glistening-Gem-31B-v2.2",
+        "base_model:quantized:sophosympatheia/Glistening-Gem-31B-v2.2",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/mradermacher/Glistening-Gem-31B-v2.2-GGUF/revision/397f644d5391f4c3db8f7b62e8b3226558ddcde1",
+      "id": "mradermacher/Glistening-Gem-31B-v2.2-GGUF",
+      "pinned_claims": {
+        "base_model": "sophosympatheia/Glistening-Gem-31B-v2.2",
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": null,
+      "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+      "sha": "397f644d5391f4c3db8f7b62e8b3226558ddcde1",
+      "sources": {
+        "https://huggingface.co/mradermacher/Glistening-Gem-31B-v2.2-GGUF/resolve/397f644d5391f4c3db8f7b62e8b3226558ddcde1/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/mradermacher/Glistening-Gem-31B-v2.2-GGUF/resolve/397f644d5391f4c3db8f7b62e8b3226558ddcde1/README.md": {
+          "bytes_read": 4210,
+          "retrieved_at": "2026-12-06T10:11:40.727778+00:00",
+          "sha256": "030b9bb3c89f631f590e44111656ea3300fbe39d99aee491fab5371e4f64b8f7"
+        },
+        "https://huggingface.co/mradermacher/Glistening-Gem-31B-v2.2-GGUF/resolve/397f644d5391f4c3db8f7b62e8b3226558ddcde1/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/mradermacher/Glistening-Gem-31B-v2.2-GGUF/resolve/397f644d5391f4c3db8f7b62e8b3226558ddcde1/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "pipeline_tag": "ok",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "NousResearch/Hermes-3-Llama-3.1-8B",
+        "license": "llama3"
+      },
+      "hub_parents": [
+        "NousResearch/Hermes-3-Llama-3.1-8B"
+      ],
+      "hub_tags": [
+        "base_model:NousResearch/Hermes-3-Llama-3.1-8B",
+        "base_model:quantized:NousResearch/Hermes-3-Llama-3.1-8B",
+        "license:llama3"
+      ],
+      "hub_url": "https://huggingface.co/api/models/bartowski/Hermes-3-Llama-3.1-8B-GGUF/revision/223c8e24dec0f863b6abe4c89bf20f6941b805e2",
+      "id": "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+      "pinned_claims": {
+        "base_model": "NousResearch/Hermes-3-Llama-3.1-8B",
+        "license": "llama3",
+        "pipeline_tag": "text-generation"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:11:39.952714+00:00",
+      "sha": "223c8e24dec0f863b6abe4c89bf20f6941b805e2",
+      "sources": {
+        "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/223c8e24dec0f863b6abe4c89bf20f6941b805e2/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.952714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/223c8e24dec0f863b6abe4c89bf20f6941b805e2/README.md": {
+          "bytes_read": 9243,
+          "retrieved_at": "2026-12-06T10:11:40.728780+00:00",
+          "sha256": "ec8f33f5d2d13bbc523db2033391541d3a0bb460f35617e53b6f43bdfd7dba71"
+        },
+        "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/223c8e24dec0f863b6abe4c89bf20f6941b805e2/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.952714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/223c8e24dec0f863b6abe4c89bf20f6941b805e2/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.952714+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "ok",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "pipeline_tag": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2"
+      ],
+      "hub_tags": [
+        "base_model:huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "base_model:quantized:huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/revision/547a4a51bed92fbf03d9ccadb88820d3eac3aef4",
+      "id": "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+      "pinned_claims": {
+        "base_model": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "license": "apache-2.0",
+        "license_link": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2/blob/main/LICENSE"
+      },
+      "pipeline_tag": null,
+      "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+      "sha": "547a4a51bed92fbf03d9ccadb88820d3eac3aef4",
+      "sources": {
+        "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/547a4a51bed92fbf03d9ccadb88820d3eac3aef4/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/547a4a51bed92fbf03d9ccadb88820d3eac3aef4/README.md": {
+          "bytes_read": 4404,
+          "retrieved_at": "2026-12-06T10:11:40.728780+00:00",
+          "sha256": "c94aa2655f2001501a29a80180f38e9c6568badb001d227d9a24bf615657cc94"
+        },
+        "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/547a4a51bed92fbf03d9ccadb88820d3eac3aef4/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF/resolve/547a4a51bed92fbf03d9ccadb88820d3eac3aef4/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "missing",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "pipeline_tag": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "tiiuae/Falcon3-1B-Instruct"
+        ]
+      },
+      "hub_parents": [
+        "tiiuae/Falcon3-1B-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:tiiuae/Falcon3-1B-Instruct",
+        "base_model:quantized:tiiuae/Falcon3-1B-Instruct"
+      ],
+      "hub_url": "https://huggingface.co/api/models/tiiuae/Falcon3-1B-Instruct-GGUF/revision/fc404df7cfbd32eaefbcbeb2079aba684e894d39",
+      "id": "tiiuae/Falcon3-1B-Instruct-GGUF",
+      "pinned_claims": {},
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+      "sha": "fc404df7cfbd32eaefbcbeb2079aba684e894d39",
+      "sources": {
+        "https://huggingface.co/tiiuae/Falcon3-1B-Instruct-GGUF/resolve/fc404df7cfbd32eaefbcbeb2079aba684e894d39/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/tiiuae/Falcon3-1B-Instruct-GGUF/resolve/fc404df7cfbd32eaefbcbeb2079aba684e894d39/README.md": {
+          "bytes_read": 4154,
+          "retrieved_at": "2026-12-06T10:11:40.728780+00:00",
+          "sha256": "25a1f6808d011f54df7691beb86fd92ec201efa3e424a06beed81fbac2cd2b46"
+        },
+        "https://huggingface.co/tiiuae/Falcon3-1B-Instruct-GGUF/resolve/fc404df7cfbd32eaefbcbeb2079aba684e894d39/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/tiiuae/Falcon3-1B-Instruct-GGUF/resolve/fc404df7cfbd32eaefbcbeb2079aba684e894d39/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:39.953714+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "ok",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "pipeline_tag": "ok",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "google/gemma-4-E2B-it",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "google/gemma-4-E2B-it"
+      ],
+      "hub_tags": [
+        "base_model:google/gemma-4-E2B-it",
+        "base_model:quantized:google/gemma-4-E2B-it",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/unsloth/gemma-4-E2B-it-GGUF/revision/0314792d7f1f7e229411f620751375812bb9faf2",
+      "id": "unsloth/gemma-4-E2B-it-GGUF",
+      "pinned_claims": {
+        "base_model": "google/gemma-4-E2B-it",
+        "license": "apache-2.0",
+        "license_link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+        "pipeline_tag": "image-text-to-text"
+      },
+      "pipeline_tag": "image-text-to-text",
+      "retrieved_at": "2026-12-06T10:11:40.318866+00:00",
+      "sha": "0314792d7f1f7e229411f620751375812bb9faf2",
+      "sources": {
+        "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:40.318866+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/README.md": {
+          "bytes_read": 28500,
+          "retrieved_at": "2026-12-06T10:11:41.455802+00:00",
+          "sha256": "173b08337366fc43e08da282611a99cd569302b5459035037532a6e961e1fe63"
+        },
+        "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:11:40.318866+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/config.json": {
+          "bytes_read": 5041,
+          "retrieved_at": "2026-12-06T10:11:41.932491+00:00",
+          "sha256": "29be9cc15736f1b60a6e36425802454f76eee8f257b21596bae4ec01e4348818"
+        }
+      }
+    }
+  ],
+  "sample": "real",
+  "seeds": [
+    "mradermacher/Glistening-Gem-31B-v2.2-GGUF",
+    "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+    "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+    "tiiuae/Falcon3-1B-Instruct-GGUF",
+    "unsloth/gemma-4-E2B-it-GGUF"
+  ],
+  "started": "2026-12-06T10:11:39.882223+00:00"
+}

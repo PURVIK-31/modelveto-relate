@@ -1,0 +1,119 @@
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource-variable/manrope/wght.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Ink neutral ramp (light) */
+  --color-ink: #111827;
+  --color-ink-2: #4b5565;
+  --color-ink-3: #667085;
+  --color-line: rgb(17 24 39 / 0.08);
+  --color-line-strong: rgb(17 24 39 / 0.14);
+  --color-raised: #f5f7fa;
+
+  /* One accent: sky. #0ea5e9 for lines and fills, #0369a1 when it is text. */
+  --color-sky: #0ea5e9;
+  --color-sky-ink: #0369a1;
+  --color-sky-soft: #eaf6fd;
+
+  /* Semantic verdicts, toned */
+  --color-block: #b42318;
+  --color-block-soft: #fef3f2;
+  --color-unknown: #a15c07;
+  --color-unknown-soft: #fffaeb;
+  --color-pass: #067647;
+  --color-pass-soft: #ecfdf3;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: light;
+  --mv-paper: #faf8f5;
+  --mv-ink: #252321;
+  --mv-copper: #984723;
+  --mv-display: "Manrope Variable", var(--font-sans);
+}
+
+html,
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
+
+::selection {
+  background: #bae6fd;
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sky);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(17 24 39 / 0.18) transparent;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Verdict cascade: the one authored motion, played when a simulation flips the verdict. */
+@keyframes mv-flip-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.cascade > span {
+  display: inline-block;
+  animation: mv-flip-in 420ms var(--ease-out) both;
+}
+
+@keyframes mv-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.stage-enter {
+  animation: mv-rise 360ms var(--ease-out) both;
+}
+
+/* Reveal each step of the traced path in order. */
+.trace > li {
+  animation: mv-rise 420ms var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cascade > span,
+  .trace > li,
+  .stage-enter {
+    animation: none;
+  }
+}

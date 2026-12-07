@@ -1,0 +1,47 @@
+# Graphify development-graph exclusions (gitignore syntax; verified for graphifyy 0.9.127:
+# .gitignore is read first, .graphifyignore last, and it can only exclude MORE).
+# Graphify is a dev aid only; it is NOT the ModelVeto application graph.
+
+# Secrets / env
+.env
+.env.*
+*.pem
+*.key
+*.auth-token
+
+# VCS and agent tool internals
+.git/
+.claude/
+.agents/
+.codex/
+
+# Dependencies and environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Data: raw caches, evidence snapshots, model artifacts, Relate stores
+data/cache/
+data/raw/
+data/evidence/
+data/certificates/
+*.rl
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# Build and generated output
+dist/
+build/
+frontend/dist/
+graphify-out/
+coverage/
+htmlcov/
+
+# Logs and historical handoffs (large, low structural value)
+*.log
+collaboration/logs/
+collaboration/handoffs/

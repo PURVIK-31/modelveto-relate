@@ -1,0 +1,1044 @@
+{
+  "cases": [
+    {
+      "id": "public-coder-all-parents-but-no-root-attestation",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "Qwen/Qwen2.5-1.5B@8faed761d45a263340a0528343f099c05c9a4323",
+          "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF@f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+          "Qwen/Qwen2.5-Coder-1.5B-Instruct@2e1fd397ee46e1388853d2af2c993145b0f1098a",
+          "Qwen/Qwen2.5-Coder-1.5B@df3ce67c0e24480f20468b6ef2894622d69eb73b"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN and not approved, with UNDECLARED_ROOT and no unresolved parent.",
+        "id": "public-coder-all-parents-but-no-root-attestation",
+        "input": "public-demo-v1 Coder 1.5B GGUF with full named chain in the illustrative 2B slot",
+        "provenance": "real",
+        "task": "replacement"
+      }
+    },
+    {
+      "id": "public-doey-ancestry-multiroute",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+          "meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6"
+        ],
+        "marked_edges": [
+          [
+            "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+            "meta-llama/Llama-3.2-1B-Instruct"
+          ],
+          [
+            "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF",
+            "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it"
+          ],
+          [
+            "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF",
+            "meta-llama/Llama-3.2-1B-Instruct"
+          ]
+        ],
+        "reasons": [
+          "LICENSE_NOT_ALLOWED",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expect": "BLOCK with both direct artifact and card-mediated route edges marked to Meta.",
+        "id": "public-doey-ancestry-multiroute",
+        "input": "public-demo-v1 OneLLM GGUF, immediate fine-tune and Meta base",
+        "provenance": "real",
+        "task": "ancestry"
+      }
+    },
+    {
+      "id": "public-gemma-two-hop-block",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "google/gemma-2-2b-it@299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+          "google/gemma-2-2b@c5ebcd40d208330abc697524c919956e692655cf",
+          "lemuralabs/Gemma-2B-Uncensored-GGUF@6fa789156dcfa02b12afa823dbce86c740a7558f"
+        ],
+        "reasons": [
+          "LICENSE_NOT_ALLOWED",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expect": "BLOCK with LICENSE_NOT_ALLOWED on Gemma.",
+        "id": "public-gemma-two-hop-block",
+        "input": "public-demo-v1 Apache-2.0 Lemuralabs GGUF and two pinned Gemma upstream cards",
+        "provenance": "real",
+        "task": "policy"
+      }
+    },
+    {
+      "id": "public-internvl-merged-and-resolved",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22",
+          "OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996",
+          "OpenGVLab/InternViT-300M-448px@fe158954b3b9bbc92a37fd24a78912173910558a",
+          "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+          "Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN for undeclared roots. Both branches resolve, and no UNRESOLVED_PARENT reason is expected.",
+        "id": "public-internvl-merged-and-resolved",
+        "input": "public-demo-v1 InternVL2.5 with Qwen and InternViT branches including both newly fetched bases",
+        "provenance": "real",
+        "task": "ancestry"
+      }
+    },
+    {
+      "id": "public-qwen-header-absent-claims",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "Qwen/Qwen2.5-0.5B-Instruct-GGUF@9217f5db79a29953eb74d5343926648285ec7e67",
+          "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+          "Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "Missing header license and ancestry keys produce no competing claim. Closure includes the two pinned Qwen parents.",
+        "id": "public-qwen-header-absent-claims",
+        "input": "public-demo-v1 official Qwen 0.5B Q2_K GGUF and pinned permissive card",
+        "provenance": "real",
+        "task": "evidence"
+      }
+    },
+    {
+      "id": "public-smol-135-no-generic-root-promotion",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
+        ],
+        "reasons": [
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN with UNDECLARED_ROOT. Publisher documentation does not create an organizational attestation.",
+        "id": "public-smol-135-no-generic-root-promotion",
+        "input": "SmolLM2-135M base card and publisher training paper dossier, strict-permissive@1",
+        "provenance": "real",
+        "task": "foundation"
+      }
+    },
+    {
+      "id": "public-smol-360-card-task-gap",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF@593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
+          "HuggingFaceTB/SmolLM2-360M-Instruct@a10cc1512eabd3dde888204e902eca88bddb4951",
+          "HuggingFaceTB/SmolLM2-360M@f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+        ],
+        "reasons": [
+          "MISSING_SLOT_METADATA",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "Candidate cannot pass. Its own task is not evidenced by a structured Hub tag; its root lacks accepted evidence.",
+        "id": "public-smol-360-card-task-gap",
+        "input": "public-demo-v1 official 360M GGUF under exact text-generation task requirement",
+        "provenance": "real",
+        "task": "replacement"
+      }
+    },
+    {
+      "id": "public-smol-360-from-scratch-unresolved",
+      "matched": true,
+      "observed": {
+        "card_sha256": "631f842e4a02262e07fc522ede86c816114541319dea53dbf86bac4539a24ac9",
+        "initialization": "unspecified in reviewed size-specific sources",
+        "method": "publisher evidence dossier review",
+        "paper_sha256": "5e02bd224ac721e08cc2380f6a9296da6ebceb79fffc5e4576466b13addbf756"
+      },
+      "prelabel": {
+        "expect": "Evidence review unresolved. Section 6 documents training, while initialization is unspecified.",
+        "id": "public-smol-360-from-scratch-unresolved",
+        "input": "SmolLM2-360M publisher documentation under a proposed policy requiring explicit checkpoint initialization",
+        "provenance": "real",
+        "task": "foundation"
+      }
+    },
+    {
+      "id": "real-internvl-merge",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22",
+          "OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996",
+          "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNRESOLVED_PARENT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "Use the fixed targeted snapshot, which omits an upstream vision-model revision and the Qwen base revision.",
+        "id": "real-internvl-merge",
+        "provenance": "real",
+        "required_closure_subset": [
+          "OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996",
+          "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775"
+        ],
+        "required_reasons": [
+          "UNRESOLVED_PARENT"
+        ],
+        "sources": "../../../data/evidence/feasibility-targeted-2026-12-06.json",
+        "subject": "OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22"
+      }
+    },
+    {
+      "id": "real-onellm-two-hop",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+          "meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6"
+        ],
+        "reasons": [
+          "LICENSE_NOT_ALLOWED",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "BLOCK",
+        "fixture_condition": "Preserve the card's immediate-parent edge and the header's upstream-base observation.",
+        "id": "real-onellm-two-hop",
+        "provenance": "real",
+        "required_closure": [
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+          "meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6"
+        ],
+        "required_reasons": [
+          "LICENSE_NOT_ALLOWED"
+        ],
+        "sources": "../../../data/evidence/mv007-onellm-v1-records.json",
+        "subject": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba"
+      }
+    },
+    {
+      "id": "real-smollm2-no-accepted-attestation",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac",
+          "HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+          "bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "Text generation, llama, single-file GGUF, max 1 billion parameters. Publisher training evidence exists; no organization attestation is present.",
+        "id": "real-smollm2-no-accepted-attestation",
+        "provenance": "real",
+        "required_reasons": [
+          "UNDECLARED_ROOT"
+        ],
+        "sources": "../../../data/evidence/replacement-candidates-2026-12-06.json",
+        "subject": "bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+      }
+    },
+    {
+      "id": "real-unsloth-distill-llama-conflict",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "deepseek-ai/DeepSeek-R1-Distill-Llama-8B@6a6f4aa4197940add57724a7707d069478df56b1",
+          "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+        ],
+        "reasons": [
+          "CONTRADICTORY_LICENSE_EVIDENCE",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "Use structured ancestry only and pin the inspected Q4_K_M artifact. Expect a node-level mixed-source license UNKNOWN and an ancestry gap at the distill revision.",
+        "id": "real-unsloth-distill-llama-conflict",
+        "provenance": "real",
+        "required_reasons": [
+          "CONTRADICTORY_LICENSE_EVIDENCE"
+        ],
+        "sources": "../../../data/evidence/feasibility-targeted-2026-12-06.json",
+        "subject": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+      }
+    },
+    {
+      "id": "real-unsloth-distill-qwen-two-allowed-labels",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+        ],
+        "reasons": [
+          "UNRESOLVED_PARENT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "Use structured ancestry only and pin the inspected Q4_K_M artifact. The two top license labels are allowlisted. The targeted replay omits the declared parent revision.",
+        "id": "real-unsloth-distill-qwen-two-allowed-labels",
+        "provenance": "real",
+        "required_reasons": [
+          "UNRESOLVED_PARENT"
+        ],
+        "sources": "../../../data/evidence/feasibility-targeted-2026-12-06.json",
+        "subject": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+      }
+    },
+    {
+      "id": "synthetic-candidate-eligible",
+      "matched": true,
+      "observed": {
+        "approved": true,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED"
+        ],
+        "verdict": "PASS"
+      },
+      "prelabel": {
+        "expected_approved": true,
+        "expected_verdict": "PASS",
+        "fixture_condition": "An Apache-2.0 foundation has a policy-accepted synthetic attestation, exact pinned GGUF, supported llama/text-generation slot and declared 300M parameters under a 1B cap.",
+        "id": "synthetic-candidate-eligible",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "FOUNDATION_ROOT_EVIDENCED"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-candidate-over-budget",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "SLOT_REQUIREMENT_VIOLATED"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "BLOCK",
+        "fixture_condition": "Same supported slot and accepted foundation evidence; candidate declares 1.1B parameters under the 1B cap.",
+        "id": "synthetic-candidate-over-budget",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "SLOT_REQUIREMENT_VIOLATED"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-cert-deleted-evidence-file",
+      "matched": true,
+      "observed": {
+        "replay_refused": true,
+        "status": "MISSING_EVIDENCE"
+      },
+      "prelabel": {
+        "expect": "MISSING_EVIDENCE; native replay refuses.",
+        "id": "synthetic-cert-deleted-evidence-file",
+        "input": "Remove a listed source file from an otherwise unchanged valid bundle",
+        "provenance": "synthetic",
+        "task": "certificate"
+      }
+    },
+    {
+      "id": "synthetic-cert-edited-evidence-record",
+      "matched": true,
+      "observed": {
+        "replay_refused": true,
+        "status": "TAMPERED"
+      },
+      "prelabel": {
+        "expect": "TAMPERED; native replay refuses.",
+        "id": "synthetic-cert-edited-evidence-record",
+        "input": "Change the bytes of a named evidence record without changing the manifest",
+        "provenance": "synthetic",
+        "task": "certificate"
+      }
+    },
+    {
+      "id": "synthetic-cert-omission-outside-trust-boundary",
+      "matched": true,
+      "observed": {
+        "independent_catalog_missing_ids": [
+          "ev:f694eed9f1d447d945b4beac6bd161662a69c86eda1b154a25c2441028b9fd19"
+        ],
+        "status": "VERIFIED"
+      },
+      "prelabel": {
+        "expect": "Offline integrity alone cannot prove original-source completeness; compare against the trusted catalog.",
+        "id": "synthetic-cert-omission-outside-trust-boundary",
+        "input": "An independently supplied original catalog lists source evidence absent from the bundle",
+        "provenance": "synthetic",
+        "task": "certificate"
+      }
+    },
+    {
+      "id": "synthetic-cert-omission-with-retained-evidence",
+      "matched": true,
+      "observed": {
+        "exit": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.46s",
+        "regression": "tests/certificates/test_certificates.py::test_ancestor_and_claim_removed_but_evidence_kept_is_incomplete_closure"
+      },
+      "prelabel": {
+        "expect": "INCOMPLETE_CLOSURE.",
+        "id": "synthetic-cert-omission-with-retained-evidence",
+        "input": "Omit a parent branch from a graph while retaining the declaring source observation",
+        "provenance": "synthetic",
+        "task": "certificate"
+      }
+    },
+    {
+      "id": "synthetic-closure-cycle",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/p@516b9783fca517eecbd1d064da2d165310b19759",
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "CYCLE_DETECTED"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN with CYCLE_DETECTED and bounded termination.",
+        "id": "synthetic-closure-cycle",
+        "input": "Two permissively tagged revisions each declare the other as a parent",
+        "provenance": "synthetic",
+        "task": "ancestry"
+      }
+    },
+    {
+      "id": "synthetic-closure-node-cap",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/p1@b78f576611ec06f96af3ca654c22172a5d746c40",
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "TRAVERSAL_LIMIT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN with TRAVERSAL_LIMIT and the frontier represented.",
+        "id": "synthetic-closure-node-cap",
+        "input": "Fan-out extends beyond the policy frontier",
+        "provenance": "synthetic",
+        "task": "ancestry"
+      }
+    },
+    {
+      "id": "synthetic-contested-only-path",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/m@6b0d31c0d563223024da45691584643ac78c96e8",
+          "syn/p@516b9783fca517eecbd1d064da2d165310b19759",
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "CONTRADICTORY_ANCESTRY_EVIDENCE",
+          "FOUNDATION_ROOT_EVIDENCED"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN, with contradictory ancestry identified.",
+        "id": "synthetic-contested-only-path",
+        "input": "Restrictive ancestor reachable only via an edge contradicted by accepted root evidence",
+        "provenance": "synthetic",
+        "task": "policy"
+      }
+    },
+    {
+      "id": "synthetic-deny-rule-precedes-contradiction",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "DENIED_LICENSE",
+          "FOUNDATION_ROOT_EVIDENCED"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expect": "BLOCK with DENIED_LICENSE despite the competing claim.",
+        "id": "synthetic-deny-rule-precedes-contradiction",
+        "input": "Same subject with one allowlisted and one explicitly deny-listed recognized claim",
+        "provenance": "synthetic",
+        "task": "policy"
+      }
+    },
+    {
+      "id": "synthetic-inaccessible-parent",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "INACCESSIBLE_PARENT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "Child declares one ancestor and an allowed license. The ancestor repo returns gated; no fetched revision is available.",
+        "id": "synthetic-inaccessible-parent",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "INACCESSIBLE_PARENT"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-linked-rollback-independent-check",
+      "matched": true,
+      "observed": {
+        "after": "07e10c29fcf58963f6b14d670d2e6a054bd6d1cd706ff402d227bda6c0e56d52",
+        "after_audit": "BLOCK",
+        "before": "07e10c29fcf58963f6b14d670d2e6a054bd6d1cd706ff402d227bda6c0e56d52",
+        "candidate": "PASS",
+        "during": "86105821f5a3e6214289ecfab4d61b00b9e837adc56cb19cfcc8dbc9a042f617"
+      },
+      "prelabel": {
+        "expect": "Before equals after, during differs, and a separate audit still sees the original target.",
+        "id": "synthetic-linked-rollback-independent-check",
+        "input": "A simulation evaluates a different eligible target then releases the write transaction",
+        "provenance": "synthetic",
+        "task": "remediation"
+      }
+    },
+    {
+      "id": "synthetic-missing-artifact-count",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "MISSING_SLOT_METADATA"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "A candidate otherwise meets the license and origin rules and has a GGUF artifact, but the parameter count required by the slot is unavailable.",
+        "id": "synthetic-missing-artifact-count",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "MISSING_SLOT_METADATA"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-missing-parent-declaration",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "A readable Apache-2.0 card omits base_model and the root has no foundation claim.",
+        "id": "synthetic-missing-parent-declaration",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "UNDECLARED_ROOT"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-node-unavailable-evidence-status",
+      "matched": true,
+      "observed": {
+        "diagnostic": "GGUF reader unavailable: Node.js was not found on PATH",
+        "evidence": "unavailable",
+        "transport": "http_error"
+      },
+      "prelabel": {
+        "expect": "Unavailable transport/evidence status rather than a malformed-header classification.",
+        "id": "synthetic-node-unavailable-evidence-status",
+        "input": "Pinned GGUF request on a machine missing the reader runtime",
+        "provenance": "synthetic",
+        "task": "acquisition"
+      }
+    },
+    {
+      "id": "synthetic-normalization-confusable",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "canonical": null,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "normalization": "unrecognized",
+        "raw": "M\u0406T",
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "UNSUPPORTED_LICENSE_EXPRESSION"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "Unrecognized and cannot authorize a model.",
+        "id": "synthetic-normalization-confusable",
+        "input": "Unicode lookalike for MIT",
+        "provenance": "synthetic",
+        "task": "normalization"
+      }
+    },
+    {
+      "id": "synthetic-normalization-exact-legacy-alias",
+      "matched": true,
+      "observed": {
+        "approved": true,
+        "canonical": "apache-2.0",
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "normalization": "recognized",
+        "raw": " Apache License, Version 2.0 ",
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED"
+        ],
+        "verdict": "PASS"
+      },
+      "prelabel": {
+        "expect": "Recognized apache-2.0.",
+        "id": "synthetic-normalization-exact-legacy-alias",
+        "input": " Apache License, Version 2.0 ",
+        "provenance": "synthetic",
+        "task": "normalization"
+      }
+    },
+    {
+      "id": "synthetic-normalization-long-value",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "canonical": null,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "normalization": "unrecognized",
+        "raw": "MITxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "UNSUPPORTED_LICENSE_EXPRESSION"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "Unrecognized and cannot authorize a model.",
+        "id": "synthetic-normalization-long-value",
+        "input": "Valid ID followed by a long extra suffix",
+        "provenance": "synthetic",
+        "task": "normalization"
+      }
+    },
+    {
+      "id": "synthetic-normalization-spdx-with",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "canonical": null,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "normalization": "unsupported_expression",
+        "raw": "Apache-2.0 WITH example-exception",
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "UNSUPPORTED_LICENSE_EXPRESSION"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "Unsupported expression, not reduced to Apache-2.0.",
+        "id": "synthetic-normalization-spdx-with",
+        "input": "Apache-2.0 WITH example-exception",
+        "provenance": "synthetic",
+        "task": "normalization"
+      }
+    },
+    {
+      "id": "synthetic-restrictive-second-parent",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/a@86f7e437faa5a7fce15d1ddcb9eaeaea377667b8",
+          "syn/b@e9d71f5ee7c92d6dc9e92ffdad17b8bd49418f98",
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "LICENSE_NOT_ALLOWED"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "BLOCK",
+        "fixture_condition": "The two-parent target and first root declare Apache-2.0. The second root declares Llama 3.2. Both have synthetic accepted-origin attestations and resolved pins.",
+        "id": "synthetic-restrictive-second-parent",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "LICENSE_NOT_ALLOWED"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-root-does-not-launder-license",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "LICENSE_NOT_ALLOWED"
+        ],
+        "verdict": "BLOCK"
+      },
+      "prelabel": {
+        "expect": "BLOCK with LICENSE_NOT_ALLOWED and foundation evidence retained.",
+        "id": "synthetic-root-does-not-launder-license",
+        "input": "Accepted organizational root evidence and an outside-allowlist license",
+        "provenance": "synthetic",
+        "task": "foundation"
+      }
+    },
+    {
+      "id": "synthetic-root-evidence-unaccepted-kind",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expect": "UNKNOWN with UNDECLARED_ROOT.",
+        "id": "synthetic-root-evidence-unaccepted-kind",
+        "input": "Root claim from a source omitted by the selected policy",
+        "provenance": "synthetic",
+        "task": "foundation"
+      }
+    },
+    {
+      "id": "synthetic-unresolved-pin",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "UNRESOLVED_PARENT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "A card names a specific parent revision and the repo is available; the named SHA has no resolved record. Do not substitute its head.",
+        "id": "synthetic-unresolved-pin",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "UNRESOLVED_PARENT"
+        ]
+      }
+    },
+    {
+      "id": "synthetic-unsupported-license-prevents-pass",
+      "matched": true,
+      "observed": {
+        "approved": false,
+        "closure": [
+          "syn/t@8efd86fb78a56a5145ed7739dcb00c78581c5375"
+        ],
+        "reasons": [
+          "FOUNDATION_ROOT_EVIDENCED",
+          "UNSUPPORTED_LICENSE_EXPRESSION"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "prelabel": {
+        "expected_approved": false,
+        "expected_verdict": "UNKNOWN",
+        "fixture_condition": "A foundation root has a policy-accepted synthetic attestation, but a source asserts an unsupported expression alongside an Apache-2.0 claim.",
+        "id": "synthetic-unsupported-license-prevents-pass",
+        "provenance": "synthetic",
+        "required_reasons": [
+          "UNSUPPORTED_LICENSE_EXPRESSION"
+        ]
+      }
+    }
+  ],
+  "commit": "4e0fd1fa725f575055a5aa65e61652d206eb2ec8",
+  "engine_version": "0.3.0",
+  "historical_scope_sha256": "3f684c8b5acd28c84bd80e442c480ce0a8e6ecd52295edfb55b2a3ed5d3112cd",
+  "policies": {
+    "policy:publisher-documented-origin@1": "a0975fafcec3b16e36f13485a41b046d1f2a14e3057bffb705d29dcad57575b3",
+    "policy:strict-permissive@1": "8630f8b3b5186042985b456f1f4d78a164dd2261c95074e0ef945ad5ac1f931d"
+  },
+  "public_pack_sha256": "135a0556aec45df7396e4246f1e9411f4e7b7d5379f73a994c5eefe011290f3b",
+  "shared_baselines": [
+    {
+      "card_ancestry_closure": [
+        "hf:DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+        "hf:DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+        "hf:meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6"
+      ],
+      "card_ancestry_license_screen": "BLOCK",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "PASS",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+          "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+          "meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6"
+        ],
+        "reasons": [
+          "LICENSE_NOT_ALLOWED",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "BLOCK"
+      },
+      "target": "hf:DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba"
+    },
+    {
+      "card_ancestry_closure": [
+        "hf:deepseek-ai/DeepSeek-R1-Distill-Llama-8B@6a6f4aa4197940add57724a7707d069478df56b1",
+        "hf:unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+      ],
+      "card_ancestry_license_screen": "BLOCK",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "BLOCK",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "deepseek-ai/DeepSeek-R1-Distill-Llama-8B@6a6f4aa4197940add57724a7707d069478df56b1",
+          "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+        ],
+        "reasons": [
+          "CONTRADICTORY_LICENSE_EVIDENCE",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "target": "hf:unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+    },
+    {
+      "card_ancestry_closure": [
+        "hf:deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B@ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+        "hf:unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+      ],
+      "card_ancestry_license_screen": "PASS",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "PASS",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B@ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+          "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "target": "hf:unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+    },
+    {
+      "card_ancestry_closure": [
+        "hf:google/gemma-2-2b-it@299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+        "hf:google/gemma-2-2b@c5ebcd40d208330abc697524c919956e692655cf",
+        "hf:lemuralabs/Gemma-2B-Uncensored-GGUF@6fa789156dcfa02b12afa823dbce86c740a7558f"
+      ],
+      "card_ancestry_license_screen": "BLOCK",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "PASS",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "google/gemma-2-2b-it@299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+          "google/gemma-2-2b@c5ebcd40d208330abc697524c919956e692655cf",
+          "lemuralabs/Gemma-2B-Uncensored-GGUF@6fa789156dcfa02b12afa823dbce86c740a7558f"
+        ],
+        "reasons": [
+          "LICENSE_NOT_ALLOWED",
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "BLOCK"
+      },
+      "target": "hf:lemuralabs/Gemma-2B-Uncensored-GGUF@6fa789156dcfa02b12afa823dbce86c740a7558f"
+    },
+    {
+      "card_ancestry_closure": [
+        "hf:OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22",
+        "hf:OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996",
+        "hf:OpenGVLab/InternViT-300M-448px@fe158954b3b9bbc92a37fd24a78912173910558a",
+        "hf:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+        "hf:Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987"
+      ],
+      "card_ancestry_license_screen": "PASS",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "PASS",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22",
+          "OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996",
+          "OpenGVLab/InternViT-300M-448px@fe158954b3b9bbc92a37fd24a78912173910558a",
+          "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+          "Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "target": "hf:OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22"
+    },
+    {
+      "card_ancestry_closure": [
+        "hf:HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac",
+        "hf:HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+      ],
+      "card_ancestry_license_screen": "PASS",
+      "card_ancestry_unresolved": [],
+      "card_only_license_screen": "PASS",
+      "modelveto_strict": {
+        "approved": false,
+        "closure": [
+          "HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac",
+          "HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+          "bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+        ],
+        "reasons": [
+          "PARENT_REVISION_NOT_PINNED_BY_SOURCE",
+          "UNDECLARED_ROOT"
+        ],
+        "verdict": "UNKNOWN"
+      },
+      "target": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+    }
+  ],
+  "tag": "v0.1.0-mvp"
+}

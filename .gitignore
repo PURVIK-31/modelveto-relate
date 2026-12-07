@@ -1,0 +1,83 @@
+# --- Secrets and local environment (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.auth-token
+*.rl.auth-token
+.auth-token
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.coverage
+htmlcov/
+dist/
+build/
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+tools/gguf-reader/dist/
+*.tsbuildinfo
+.vite/
+playwright-report/
+test-results/
+
+# --- Relate stores ---
+# The canonical application store data/modelveto.rl IS committed once it is generated
+# from real ingestion (see collaboration/DECISIONS.md D-020). Everything else is local.
+*.rl
+!data/modelveto.rl
+.tmp/
+tmp/
+scratch/
+*.rl.lock
+.relate.writer
+
+# --- Raw crawler caches and model artifacts (never commit weights) ---
+data/cache/
+data/raw/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# --- Graphify: commit only canonical GRAPH_REPORT.md and graph.json ---
+graphify-out/cache/
+graphify-out/memory/
+graphify-out/reflections/
+graphify-out/wiki/
+graphify-out/obsidian/
+graphify-out/*.html
+graphify-out/.graphify_*
+graphify-out/manifest*.json
+
+# --- Logs ---
+*.log
+collaboration/logs/*.raw.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Personal agent files (keep private instructions out of the shared repo) ---
+CLAUDE.local.md
+AGENTS.local.md
+.claude/settings.local.json
+
+# Graphify development cache (local only)
+graphify-out/

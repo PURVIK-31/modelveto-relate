@@ -1,0 +1,3723 @@
+{
+ "artifacts": [
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "path": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 3044,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.file_type": 15,
+     "general.finetune": "qwen2.5-1.5b-instruct",
+     "general.name": "qwen2.5-1.5b-instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "1.8B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 26,
+    "parameter_count": 1777088000,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 339,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:02.805809+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+   "path": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "Qwen2.5 1.5B",
+      "organization": "Qwen",
+      "repo_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B"
+     }
+    ],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4313,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.base_model.count": 1,
+     "general.basename": "Qwen2.5",
+     "general.file_type": 15,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/LICENSE",
+     "general.name": "Qwen2.5 1.5B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "1.5B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.license.link",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 38,
+    "parameter_count": 1543714304,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 338,
+    "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:07.237826+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+   "path": "qwen2.5-7b-instruct-q2_k.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4530,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.file_type": 10,
+     "general.finetune": "qwen2.5-7b-instruct",
+     "general.name": "qwen2.5-7b-instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "7.6B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 26,
+    "parameter_count": 7615616512,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 339,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q2_k.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:11.882682+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+   "path": "qwen2.5-3b-instruct-q4_k_m.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 3024,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.file_type": 15,
+     "general.finetune": "qwen2.5-3b-instruct",
+     "general.name": "qwen2.5-3b-instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "3.4B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 26,
+    "parameter_count": 3397103616,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 435,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:15.015113+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen3-0.6B-GGUF",
+   "path": "Qwen3-0.6B-Q8_0.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 2967,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen3",
+     "general.basename": "Qwen3",
+     "general.file_type": 7,
+     "general.finetune": "Instruct",
+     "general.name": "Qwen3 0.6B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "0.6B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 28,
+    "parameter_count": 596049920,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 310,
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:18.096911+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen3-1.7B-GGUF",
+   "path": "Qwen3-1.7B-Q8_0.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4123,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen3",
+     "general.basename": "Qwen3",
+     "general.file_type": 7,
+     "general.finetune": "Instruct",
+     "general.name": "Qwen3 1.7B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "1.7B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 28,
+    "parameter_count": 1720574976,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 310,
+    "url": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/90862c4b9d2787eaed51d12237eafdfe7c5f6077/Qwen3-1.7B-Q8_0.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:22.332778+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen3-4B-GGUF",
+   "path": "Qwen3-4B-Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 3014,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen3",
+     "general.basename": "Qwen3",
+     "general.file_type": 15,
+     "general.finetune": "Instruct-awq",
+     "general.name": "Qwen3 4B Instruct Awq",
+     "general.quantization_version": 2,
+     "general.size_label": "4B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 28,
+    "parameter_count": 4022468096,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 398,
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:25.474147+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "Qwen/Qwen3-8B-GGUF",
+   "path": "Qwen3-8B-Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 3019,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen3",
+     "general.basename": "Qwen3",
+     "general.file_type": 15,
+     "general.finetune": "awq-compatible-Instruct",
+     "general.name": "Qwen3 8B Awq Compatible Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "8B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 28,
+    "parameter_count": 8190735360,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 399,
+    "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/7c41481f57cb95916b40956ab2f0b139b296d974/Qwen3-8B-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:28.608867+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "microsoft/Phi-3-mini-4k-instruct-gguf",
+   "path": "Phi-3-mini-4k-instruct-fp16.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 2000000,
+    "elapsed_ms": 1560,
+    "error": null,
+    "general": {
+     "general.architecture": "phi3",
+     "general.file_type": 1,
+     "general.name": "Phi3"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.name"
+    ],
+    "kv_count": 23,
+    "parameter_count": 3821079552,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 2,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 195,
+    "url": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf/resolve/a64113399c2f6b8ad3e11c394733a2ddadaa7f33/Phi-3-mini-4k-instruct-fp16.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:30.282288+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/Phi-3.5-mini-instruct-GGUF",
+   "path": "Phi-3.5-mini-instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 2000000,
+    "elapsed_ms": 1389,
+    "error": null,
+    "general": {
+     "general.architecture": "phi3",
+     "general.basename": "Phi-3.5",
+     "general.file_type": 15,
+     "general.finetune": "instruct",
+     "general.license": "mit",
+     "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+     "general.name": "Phi 3.5 Mini Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "mini",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.license.link",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 40,
+    "parameter_count": 3821079648,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 2,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 197,
+    "url": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:31.782298+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "TheBloke/phi-2-GGUF",
+   "path": "phi-2.Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 4000000,
+    "elapsed_ms": 2486,
+    "error": null,
+    "general": {
+     "general.architecture": "phi2",
+     "general.file_type": 15,
+     "general.name": "Phi2",
+     "general.quantization_version": 2
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.name",
+     "general.quantization_version"
+    ],
+    "kv_count": 20,
+    "parameter_count": 2779683840,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 4,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 325,
+    "url": "https://huggingface.co/TheBloke/phi-2-GGUF/resolve/5a454d977c6438bb9fb2df233c8ca70f21c87420/phi-2.Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:34.374935+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "TheBloke/Mistral-7B-v0.1-GGUF",
+   "path": "mistral-7b-v0.1.Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 2000000,
+    "elapsed_ms": 2016,
+    "error": null,
+    "general": {
+     "general.architecture": "llama",
+     "general.file_type": 15,
+     "general.name": "mistralai_mistral-7b-v0.1",
+     "general.quantization_version": 2
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.name",
+     "general.quantization_version"
+    ],
+    "kv_count": 20,
+    "parameter_count": 7241732096,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 2,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 291,
+    "url": "https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF/resolve/d4ae605152c8de0d6570cf624c083fa57dd0d551/mistral-7b-v0.1.Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:36.510285+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
+   "path": "mistral-7b-instruct-v0.2.Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 2000000,
+    "elapsed_ms": 1374,
+    "error": null,
+    "general": {
+     "general.architecture": "llama",
+     "general.file_type": 15,
+     "general.name": "mistralai_mistral-7b-instruct-v0.2",
+     "general.quantization_version": 2
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.file_type",
+     "general.name",
+     "general.quantization_version"
+    ],
+    "kv_count": 24,
+    "parameter_count": 7241732096,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 2,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 291,
+    "url": "https://huggingface.co/TheBloke/Mistral-7B-Instruct-v0.2-GGUF/resolve/3a6fbf4a41a1d52e415a4958cde6856d34b2db93/mistral-7b-instruct-v0.2.Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:37.999039+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+   "path": "smollm2-1.7b-instruct-q4_k_m.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 4000000,
+    "elapsed_ms": 2328,
+    "error": null,
+    "general": {
+     "general.architecture": "llama",
+     "general.basename": "smollm2",
+     "general.file_type": 15,
+     "general.finetune": "8k-mix7-ep2",
+     "general.license": "apache-2.0",
+     "general.name": "Smollm2 1.7B 8k Mix7 Ep2 v2",
+     "general.quantization_version": 2,
+     "general.size_label": "1.7B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 34,
+    "parameter_count": 1711376384,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 4,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 218,
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF/resolve/2d4a76a30b4af41ecd395c35725ac11688d4cfe4/smollm2-1.7b-instruct-q4_k_m.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:40.430513+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+   "path": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 4000000,
+    "elapsed_ms": 2312,
+    "error": null,
+    "general": {
+     "general.architecture": "llama",
+     "general.basename": "smollm2",
+     "general.file_type": 15,
+     "general.finetune": "8k-mix7-ep2",
+     "general.license": "apache-2.0",
+     "general.name": "Smollm2 1.7B 8k Mix7 Ep2 v2",
+     "general.quantization_version": 2,
+     "general.size_label": "1.7B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 38,
+    "parameter_count": 1711376384,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 4,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 218,
+    "url": "https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF/resolve/1f03464768bfcc0319fc50da8ff5fb20b6417ba2/SmolLM2-1.7B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:42.861468+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/SmolLM2-360M-Instruct-GGUF",
+   "path": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [],
+    "bytes_transferred": 4000000,
+    "elapsed_ms": 1736,
+    "error": null,
+    "general": {
+     "general.architecture": "llama",
+     "general.basename": "smollm2",
+     "general.file_type": 15,
+     "general.finetune": "8k-lc100k-mix1-ep2",
+     "general.license": "apache-2.0",
+     "general.name": "Smollm2 360M 8k Lc100K Mix1 Ep2",
+     "general.quantization_version": 2,
+     "general.size_label": "360M",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 37,
+    "parameter_count": 361821120,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 4,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 290,
+    "url": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:44.714003+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "allenai/OLMo-2-0425-1B-Instruct-GGUF",
+   "path": "OLMo-2-0425-1B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "OLMo 2 0425 1B RLVR1",
+      "organization": "Allenai",
+      "repo_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-RLVR1"
+     }
+    ],
+    "bytes_transferred": 6000000,
+    "elapsed_ms": 3730,
+    "error": null,
+    "general": {
+     "general.architecture": "olmo2",
+     "general.base_model.count": 1,
+     "general.basename": "OLMo-2-0425",
+     "general.file_type": 15,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.name": "OLMo 2 0425 1B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "1B",
+     "general.source.repo_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-Instruct",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.source.repo_url",
+     "general.type"
+    ],
+    "kv_count": 42,
+    "parameter_count": 1484916736,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 6,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 179,
+    "url": "https://huggingface.co/allenai/OLMo-2-0425-1B-Instruct-GGUF/resolve/62f8c199538474c3e33ed5d7e0580abd66686a27/OLMo-2-0425-1B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:48.552129+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+   "path": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "OLMo 2 1124 7B DPO",
+      "organization": "Allenai",
+      "repo_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO"
+     }
+    ],
+    "bytes_transferred": 6000000,
+    "elapsed_ms": 3921,
+    "error": null,
+    "general": {
+     "general.architecture": "olmo2",
+     "general.base_model.count": 1,
+     "general.basename": "OLMo-2-1124",
+     "general.file_type": 15,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.name": "OLMo 2 1124 7B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "7B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 42,
+    "parameter_count": 7298617344,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 6,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 355,
+    "url": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/resolve/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:52.586038+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+   "path": "Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "Qwen2.5 0.5B",
+      "organization": "Qwen",
+      "repo_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B"
+     }
+    ],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4266,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.base_model.count": 1,
+     "general.basename": "Qwen2.5",
+     "general.file_type": 15,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE",
+     "general.name": "Qwen2.5 0.5B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "0.5B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.license.link",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 38,
+    "parameter_count": 494032768,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 290,
+    "url": "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF/resolve/41ba88dbac95fed2528c92514c131d73eb5a174b/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:50:56.962864+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "lmstudio-community/Qwen2.5-0.5B-Instruct-GGUF",
+   "path": "Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "Qwen2.5 0.5B",
+      "organization": "Qwen",
+      "repo_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B"
+     }
+    ],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4325,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.base_model.count": 1,
+     "general.basename": "Qwen2.5",
+     "general.file_type": 15,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE",
+     "general.name": "Qwen2.5 0.5B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "0.5B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.license.link",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 34,
+    "parameter_count": 494032768,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 290,
+    "url": "https://huggingface.co/lmstudio-community/Qwen2.5-0.5B-Instruct-GGUF/resolve/3b32d0bf1ac136098d417677c7d757360f1ceb6b/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:51:01.391769+00:00"
+  },
+  {
+   "cache_hit": false,
+   "id": "legraphista/Qwen2.5-Coder-1.5B-Instruct-IMat-GGUF",
+   "path": "Qwen2.5-Coder-1.5B-Instruct.BF16.gguf",
+   "result": {
+    "base_models": [
+     {
+      "index": 0,
+      "name": "Qwen2.5 Coder 1.5B",
+      "organization": "Qwen",
+      "repo_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B"
+     }
+    ],
+    "bytes_transferred": 8000000,
+    "elapsed_ms": 4817,
+    "error": null,
+    "general": {
+     "general.architecture": "qwen2",
+     "general.base_model.count": 1,
+     "general.basename": "Qwen2.5-Coder",
+     "general.file_type": 32,
+     "general.finetune": "Instruct",
+     "general.license": "apache-2.0",
+     "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/main/LICENSE",
+     "general.name": "Qwen2.5 Coder 1.5B Instruct",
+     "general.quantization_version": 2,
+     "general.size_label": "1.5B",
+     "general.type": "model"
+    },
+    "keys_present": [
+     "general.architecture",
+     "general.base_model.0.name",
+     "general.base_model.0.organization",
+     "general.base_model.0.repo_url",
+     "general.base_model.count",
+     "general.basename",
+     "general.file_type",
+     "general.finetune",
+     "general.license",
+     "general.license.link",
+     "general.name",
+     "general.quantization_version",
+     "general.size_label",
+     "general.type"
+    ],
+    "kv_count": 34,
+    "parameter_count": 1543714304,
+    "parser": "@huggingface/gguf",
+    "parser_version": "0.4.6",
+    "requests": 8,
+    "schema": "mv-gguf-header/1",
+    "status": "ok",
+    "tensor_count": 338,
+    "url": "https://huggingface.co/legraphista/Qwen2.5-Coder-1.5B-Instruct-IMat-GGUF/resolve/3df48e5fa4436cf4dedf8bced506dda183e43ba1/Qwen2.5-Coder-1.5B-Instruct.BF16.gguf"
+   },
+   "retrieved_at": "2026-12-06T15:51:06.334578+00:00"
+  }
+ ],
+ "cycles": [],
+ "discovery": [],
+ "finished": "2026-12-06T15:51:06.336082+00:00",
+ "gaps": {
+  "allenai/OLMo2-7B-1124": "redirect_refused"
+ },
+ "metrics": {
+  "gguf_body_bytes": 124000000,
+  "gguf_requests": 124,
+  "hub_body_bytes": 1272083,
+  "hub_cache_hits": 0,
+  "hub_requests": 361
+ },
+ "models": [
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-1.5B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:50.622865+00:00",
+   "sha": "91cad51170dc346986eccefdc2dd33a9da36ead9"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-1.5B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+   "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:50.622865+00:00",
+   "sha": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-7B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-7B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-7B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct-GGUF",
+   "id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:50.622865+00:00",
+   "sha": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "ok",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "license": "other"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-3B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-3B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-3B-Instruct",
+    "license:other"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct-GGUF",
+   "id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "license": "other",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/LICENSE",
+    "license_name": "qwen-research",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:50.623869+00:00",
+   "sha": "7dabda4d13d513e3e842b20f0d435c732f172cbe"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B",
+   "id": "Qwen/Qwen2.5-7B",
+   "pinned_claims": {
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-7B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:50.988762+00:00",
+   "sha": "d149729398750b98c0af14eb82c78cfe92750796"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen3-0.6B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-0.6B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-0.6B",
+    "base_model:quantized:Qwen/Qwen3-0.6B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-0.6B-GGUF",
+   "id": "Qwen/Qwen3-0.6B-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen3-0.6B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.112309+00:00",
+   "sha": "23749fefcc72300e3a2ad315e1317431b06b590a"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen3-1.7B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-1.7B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-1.7B",
+    "base_model:quantized:Qwen/Qwen3-1.7B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-1.7B-GGUF",
+   "id": "Qwen/Qwen3-1.7B-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen3-1.7B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.238022+00:00",
+   "sha": "90862c4b9d2787eaed51d12237eafdfe7c5f6077"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen3-4B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-4B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-4B",
+    "base_model:quantized:Qwen/Qwen3-4B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-4B-GGUF",
+   "id": "Qwen/Qwen3-4B-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen3-4B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.365766+00:00",
+   "sha": "bc640142c66e1fdd12af0bd68f40445458f3869b"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen3-8B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-8B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-8B",
+    "base_model:quantized:Qwen/Qwen3-8B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-8B-GGUF",
+   "id": "Qwen/Qwen3-8B-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen3-8B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.367550+00:00",
+   "sha": "7c41481f57cb95916b40956ab2f0b139b296d974"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct-gguf",
+   "id": "microsoft/Phi-3-mini-4k-instruct-gguf",
+   "pinned_claims": {
+    "license": "mit",
+    "license_link": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf/resolve/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.628844+00:00",
+   "sha": "a64113399c2f6b8ad3e11c394733a2ddadaa7f33"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct",
+   "id": "microsoft/Phi-3-mini-4k-instruct",
+   "pinned_claims": {
+    "license": "mit",
+    "license_link": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.628844+00:00",
+   "sha": "f39ac1d28e925b323eae81227eaba4464caced4e"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/microsoft/Phi-3.5-mini-instruct",
+   "id": "microsoft/Phi-3.5-mini-instruct",
+   "pinned_claims": {
+    "license": "mit",
+    "license_link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.859478+00:00",
+   "sha": "2fe192450127e6a83f7441aef6e3ca586c338b77"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "microsoft/Phi-3.5-mini-instruct",
+    "license": "mit"
+   },
+   "hub_parents": [
+    "microsoft/Phi-3.5-mini-instruct"
+   ],
+   "hub_tags": [
+    "base_model:microsoft/Phi-3.5-mini-instruct",
+    "base_model:quantized:microsoft/Phi-3.5-mini-instruct",
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF",
+   "id": "bartowski/Phi-3.5-mini-instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "microsoft/Phi-3.5-mini-instruct",
+    "license": "mit",
+    "license_link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.985241+00:00",
+   "sha": "6d70da17e749a471ccb62ade694486011a75cda3"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "ok",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "microsoft/phi-2",
+    "license": "other"
+   },
+   "hub_parents": [
+    "microsoft/phi-2"
+   ],
+   "hub_tags": [
+    "base_model:microsoft/phi-2",
+    "base_model:quantized:microsoft/phi-2",
+    "license:other"
+   ],
+   "hub_url": "https://huggingface.co/api/models/TheBloke/phi-2-GGUF",
+   "id": "TheBloke/phi-2-GGUF",
+   "pinned_claims": {
+    "base_model": "microsoft/phi-2",
+    "license": "other",
+    "license_link": "https://huggingface.co/microsoft/phi-2/resolve/main/LICENSE",
+    "license_name": "microsoft-research-license",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:51.985241+00:00",
+   "sha": "5a454d977c6438bb9fb2df233c8ca70f21c87420"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+   "id": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.234475+00:00",
+   "sha": "59f6f375b26bde864a6ca194a9a3044570490064"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/mistralai/Mistral-7B-v0.1",
+   "id": "mistralai/Mistral-7B-v0.1",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.236256+00:00",
+   "sha": "27d67f1b5f57dc0953326b2601d68371d40ea8da"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "mistralai/Mistral-7B-v0.1",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "mistralai/Mistral-7B-v0.1"
+   ],
+   "hub_tags": [
+    "base_model:mistralai/Mistral-7B-v0.1",
+    "base_model:quantized:mistralai/Mistral-7B-v0.1",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/TheBloke/Mistral-7B-v0.1-GGUF",
+   "id": "TheBloke/Mistral-7B-v0.1-GGUF",
+   "pinned_claims": {
+    "base_model": "mistralai/Mistral-7B-v0.1",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.496514+00:00",
+   "sha": "d4ae605152c8de0d6570cf624c083fa57dd0d551"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/mistralai/Mistral-7B-Instruct-v0.2",
+   "id": "mistralai/Mistral-7B-Instruct-v0.2",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.496514+00:00",
+   "sha": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "mistralai/Mistral-7B-Instruct-v0.2"
+   ],
+   "hub_tags": [
+    "base_model:mistralai/Mistral-7B-Instruct-v0.2",
+    "base_model:quantized:mistralai/Mistral-7B-Instruct-v0.2",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
+   "id": "TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
+   "pinned_claims": {
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.708762+00:00",
+   "sha": "3a6fbf4a41a1d52e415a4958cde6856d34b2db93"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "base_model:quantized:HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+   "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.834556+00:00",
+   "sha": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "base_model:quantized:HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/SmolLM2-1.7B-Instruct-GGUF",
+   "id": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:52.834556+00:00",
+   "sha": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "HuggingFaceTB/SmolLM2-1.7B"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM2-1.7B"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM2-1.7B",
+    "base_model:quantized:HuggingFaceTB/SmolLM2-1.7B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "pinned_claims": {
+    "base_model": "[\"HuggingFaceTB/SmolLM2-1.7B\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.083672+00:00",
+   "sha": "31b70e2e869a7173562077fd711b654946d38674"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM2-360M-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM2-360M-Instruct",
+    "base_model:quantized:HuggingFaceTB/SmolLM2-360M-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/SmolLM2-360M-Instruct-GGUF",
+   "id": "bartowski/SmolLM2-360M-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.208960+00:00",
+   "sha": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "HuggingFaceTB/SmolLM-135M",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM-135M"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM-135M",
+    "base_model:quantized:HuggingFaceTB/SmolLM-135M",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM-135M-Instruct",
+   "id": "HuggingFaceTB/SmolLM-135M-Instruct",
+   "pinned_claims": {
+    "base_model": "HuggingFaceTB/SmolLM-135M",
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.208960+00:00",
+   "sha": "b5f4b394abe60fe0e4d666139e57bfce520302a9"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "HuggingFaceTB/SmolLM-360M",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM-360M"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM-360M",
+    "base_model:quantized:HuggingFaceTB/SmolLM-360M",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM-360M-Instruct",
+   "id": "HuggingFaceTB/SmolLM-360M-Instruct",
+   "pinned_claims": {
+    "base_model": "HuggingFaceTB/SmolLM-360M",
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.458400+00:00",
+   "sha": "f208704b329bb362d3df06b0da251075b17ab7b0"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-0425-1B-RLVR1"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-0425-1B-RLVR1"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-0425-1B-RLVR1",
+    "base_model:finetune:allenai/OLMo-2-0425-1B-RLVR1",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-Instruct",
+   "id": "allenai/OLMo-2-0425-1B-Instruct",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-0425-1B-RLVR1\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.460398+00:00",
+   "sha": "48d788eca847d4d7548f375ad03d3c9312f6139e"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "missing",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-0425-1B-Instruct"
+    ]
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-0425-1B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-0425-1B-Instruct",
+    "base_model:quantized:allenai/OLMo-2-0425-1B-Instruct"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-Instruct-GGUF",
+   "id": "allenai/OLMo-2-0425-1B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-0425-1B-Instruct\"]"
+   },
+   "pipeline_tag": null,
+   "retrieved_at": "2026-12-06T15:49:53.704625+00:00",
+   "sha": "62f8c199538474c3e33ed5d7e0580abd66686a27"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "allenai/OLMo-2-1124-7B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-1124-7B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-1124-7B-Instruct",
+    "base_model:quantized:allenai/OLMo-2-1124-7B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+   "id": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "allenai/OLMo-2-1124-7B-Instruct",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.704625+00:00",
+   "sha": "01a56cca7da47f11851889af56ec36a9e75ceac8"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-1B-hf",
+   "id": "allenai/OLMo-1B-hf",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:53.948947+00:00",
+   "sha": "aee7752d9c08ee4775e9b0091426d8410e8f6a89"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/pythia-160m",
+   "id": "EleutherAI/pythia-160m",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.075489+00:00",
+   "sha": "50f5173d932e8e61f858120bcb800b97af589f46"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/pythia-410m",
+   "id": "EleutherAI/pythia-410m",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.075489+00:00",
+   "sha": "9879c9b5f8bea9051dcb0e68dff21493d67e9d4f"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/pythia-1b",
+   "id": "EleutherAI/pythia-1b",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.324072+00:00",
+   "sha": "f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/gpt-neo-125m",
+   "id": "EleutherAI/gpt-neo-125m",
+   "pinned_claims": {
+    "license": "mit"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.325070+00:00",
+   "sha": "21def0189f5705e2521767faed922f1f15e7d7db"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/gpt-neo-1.3B",
+   "id": "EleutherAI/gpt-neo-1.3B",
+   "pinned_claims": {
+    "license": "mit"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.558076+00:00",
+   "sha": "dbe59a7f4a88d01d1ba9798d78dbe3fe038792c8"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/EleutherAI/gpt-j-6b",
+   "id": "EleutherAI/gpt-j-6b",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.667969+00:00",
+   "sha": "47e169305d2e8376be1d31e765533382721b2cc1"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-0.5B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-0.5B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/bartowski/Qwen2.5-0.5B-Instruct-GGUF/revision/41ba88dbac95fed2528c92514c131d73eb5a174b",
+   "id": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.777436+00:00",
+   "sha": "41ba88dbac95fed2528c92514c131d73eb5a174b"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-0.5B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-0.5B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/lmstudio-community/Qwen2.5-0.5B-Instruct-GGUF/revision/3b32d0bf1ac136098d417677c7d757360f1ceb6b",
+   "id": "lmstudio-community/Qwen2.5-0.5B-Instruct-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:54.885918+00:00",
+   "sha": "3b32d0bf1ac136098d417677c7d757360f1ceb6b"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "missing"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/legraphista/Qwen2.5-Coder-1.5B-Instruct-IMat-GGUF/revision/3df48e5fa4436cf4dedf8bced506dda183e43ba1",
+   "id": "legraphista/Qwen2.5-Coder-1.5B-Instruct-IMat-GGUF",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.010649+00:00",
+   "sha": "3df48e5fa4436cf4dedf8bced506dda183e43ba1"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-1.5B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-1.5B",
+    "base_model:finetune:Qwen/Qwen2.5-1.5B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct",
+   "id": "Qwen/Qwen2.5-1.5B-Instruct",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-1.5B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.390413+00:00",
+   "sha": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-7B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-7B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-7B",
+    "base_model:finetune:Qwen/Qwen2.5-7B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct",
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-7B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.390413+00:00",
+   "sha": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "ok",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-3B",
+    "license": "other"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-3B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-3B",
+    "base_model:finetune:Qwen/Qwen2.5-3B",
+    "license:other"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct",
+   "id": "Qwen/Qwen2.5-3B-Instruct",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-3B",
+    "license": "other",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE",
+    "license_name": "qwen-research",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.391914+00:00",
+   "sha": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen3-0.6B-Base"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-0.6B-Base"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-0.6B-Base",
+    "base_model:finetune:Qwen/Qwen3-0.6B-Base",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-0.6B",
+   "id": "Qwen/Qwen3-0.6B",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen3-0.6B-Base\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.391411+00:00",
+   "sha": "c1899de289a04d12100db370d81485cdf75e47ca"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen3-1.7B-Base"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-1.7B-Base"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-1.7B-Base",
+    "base_model:finetune:Qwen/Qwen3-1.7B-Base",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-1.7B",
+   "id": "Qwen/Qwen3-1.7B",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen3-1.7B-Base\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-1.7B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.760799+00:00",
+   "sha": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen3-4B-Base"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-4B-Base"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-4B-Base",
+    "base_model:finetune:Qwen/Qwen3-4B-Base",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-4B",
+   "id": "Qwen/Qwen3-4B",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen3-4B-Base\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-4B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.869248+00:00",
+   "sha": "1cfa9a7208912126459214e8b04321603b3df60c"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen3-8B-Base"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen3-8B-Base"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen3-8B-Base",
+    "base_model:finetune:Qwen/Qwen3-8B-Base",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-8B",
+   "id": "Qwen/Qwen3-8B",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen3-8B-Base\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:55.979708+00:00",
+   "sha": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "mit"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:mit"
+   ],
+   "hub_url": "https://huggingface.co/api/models/microsoft/phi-2",
+   "id": "microsoft/phi-2",
+   "pinned_claims": {
+    "license": "mit",
+    "license_link": "https://huggingface.co/microsoft/phi-2/resolve/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.087606+00:00",
+   "sha": "810d367871c1d460086d9f82db8696f2e0a0fcd0"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-1.7B",
+   "id": "HuggingFaceTB/SmolLM2-1.7B",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.198802+00:00",
+   "sha": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "HuggingFaceTB/SmolLM2-360M"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "HuggingFaceTB/SmolLM2-360M"
+   ],
+   "hub_tags": [
+    "base_model:HuggingFaceTB/SmolLM2-360M",
+    "base_model:quantized:HuggingFaceTB/SmolLM2-360M",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct",
+   "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+   "pinned_claims": {
+    "base_model": "[\"HuggingFaceTB/SmolLM2-360M\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.308030+00:00",
+   "sha": "a10cc1512eabd3dde888204e902eca88bddb4951"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM-135M",
+   "id": "HuggingFaceTB/SmolLM-135M",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.436203+00:00",
+   "sha": "1d461723eec654e65efdc40cf49301c89c0c92f4"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM-360M",
+   "id": "HuggingFaceTB/SmolLM-360M",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.547267+00:00",
+   "sha": "59f7ef243ee09a72cbc14cb054393a3e3b771d41"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-0425-1B-DPO"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-0425-1B-DPO"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-0425-1B-DPO",
+    "base_model:finetune:allenai/OLMo-2-0425-1B-DPO",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-RLVR1",
+   "id": "allenai/OLMo-2-0425-1B-RLVR1",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-0425-1B-DPO\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.675462+00:00",
+   "sha": "12cb33498d26b411c38ac3ca9df27180a1d291b8"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-1124-7B-DPO"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-1124-7B-DPO"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-1124-7B-DPO",
+    "base_model:finetune:allenai/OLMo-2-1124-7B-DPO",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-Instruct",
+   "id": "allenai/OLMo-2-1124-7B-Instruct",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-1124-7B-DPO\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.676918+00:00",
+   "sha": "470b1fba1ae01581f270116362ee4aa1b97f4c84"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B",
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-0.5B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-0.5B",
+    "base_model:finetune:Qwen/Qwen2.5-0.5B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct",
+   "id": "Qwen/Qwen2.5-0.5B-Instruct",
+   "pinned_claims": {
+    "base_model": "Qwen/Qwen2.5-0.5B",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:56.920481+00:00",
+   "sha": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen2.5-Coder-1.5B"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-Coder-1.5B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-Coder-1.5B",
+    "base_model:finetune:Qwen/Qwen2.5-Coder-1.5B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B-Instruct",
+   "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen2.5-Coder-1.5B\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.060441+00:00",
+   "sha": "2e1fd397ee46e1388853d2af2c993145b0f1098a"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B",
+   "id": "Qwen/Qwen2.5-1.5B",
+   "pinned_claims": {
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.443725+00:00",
+   "sha": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "ok",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "other"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:other"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B",
+   "id": "Qwen/Qwen2.5-3B",
+   "pinned_claims": {
+    "license": "other",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-3B/blob/main/LICENSE",
+    "license_name": "qwen-research",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.443725+00:00",
+   "sha": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-0.6B-Base",
+   "id": "Qwen/Qwen3-0.6B-Base",
+   "pinned_claims": {
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.443725+00:00",
+   "sha": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-1.7B-Base",
+   "id": "Qwen/Qwen3-1.7B-Base",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.444724+00:00",
+   "sha": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-4B-Base",
+   "id": "Qwen/Qwen3-4B-Base",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.811249+00:00",
+   "sha": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen3-8B-Base",
+   "id": "Qwen/Qwen3-8B-Base",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:57.811880+00:00",
+   "sha": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M",
+   "id": "HuggingFaceTB/SmolLM2-360M",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.059392+00:00",
+   "sha": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-0425-1B-SFT"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-0425-1B-SFT"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-0425-1B-SFT",
+    "base_model:finetune:allenai/OLMo-2-0425-1B-SFT",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-DPO",
+   "id": "allenai/OLMo-2-0425-1B-DPO",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-0425-1B-SFT\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.059392+00:00",
+   "sha": "c4b0485961ab24c2433b090f3b922f0913a9290f"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-1124-7B-SFT"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-1124-7B-SFT"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-1124-7B-SFT",
+    "base_model:finetune:allenai/OLMo-2-1124-7B-SFT",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-DPO",
+   "id": "allenai/OLMo-2-1124-7B-DPO",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-1124-7B-SFT\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.290123+00:00",
+   "sha": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B",
+   "id": "Qwen/Qwen2.5-0.5B",
+   "pinned_claims": {
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.401755+00:00",
+   "sha": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "ok",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "ok",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "Qwen/Qwen2.5-1.5B"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "Qwen/Qwen2.5-1.5B"
+   ],
+   "hub_tags": [
+    "base_model:Qwen/Qwen2.5-1.5B",
+    "base_model:finetune:Qwen/Qwen2.5-1.5B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B",
+   "id": "Qwen/Qwen2.5-Coder-1.5B",
+   "pinned_claims": {
+    "base_model": "[\"Qwen/Qwen2.5-1.5B\"]",
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B/blob/main/LICENSE",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.513619+00:00",
+   "sha": "df3ce67c0e24480f20468b6ef2894622d69eb73b"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo-2-0425-1B"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo-2-0425-1B"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-0425-1B",
+    "base_model:finetune:allenai/OLMo-2-0425-1B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-SFT",
+   "id": "allenai/OLMo-2-0425-1B-SFT",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo-2-0425-1B\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.896942+00:00",
+   "sha": "0d85a3d037876ce6ac7d4311d994400fc66ac27f"
+  },
+  {
+   "evidence_status": {
+    "base_model": "ok",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "ok",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "base_model": [
+     "allenai/OLMo2-7B-1124"
+    ],
+    "license": "apache-2.0"
+   },
+   "hub_parents": [
+    "allenai/OLMo2-7B-1124"
+   ],
+   "hub_tags": [
+    "base_model:allenai/OLMo-2-1124-7B",
+    "base_model:finetune:allenai/OLMo-2-1124-7B",
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-SFT",
+   "id": "allenai/OLMo-2-1124-7B-SFT",
+   "pinned_claims": {
+    "base_model": "[\"allenai/OLMo2-7B-1124\"]",
+    "license": "apache-2.0",
+    "pipeline_tag": "text-generation"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:58.897943+00:00",
+   "sha": "1de02c0175118a9de5854aec80a1f970e701e928"
+  },
+  {
+   "evidence_status": {
+    "base_model": "missing",
+    "base_model_name_or_path": "missing",
+    "base_model_relation": "missing",
+    "license": "ok",
+    "license_link": "missing",
+    "license_name": "missing",
+    "peft_type": "missing",
+    "pipeline_tag": "missing",
+    "revision": "missing"
+   },
+   "files": {
+    "LICENSE": "missing",
+    "README.md": "ok",
+    "adapter_config.json": "missing",
+    "config.json": "ok"
+   },
+   "gated": false,
+   "hub_claims": {
+    "license": "apache-2.0"
+   },
+   "hub_parents": [],
+   "hub_tags": [
+    "license:apache-2.0"
+   ],
+   "hub_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B",
+   "id": "allenai/OLMo-2-0425-1B",
+   "pinned_claims": {
+    "license": "apache-2.0"
+   },
+   "pipeline_tag": "text-generation",
+   "retrieved_at": "2026-12-06T15:49:59.271409+00:00",
+   "sha": "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+  }
+ ],
+ "sample": "real",
+ "seeds": [
+  "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+  "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "Qwen/Qwen2.5-7B",
+  "Qwen/Qwen3-0.6B-GGUF",
+  "Qwen/Qwen3-1.7B-GGUF",
+  "Qwen/Qwen3-4B-GGUF",
+  "Qwen/Qwen3-8B-GGUF",
+  "microsoft/Phi-3-mini-4k-instruct-gguf",
+  "microsoft/Phi-3-mini-4k-instruct",
+  "microsoft/Phi-3.5-mini-instruct",
+  "bartowski/Phi-3.5-mini-instruct-GGUF",
+  "TheBloke/phi-2-GGUF",
+  "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+  "mistralai/Mistral-7B-v0.1",
+  "TheBloke/Mistral-7B-v0.1-GGUF",
+  "mistralai/Mistral-7B-Instruct-v0.2",
+  "TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
+  "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+  "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+  "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "bartowski/SmolLM2-360M-Instruct-GGUF",
+  "HuggingFaceTB/SmolLM-135M-Instruct",
+  "HuggingFaceTB/SmolLM-360M-Instruct",
+  "allenai/OLMo-2-0425-1B-Instruct",
+  "allenai/OLMo-2-0425-1B-Instruct-GGUF",
+  "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+  "allenai/OLMo-1B-hf",
+  "EleutherAI/pythia-160m",
+  "EleutherAI/pythia-410m",
+  "EleutherAI/pythia-1b",
+  "EleutherAI/gpt-neo-125m",
+  "EleutherAI/gpt-neo-1.3B",
+  "EleutherAI/gpt-j-6b",
+  "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+  "lmstudio-community/Qwen2.5-0.5B-Instruct-GGUF",
+  "legraphista/Qwen2.5-Coder-1.5B-Instruct-IMat-GGUF"
+ ],
+ "started": "2026-12-06T15:49:50.482333+00:00"
+}

@@ -1,0 +1,248 @@
+# Architectural Decision Records
+
+Rules: unique IDs; accepted decisions are not silently reversed — propose a new ADR that supersedes it (human
+approval required for scope/architecture). Status ∈ PROPOSED · ACCEPTED · SUPERSEDED · REJECTED.
+"Brief" = `ModelVeto_Claude_Planning_Brief.docx` (planning phase). "Master prompt" = owner's initialization prompt of
+2026-12-06. Instruction priority: owner's explicit instructions > master prompt > brief > agent recommendations.
+
+---
+### D-001 — ModelVeto is the final project
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+Context: brief evaluated Cutline, DrainProof, TrustTrace, ModelBOM, WeightGuard. Decision: ModelVeto only; no idea
+search. Consequence: feasibility gate failure is reported to the owner, never a silent pivot.
+
+### D-002 — Native Relate Python is the primary engine; browser WASM is P2 stretch
+Date 2026-12-06 · Status ACCEPTED · Approver: owner (master prompt)
+Context: brief called the zero-install browser workbench a "mandatory competitive target" with a Dec 9 WASM day.
+Decision: backend uses `relate-db` 1.5.0 with native `data/modelveto.rl`; frontend talks to the FastAPI backend.
+WASM workbench is P2. **Supersedes brief §05 "Browser workbench (mandatory)" and schedule item "Dec 9 WASM
+workbench, parity tests".** Alternatives: WASM-first static site (rejected: no native rollback, `.rl` not its storage
+interface, higher risk). Consequence: judges run a local backend; hosted demo is P1.
+
+### D-003 — Repository scanning is P1; P0 project input is an explicit manifest
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+**Supersedes brief "Native CLI and repository scanner (mandatory)" and cut-list line "Do not cut … static scan".**
+P0 uses `modelveto.yaml` manifests (API_CONTRACT §6). Narrow Python AST scanner is MV-024 (P1).
+
+### D-004 — MCP tool set
+Date 2026-12-06 · Status ACCEPTED · Approver: owner (master prompt)
+Tools: `audit_model`, `audit_project`, `find_replacements`, `simulate_replacement`, `verify_certificate`.
+**Supersedes brief tool names `scan_project`, `suggest_replacements`.**
+
+### D-005 — Repository layout follows the master prompt
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+`backend/app/{api,graph,ingestion,evidence,policy,simulation,certificates,mcp,cli}` + `backend/app/contracts`
+(added for shared types). **Supersedes brief suggestion `src/modelveto/{…}`, `web/`, `benchmarks/`, `examples/`.**
+Deviation recorded: repo root is `<repo>` (subdirectory of the planning folder so the
+brief DOCX stays outside version control); `backend/app/contracts/` added.
+
+### D-006 — Frontend stack
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+React + TypeScript + Vite + Tailwind + shadcn/ui (where useful) + Cytoscape.js against the REST API. No production
+fake verdicts; synthetic fixtures labeled.
+
+### D-007 — Proceed with foundation instead of returning a plan for approval
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+**Supersedes brief §01/§08 mission ("do not start implementation; return BUILD_PLAN.md for ChatGPT go/no-go").**
+Foundation setup only in this session; product implementation follows the task board.
+
+### D-008 — Python 3.12 via uv for the backend
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Context: system Python 3.10.11; FastAPI 0.165.2 requires ≥3.11, Graphify ≥3.11.5. Decision: `backend/.python-version`
+= 3.12, `uv` manages env and lockfile. Alternative: 3.14 (available locally) — rejected for ecosystem wheel risk.
+
+### D-009 — Instruction loading
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+`AGENTS.md` is authoritative. `CLAUDE.md` = thin wrapper with `@AGENTS.md` import (documented Claude Code syntax).
+Codex and Antigravity read root `AGENTS.md` natively (verified docs); no platform-specific rule files needed now.
+
+### D-010 — Relate skill installed project-scoped, not globally
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator (global install pending owner choice)
+Context: `relate skill install --agent X` writes into home dirs (`~/.claude`, `~/.codex`, `~/.gemini/antigravity`),
+a global config change. Decision: extract the bundle from the installed 1.5.0 binary using a temporary HOME and vendor
+it to `.claude/skills/relate/` and `.agents/skills/relate/` (documented project locations). Consequence: `relate skill
+check` does not cover project copies; refresh by repeating the extraction after a Relate upgrade. Owner may still
+run the global commands (listed in STATE.md).
+
+### D-011 — Graphify configuration
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Install `graphifyy==0.9.127` isolated via `uv tool`. Do **not** run `graphify claude|codex|antigravity install` or
+`graphify hook install` (they add PreToolUse hooks, git hooks, and a global Antigravity skill). Hand-authored guidance
+lives in AGENTS.md §12. Code-only, local AST extraction. Canonical `graphify-out/GRAPH_REPORT.md` and `graph.json`
+are generated by the coordinator from `main` and record their source commit.
+
+### D-012 — Add `DependencySlot` to the schema
+Date 2026-12-06 · Status ACCEPTED (owner approval 2026-12-06, core-engine authorization) · Approver: owner
+Master prompt entity list lacks a slot; brief proposed `DependencySlot`. Replacement must swap exactly one dependency
+and per-slot requirements need a home. Decision: `Application -HAS_SLOT-> DependencySlot -USES-> ModelRevision`.
+
+### D-013 — Verdict semantics and aggregation (revision 2)
+Date 2026-12-06 · Status ACCEPTED (owner-directed revision, core-engine authorization 2026-12-06) · Approver: owner
+Revision 1 (PROPOSED): `BLOCK > UNKNOWN > PASS`; undeclared roots UNKNOWN unless listed in policy `known_roots`.
+Revision 2 (this): (1) An **explicitly evidenced foundation-model root** (a `FoundationClaim` from a source the policy
+accepts, e.g. `org_attestation`) is distinguished from **missing** (`SOURCE_UNAVAILABLE`), **undeclared**
+(`UNDECLARED_ROOT`), **inaccessible** (`INACCESSIBLE_PARENT`) and **unresolved** (`UNRESOLVED_PARENT`) ancestry.
+Evidenced roots satisfy `ancestry_completeness` but are never auto-approved: their own license and slot checks still
+apply. `known_roots` (a bare repo list) is removed. (2) A **sufficiently evidenced violation is BLOCK** even when
+unrelated uncertainty exists elsewhere; otherwise unresolved required evidence is UNKNOWN; PASS requires every
+applicable check satisfied. (3) Both BLOCK and UNKNOWN deny automatic approval (`approved = verdict == PASS`).
+Spec: POLICY_SPEC mv-policy/0.2 §1, §4.2. Contract additions: reason codes `INACCESSIBLE_PARENT`,
+`CONTRADICTORY_ANCESTRY_EVIDENCE`, `FOUNDATION_ROOT_EVIDENCED`; `FoundationClaim`; `org_attestation` source kind.
+
+### D-014 — Contradictions (revision 2)
+Date 2026-12-06 · Status ACCEPTED (owner-directed revision 2026-12-06) · Approver: owner
+Contradictory claims are preserved (never normalized away) and no source is privileged (the GGUF header is not
+assumed truer than the card, nor vice versa). **Contradictions that prevent establishing a violation or an approval
+produce UNKNOWN:** allowed + not-allowed claims on one node (`CONTRADICTORY_LICENSE_EVIDENCE`); not-allowed +
+unrecognized claim (`UNSUPPORTED_LICENSE_EXPRESSION`); a foundation claim on a node that also declares parents
+(`CONTRADICTORY_ANCESTRY_EVIDENCE`, its outgoing edges become contested); a restrictive ancestor reachable only
+through contested ancestry is UNKNOWN, not BLOCK. Contradictions that do not change the outcome (two different
+licenses both outside the allowlist) keep BLOCK. An asserted deny-listed license is BLOCK regardless of other claims
+(the deny rule is violated by the assertion itself). Missing GGUF keys are absence of evidence, not contradiction.
+
+### D-015 — Dataset licenses are not model licenses (MVP)
+Date 2026-12-06 · Status ACCEPTED (from brief §04)
+
+### D-016 — GGUF via `@huggingface/gguf` 0.4.6 + safety-wrapped fetch in a Node subprocess
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Library verified to not check HTTP 206 (MEMORY M-005); the bridge must enforce 206 + Content-Range, streaming byte
+cap, timeouts, HF-only redirects. Python calls the bridge as a subprocess with no shell.
+
+### D-017 — Certificates recompute; never execute bundle queries
+Date 2026-12-06 · Status ACCEPTED (from brief §04 + master prompt §20)
+Verifier recomputes closure from evidence and the verdict with trusted local code. Integrity ≠ authentication.
+
+### D-018 — Branches and worktrees
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Branches `main`, `agent/claude-backend`, `agent/codex-data`, `agent/antigravity-ui`. Worktrees outside the repo at
+`../worktrees/<name>` (see OWNERSHIP.md). Main checkout is used only by the integration
+coordinator for review/merge.
+
+### D-019 — Repository license: MIT
+Date 2026-12-06 · Status ACCEPTED (owner approval 2026-12-06), subject to third-party licensing requirements of
+dependencies and any redistributed data · Approver: owner
+
+### D-020 — `data/modelveto.rl` commit policy
+Date 2026-12-06 · Status ACCEPTED
+No placeholder store. The canonical store is committed only after it is generated from real ingestion by the
+coordinator. All other `*.rl` files are gitignored; worktrees use `.tmp/` stores.
+
+### D-021 — Rollback verification is logical
+Date 2026-12-06 · Status ACCEPTED (master prompt §19, brief §04)
+Compare logical graph state before, during and after the transaction; file hashes are supplementary.
+
+### D-022 — Policy engine input and artifact-claim scope
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator (within owner-approved MV-009 scope)
+The evaluator is a pure function over an `EvaluationInput` (closure revisions, artifacts, repositories, license /
+ancestry / foundation claims, gaps, slot) built from bounded Cypher reads; it walks resolved ancestry claims itself so
+the offline verifier can reuse it on bundle data. License strings are re-normalized from `value_raw` with the policy's
+table. Target-revision license claims include the pinned artifact's claims, or all artifacts' claims when unpinned;
+ancestors contribute revision-level claims only. Engine-stored `root_status` is informational; the engine derives
+root status from claims.
+
+### D-023 — Owner approvals of 2026-12-06 (core-engine authorization)
+Date 2026-12-06 · Status ACCEPTED · Approver: owner
+Approved: MIT license (D-019, subject to third-party requirements), project name ModelVeto, DependencySlot (D-012),
+repository-local Relate skills (D-010), existing worktree/collaboration architecture (D-018). Authorized MV-003,
+MV-008, MV-009 and the dependent vertical slice (MV-010…MV-013) on synthetic, labeled fixtures.
+
+### D-024 — Real evidence is reconciled by MV-007 from Codex's pipeline output; claims are always re-derivable
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator (owner-authorized real-data slice)
+The real store is built offline by running Codex's own ingestion functions against the local raw cache, re-canonicalizing
+evidence ids (M-013), and deriving claims with `app.evidence.reconcile.derive`. The same `derive` re-derives claims in
+the verifier and the native replay, so a claim exists only if captured evidence produces it. License-file text is
+evidence only (never a claim, never in bundles). GGUF header base models become ancestry claims with relation
+`unknown`, attributed to the artifact's revision. Hub API `pipeline_tag`/`gguf.total`/`safetensors.total` are captured
+as evidence from the same cached response for slot checks.
+
+### D-025 — REST/MCP surfaces share one operations layer; MCP SDK mcp==2.3.0
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+`backend/app/api/operations.py` is the only place REST and MCP logic lives; both run graph work on one worker thread.
+Additive REST endpoint `GET /api/evidence/{id}`; export by `decision_id` via a bounded in-process registry; inline
+manifests evaluated inside rolled-back transactions. Dependency `mcp==2.3.0` added (M-020). The five D-004 MCP tools
+are unchanged.
+
+### D-026 — Engine 0.2.0; 0.x minor versions are mutually incompatible for certificates
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Reconciliation rules changed claim derivation, so bundles from engine 0.1 report INVALID_VERSION (not a misleading
+TAMPERED). Bundles exclude license-file text (CERTIFICATE_SPEC §7). Explicit limitation recorded in CERTIFICATE_SPEC §1.1.
+
+### D-027 — Feasibility gate (MV-032) evidence: feasible on real data
+Date 2026-12-06 · Status **ACCEPTED** (owner, "Feasibility approval and MVP completion", 2026-12-06) — subject to manual
+validation of the pinned real-world evidence (B-009) · Approver: owner
+F1–F3 and F5–F10 met on real data; F4 awaits human validation. No real model can PASS strict-permissive until the owner
+resolves B-004 (foundation-root attestation source). Recommendation: proceed with the demo as BLOCK (Doey) → simulated
+replacement that is honestly UNKNOWN, explaining the missing root evidence, unless the owner provides attestations.
+
+### D-028 — Publisher-documented foundation origin under a separate, versioned policy (resolves B-004)
+Date 2026-12-06 · Status ACCEPTED (owner-directed) · Approver: owner (direction), coordinator (design)
+FoundationClaims now carry `assertion` (attested_root · pretraining_declared · training_mentioned · derivation_declared)
+and `binding` (org_asserted · exact_revision · cited_by_exact_revision · unbound) and are DERIVED from evidence
+(`app/evidence/foundation.py`), so the verifier re-derives them. General acceptance rule: POLICY_SPEC §4.3
+(mv-policy/0.3). `policy:strict-permissive@1` is unchanged (org_attestation only). New
+`policy:publisher-documented-origin@1` also accepts bound `pretraining_declared` publisher documentation. Publisher
+documentation is publisher-declared evidence, never an independent guarantee of training provenance; no organization
+attestation was created. SmolLM2-135M/360M declarations are reviewed readings (verbatim excerpts, content hashes,
+card citation of arXiv 2502.02737v1) in `data/evidence/publisher-origin/`; the sources do not state checkpoint
+initialization ("from scratch"), so the class is `pretraining_declared`, not more. Engine 0.3.0.
+
+### D-029 — Canonical real store built from a committed, redistributable evidence snapshot
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator (owner instruction §4)
+`data/modelveto.rl` is rebuilt offline from `data/evidence/canonical/modelveto-evidence-2026-12-06.json`
+(mv-evidence-snapshot/1; Codex captures + Codex public pack for repositories not otherwise captured + reviewed
+publisher records). License-file text is withheld (URL + hash kept, parser suffixed `+text-withheld`). Real evidence
+only: no application wiring, nothing synthetic. Reproducibility is the logical snapshot recorded in
+`data/modelveto.manifest.json` (the .rl bytes differ per build, M-028). Real demonstration certificates in
+`data/certificates/real/`.
+
+### D-030 — Services serve private working copies; public deployment rules
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator
+Relate locks a store exclusively (M-025), so the REST API and MCP server copy the source store into a private file
+under `.tmp/work/` and serve only the copy; the canonical file is never opened by a service and CLI commands that need
+a rolled-back transaction on it use a scratch copy. Illustrative wiring is applied to the copy (`MODELVETO_MANIFESTS`,
+files under `data/manifests/` only). Public deployment: body cap (413), `MODELVETO_PUBLIC=1` hides local paths and
+disables filesystem-path inputs, MCP path inputs confined to `MODELVETO_WORKSPACE`, no Cypher or fetching surface
+(API_CONTRACT §4.1).
+
+### D-031 — MV-024 scanner implemented by the coordinator; certificate verifier hardening
+Date 2026-12-06 · Status ACCEPTED · Approver: owner (priority), coordinator
+The owner prioritized the narrow Python scanner; it was still TODO (Codex) so the coordinator implemented it in a new
+module `backend/app/scanner/` (no Codex-owned code changed). Codex reviews and extends adversarial cases. The verifier
+compares claims with the canonical derivation by full payload, recomputes claim ids, validates strict typed containers
+(new status `MALFORMED`), checks subject/URL/revision consistency and offers bounded `--refetch` (CERTIFICATE_SPEC §1.2).
+
+### D-032 — Public API limits are in-process; forwarding headers are untrusted
+Date 2026-12-06 · Status ACCEPTED · Approver: owner ("deployment security approval"), coordinator
+Single free instance, no Redis: per-client and global token buckets, an in-flight gate with execution deadlines, and a
+bounded certificate store (dedupe, TTL, count and size caps) live in `backend/app/api/limits.py`. The client key is the
+TCP peer or, with `MODELVETO_TRUSTED_PROXY_HOPS=N`, the N-th X-Forwarded-For entry from the right; uvicorn runs with
+`--no-proxy-headers`. Public mode refuses to start without explicit exact CORS origins. New additive error code
+`rate_limited` (429). Consequence: limits are per process; multi-instance hosting would need shared state.
+
+### D-033 — No full third-party license texts in committed evidence; history kept
+Date 2026-12-06 · Status ACCEPTED · Approver: owner (cleanup without history rewrite), coordinator
+Committed evidence keeps license-file URLs, SHA-256 and byte counts but withholds the text (`+text-withheld`, canonical
+rule from D-029), now applied to the MV-007 record file as well. Vendored third-party files carry their upstream license
+and attribution. Git history is not rewritten; historical items are listed in `docs/PUBLICATION_REVIEW.md` for an
+owner decision before any public release.
+
+### D-034 — Network-facing policy selection by exact id only
+Date 2026-12-06 · Status ACCEPTED · Approver: coordinator (Codex release blocker, owner security approval)
+REST and MCP select policies only by exact id `policy:<name>@<version>` from `PolicyRegistry` (shipped files, loaded
+once, 64 KiB cap). Paths and bare names are rejected (`422 policy_invalid`). Filesystem policy references remain a
+trusted-CLI feature (`load_policy`, also capped). Fixes the unconfined loader reported in
+`handoffs/2026-12-06_1735_CODEX_MV-019-RELEASE-BLOCKER.md` (`6d591a4`).
+
+---
+## Superseded or adjusted brief items (summary)
+| Brief item | Now | ADR |
+|---|---|---|
+| Mission: return a plan for approval, no implementation | Proceed with foundation | D-007 |
+| Browser WASM workbench mandatory; Dec 9 WASM day; static deployment primary | P2 stretch; FastAPI + React primary | D-002, D-006 |
+| Repository scanner mandatory; "do not cut static scan" | P1 | D-003 |
+| MCP `scan_project`, `suggest_replacements` | `audit_project`, `find_replacements` | D-004 |
+| `src/modelveto/...` layout | `backend/app/...` | D-005 |
+| Schedule (Dec 6–11) | Retained as guidance, re-planned in TASKS.md; WASM work moved to P2 | D-002 |
+| Browser/native parity tests in engineering checks | Only if P2 starts | D-002 |
+Retained from the brief: evidence model and safeguards, GGUF byte-cap/Range rules, three-valued fail-closed policy,
+native rollback rules, certificate contract, evaluation plan, demo narrative, submission checklist, cut list.

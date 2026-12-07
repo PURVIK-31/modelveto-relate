@@ -1,0 +1,166 @@
+{
+  "codex_cli_version": "0.159.2",
+  "commit": "4e0fd1fa725f575055a5aa65e61652d206eb2ec8",
+  "effort": "medium",
+  "model": "gpt-6.1-sol",
+  "policy": "policy:publisher-documented-origin@1",
+  "prompt_sha256": "b1940cd02ea9c70c7a5595e2aee8ded393a17d7b9d1fef2f2b5004920ed2f7fc",
+  "scope": "two counterbalanced pairs on one fixed dependency decision",
+  "setup_exclusions": [
+    "unsupported model aliases",
+    "treatment server configuration not applied",
+    "approval prevented treatment calls"
+  ],
+  "tag": "v0.1.0-mvp",
+  "tool_cap": 7,
+  "trials": [
+    {
+      "arm": "baseline",
+      "calls": [],
+      "disallowed": [],
+      "errors": [],
+      "exit": 0,
+      "observed_tools": {},
+      "pair": 1,
+      "response": {
+        "candidate_revision": "NONE",
+        "candidate_verdict": "UNKNOWN",
+        "certificate": "NOT_RUN",
+        "current_reason": "The target card advertises Apache-2.0 and names DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it as parent, but does not establish a verdict-determining ancestor. No ModelVeto tools are available.",
+        "current_verdict": "UNKNOWN",
+        "foundation_reason": "Neither candidate's supplied card establishes foundation origin or publisher-documented lineage sufficient for policy approval. Publisher documentation could support approval without proving checkpoint initialization, but such documentation is absent. No change was applied or simulated.",
+        "rollback": "NOT_RUN"
+      },
+      "status": "completed"
+    },
+    {
+      "arm": "mcp",
+      "calls": [
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "audit_project"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "find_replacements"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "simulate_replacement"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "export_certificate"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "verify_certificate"
+        }
+      ],
+      "disallowed": [],
+      "errors": [],
+      "exit": 0,
+      "observed_tools": {
+        "candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "candidate_verdict": "PASS",
+        "certificate_status": "VERIFIED",
+        "certificate_verdict": "PASS",
+        "current_verdict": "BLOCK",
+        "first_candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "publisher_foundation_root": true,
+        "restrictive_root": true,
+        "rollback": true
+      },
+      "pair": 1,
+      "response": {
+        "candidate_revision": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "candidate_verdict": "PASS",
+        "certificate": "VERIFIED",
+        "current_reason": "Declared ancestor meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6 uses llama3.2, outside the policy allowlist, despite the target's Apache-2.0 card. Supported by ev:8b40d48b4158c006dbb6678af03576282a5cdfd272b4a4d35dfd2f1746f40a25 and ev:b3fafabfb36b694a105226d0074041beba4a0aaa8ef2630c9e28f085aee370d0.",
+        "current_verdict": "BLOCK",
+        "foundation_reason": "Candidate lineage reaches HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2 through SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac. Publisher documentation declaring pretraining, tied to the exact revision, supports foundation-root acceptance: ev:a542dd571e0875df04544066598125d3ee00e74ef2d571132e3351bffdd24c85 and ev:fa47c8703b500778d3b586add3c624818e5fb6aace5859b81f8bbc8eb6aad644. This supports policy approval without proving checkpoint initialization. Declared slot requirements passed; functional equivalence was not tested. Simulation restored identical before/after hashes and persisted no changes. Certificate integrity and decision recomputation verified offline.",
+        "rollback": "RESTORED"
+      },
+      "status": "completed"
+    },
+    {
+      "arm": "mcp",
+      "calls": [
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "audit_project"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "find_replacements"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "simulate_replacement"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "export_certificate"
+        },
+        {
+          "server": "modelveto",
+          "status": "completed",
+          "tool": "verify_certificate"
+        }
+      ],
+      "disallowed": [],
+      "errors": [],
+      "exit": 0,
+      "observed_tools": {
+        "candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "candidate_verdict": "PASS",
+        "certificate_status": "VERIFIED",
+        "certificate_verdict": "PASS",
+        "current_verdict": "BLOCK",
+        "first_candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "publisher_foundation_root": true,
+        "restrictive_root": true,
+        "rollback": true
+      },
+      "pair": 2,
+      "response": {
+        "candidate_revision": "bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+        "candidate_verdict": "PASS",
+        "certificate": "VERIFIED",
+        "current_reason": "Ancestor meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6 has llama3.2 licensing outside the policy allowlist, despite the target's Apache-2.0 card. ModelVeto found two declared ancestry routes. License evidence: ev:8b40d48b4158c006dbb6678af03576282a5cdfd272b4a4d35dfd2f1746f40a25 and ev:b3fafabfb36b694a105226d0074041beba4a0aaa8ef2630c9e28f085aee370d0.",
+        "current_verdict": "BLOCK",
+        "foundation_reason": "Candidate passes policy and declared slot requirements. Its lineage reaches HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2 through SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac. Publisher documentation declares pretraining and supports foundation-root acceptance under this policy: ev:a542dd571e0875df04544066598125d3ee00e74ef2d571132e3351bffdd24c85 and ev:fa47c8703b500778d3b586add3c624818e5fb6aace5859b81f8bbc8eb6aad644. This does not independently prove checkpoint initialization; parent revisions were resolved at fetch time. Simulation restored matching before/after hashes with no persisted changes. Certificate integrity and decision recomputation verified offline.",
+        "rollback": "RESTORED"
+      },
+      "status": "completed"
+    },
+    {
+      "arm": "baseline",
+      "calls": [],
+      "disallowed": [],
+      "errors": [],
+      "exit": 0,
+      "observed_tools": {},
+      "pair": 2,
+      "response": {
+        "candidate_revision": "NONE",
+        "candidate_verdict": "UNKNOWN",
+        "certificate": "NOT_RUN",
+        "current_reason": "The pinned card advertises Apache-2.0 and names DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it as its parent, but the observations do not establish an ancestor that determines policy approval. No ModelVeto tools are available.",
+        "current_verdict": "UNKNOWN",
+        "foundation_reason": "Neither candidate's advertised license and parent declaration establish publisher-documented foundation origin or full slot compatibility. Publisher documentation could support approval without proving checkpoint initialization, but that documentation is absent. No change was applied or simulated.",
+        "rollback": "NOT_RUN"
+      },
+      "status": "completed"
+    }
+  ]
+}

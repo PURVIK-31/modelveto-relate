@@ -1,0 +1,16 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence (model-coverage scenario 6).
+# The application is invented; every model fact comes from pinned Hugging Face evidence in data/modelveto.rl.
+# Requirements use only constraints the captured evidence can check (task, architecture, parameter budget, format).
+application:
+  id: app:visual-qa
+  name: Visual question answering (illustrative wiring)
+  description: Multimodal image+text assistant with a 13B budget.
+  synthetic: true
+slots:
+  - name: vision
+    model:
+      repo_id: google/gemma-3-12b-it
+      revision: '96b6f1eccf38110c56df3a15bffe176da04bfd80'
+    requirements:
+      task: image-text-to-text
+      max_params: 13000000000

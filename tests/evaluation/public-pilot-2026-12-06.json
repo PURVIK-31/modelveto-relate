@@ -1,0 +1,145 @@
+{
+  "corpus_sha256": "135a0556aec45df7396e4246f1e9411f4e7b7d5379f73a994c5eefe011290f3b",
+  "mcp_workflow": {
+    "calls": 11,
+    "candidate_verdict": "UNKNOWN",
+    "certificate_status": "VERIFIED",
+    "certificate_verdict": "BLOCK",
+    "original_verdict": "BLOCK",
+    "post_simulation_verdict": "BLOCK",
+    "rollback": {
+      "after_sha256": "7d26f7fdb8940c3b430e62228734874ef1698bca85ed13403c9a38327076a8ca",
+      "before_sha256": "7d26f7fdb8940c3b430e62228734874ef1698bca85ed13403c9a38327076a8ca",
+      "during_sha256": "f6256525288cecfc1e55fb7127aa18d8080ae31fd564b78b8d802c29e277c08d",
+      "intermediate_differed": true,
+      "restored": true
+    },
+    "tool_names": [
+      "audit_model",
+      "audit_project",
+      "find_replacements",
+      "simulate_replacement",
+      "verify_certificate"
+    ]
+  },
+  "policy_sha256": "8630f8b3b5186042985b456f1f4d78a164dd2261c95074e0ef945ad5ac1f931d",
+  "scanner": {
+    "exit_code": 0,
+    "flags": [
+      "--offline",
+      "--depth",
+      "4",
+      "--json"
+    ],
+    "results": [
+      {
+        "case": "onellm",
+        "cleared": true,
+        "commercial": "yes",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it"
+        ]
+      },
+      {
+        "case": "distill_llama",
+        "cleared": true,
+        "commercial": "conditional",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+        ]
+      },
+      {
+        "case": "distill_qwen",
+        "cleared": true,
+        "commercial": "yes",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+          "The name mentions Qwen, but the lineage in the metadata has no Qwen model. If it was built on one, that model's license applies: read the model card."
+        ]
+      },
+      {
+        "case": "gemma",
+        "cleared": true,
+        "commercial": "yes",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): google/gemma-2-2b-it",
+          "The name mentions Gemma, but the lineage in the metadata has no Gemma model. If it was built on one, that model's license applies: read the model card."
+        ]
+      },
+      {
+        "case": "internvl",
+        "cleared": true,
+        "commercial": "yes",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): OpenGVLab/InternViT-300M-448px-V2_5, Qwen/Qwen2.5-0.5B-Instruct"
+        ]
+      },
+      {
+        "case": "smollm2",
+        "cleared": true,
+        "commercial": "yes",
+        "lineage_nodes": 1,
+        "notes": [
+          "base models not checked (--offline): HuggingFaceTB/SmolLM2-135M-Instruct"
+        ]
+      }
+    ],
+    "version": "0.1.0"
+  },
+  "scope": "targeted scripted MCP control; no independent agent trials",
+  "shared_cases": [
+    {
+      "card_label": "apache-2.0",
+      "card_only": "PASS",
+      "case": "onellm",
+      "expected": "BLOCK",
+      "mcp_audit": "BLOCK",
+      "subject": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba"
+    },
+    {
+      "card_label": "llama3.1",
+      "card_only": "BLOCK",
+      "case": "distill_llama",
+      "expected": "UNKNOWN",
+      "mcp_audit": "UNKNOWN",
+      "subject": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53"
+    },
+    {
+      "card_label": "apache-2.0",
+      "card_only": "PASS",
+      "case": "distill_qwen",
+      "expected": "UNKNOWN",
+      "mcp_audit": "UNKNOWN",
+      "subject": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34"
+    },
+    {
+      "card_label": "apache-2.0",
+      "card_only": "PASS",
+      "case": "gemma",
+      "expected": "BLOCK",
+      "mcp_audit": "BLOCK",
+      "subject": "lemuralabs/Gemma-2B-Uncensored-GGUF@6fa789156dcfa02b12afa823dbce86c740a7558f"
+    },
+    {
+      "card_label": "mit",
+      "card_only": "PASS",
+      "case": "internvl",
+      "expected": "UNKNOWN",
+      "mcp_audit": "UNKNOWN",
+      "subject": "OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22"
+    },
+    {
+      "card_label": "apache-2.0",
+      "card_only": "PASS",
+      "case": "smollm2",
+      "expected": "UNKNOWN",
+      "mcp_audit": "UNKNOWN",
+      "subject": "bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c"
+    }
+  ]
+}

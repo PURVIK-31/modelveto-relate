@@ -1,0 +1,66 @@
+# Foundation-origin candidates investigated on 2026-12-06 and NOT declared (reviewed by the coordinator; pending owner
+# validation, MV-021). Each stays UNDECLARED_ROOT / UNKNOWN unless better evidence appears. Not an input to any tool.
+format: mv-publisher-origin-rejections/1
+rejections:
+  - subject: hf:TinyLlama/TinyLlama-1.1B-Chat-v1.0@fe8a4ea1ffedaf415f4da2f062534de366a451e6
+    reason: derivation_declared
+    detail: >-
+      The card states "This is the chat model finetuned on top of TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+      but its metadata declares no base_model, so the graph has no ancestry edge to traverse. Declaring it a root would
+      contradict the publisher. Its parent (the intermediate 3T checkpoint) IS declared.
+  - subject: hf:mistralai/Mistral-7B-Instruct-v0.2@f34bdf28eac2f42ef39caa783a0790ca99ba9bc8
+    reason: derivation_declared
+    detail: >-
+      Instruct fine-tune of Mistral-7B-v0.2 per the card; no base_model metadata and no pretraining statement for this
+      model. Remains UNKNOWN (UNDECLARED_ROOT) together with its GGUF quantizations.
+  - subject: hf:microsoft/Phi-3-mini-4k-instruct-gguf@a64113399c2f6b8ad3e11c394733a2ddadaa7f33
+    reason: conversion_without_declared_base
+    detail: >-
+      Microsoft's own GGUF conversion of Phi-3-mini-4k-instruct, but the repository declares no base_model; a format
+      conversion is not a pretraining run, so it is not declared as a root (UNKNOWN until base_model metadata exists).
+  - subject: hf:allenai/OLMo-1B-hf@aee7752d9c08ee4775e9b0091426d8410e8f6a89
+    reason: conversion_of_other_repository
+    detail: >-
+      The card says the model "has been converted from allenai/OLMo-1B" (a different repository) without a base_model
+      declaration; the declared-root claim would hide that dependency. OLMo-2-0425-1B is declared instead.
+  - subject: hf:allenai/OLMo-2-1124-7B
+    reason: unresolvable_declared_parent
+    detail: >-
+      OLMo-2-1124-7B-SFT declares base_model "allenai/OLMo2-7B-1124", a renamed repository that redirects; ModelVeto
+      refuses cross-repository redirects, so the parent stays unresolved (UNRESOLVED_PARENT) and the 7B chain is
+      UNKNOWN. The 7B root itself was not captured.
+  - subject: hf:Qwen/Qwen2.5-0.5B (and 1.5B, 3B, 7B)
+    reason: external_document_not_cited
+    detail: >-
+      The Qwen2.5 technical report (arXiv:2412.15115) is not cited by the pinned cards (they cite only the Qwen2 report,
+      arXiv:2407.10671), so it cannot bind; the declarations rely on the card text alone (no per-model token budget).
+  - subject: hf:Qwen/Qwen3-*-Base
+    reason: external_document_cited_only_in_bibtex
+    detail: >-
+      arXiv:2505.09388 appears only in BibTeX; not used. Declarations rely on the pinned card text.
+  - subject: Qwen/Qwen2.5-3B, Qwen/Qwen2.5-3B-Instruct(-GGUF), TheBloke/phi-2-GGUF
+    reason: license_not_recognized
+    detail: >-
+      Declared roots or descendants whose card license is `other` (Qwen research license / unspecified). The root is
+      declared (Qwen2.5-3B) but the license rule returns UNKNOWN UNSUPPORTED_LICENSE_EXPRESSION, never PASS.
+  - subject: hf:microsoft/Phi-3.5-mini-instruct@2fe192450127e6a83f7441aef6e3ca586c338b77
+    reason: undeclared_predecessor_model
+    detail: >-
+      Withdrawn in the final evidence review (2026-12-06). The pinned card's Release Notes say "This is an update over
+      the June 2024 instruction-tuned Phi-3 Mini release based on valuable user feedback. The model used additional
+      post-training data" -- a predecessor in a different repository (Phi-3 Mini) that the root claim would hide. The
+      "Training data: 3.4T tokens" line does not exclude it. Stays UNDECLARED_ROOT / UNKNOWN.
+  - subject: hf:microsoft/Phi-3-mini-4k-instruct@f39ac1d28e925b323eae81227eaba4464caced4e
+    reason: undeclared_predecessor_revision
+    detail: >-
+      Withdrawn in the final evidence review (2026-12-06). The pinned card's Release Notes say "This is an update over
+      the original instruction-tuned Phi-3-mini release" and "The model used additional post-training data", and point
+      to the previous version at commit ff07dc01615f8113924aed013115ab2abd32115b. ModelVeto roots are revision-exact;
+      the card does not rule out that this revision continues from the earlier one, and it is an instruct model whose
+      base checkpoint was never published. Ambiguous, so not auto-approved; stays UNDECLARED_ROOT / UNKNOWN.
+  - subject: hf:Qwen/Qwen2.5-0.5B, 1.5B, 3B, 7B; hf:mistralai/Mistral-7B-v0.1
+    reason: reclassified_training_mentioned
+    detail: >-
+      Final evidence review (2026-12-06): the declarations remain in declarations.yaml as training_mentioned evidence
+      (the cards label the model a pretrained/base model but state no token budget or data mixture), which
+      publisher-documented-origin does not accept.

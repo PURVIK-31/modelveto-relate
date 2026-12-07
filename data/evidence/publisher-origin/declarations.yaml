@@ -1,0 +1,237 @@
+# Reviewed publisher-origin declarations (POLICY_SPEC §4.3). Input to `python -m app.evidence.publisher`.
+#
+# Each entry is a REVIEWED READING of publisher-authored documents about one exact revision. The capture tool
+# re-fetches every document, refuses unless each excerpt occurs verbatim, and refuses an external document unless
+# the subject's pinned model card cites it. The assertion class is the reviewer's classification:
+#   pretraining_declared  the publisher states it pretrained THIS model (named model, token budget / data mixture)
+#   training_mentioned    training is described without a pretraining run for this model (weak; not accepted)
+#   derivation_declared   the publisher states the model derives from another model (contradicts a root claim)
+#
+# What this is NOT: an organization attestation, an independent audit of training provenance, or a statement that
+# no other model's weights were used. The publisher documents below say the 135M/360M base models were trained on
+# 2T/4T tokens with a single-stage training approach; they do not use the words "from scratch". Under the
+# `publisher-documented-origin` policy that publisher declaration is accepted as foundation-root evidence; under
+# `strict-permissive` it is not (only org_attestation).
+format: mv-publisher-origin/1
+reviewed_by: Claude Code (integration coordinator), 2026-12-06; pending owner manual validation (MV-021)
+# 2026-12-06 coverage expansion (agent/claude-model-coverage): 23 further roots. Candidate excerpts were proposed by
+# research subagents, then every excerpt and classification was re-read against the pinned source text by the
+# coordinator and re-verified verbatim by the capture tool. `review_note` is reviewer commentary (ignored by the tool).
+# Rejected candidates and the reasons: data/evidence/publisher-origin/rejected.yaml.
+# FINAL EVIDENCE REVIEW (2026-12-06, coordinator, before integration): every pinned README was re-fetched (23/23
+# content hashes match the committed records) and re-read in full. Qwen2.5 x4 and Mistral-7B-v0.1 were reclassified
+# training_mentioned (no token budget / data mixture); Phi-3-mini-4k-instruct and Phi-3.5-mini-instruct were
+# withdrawn (their release notes describe each as an update over an earlier instruction-tuned release). See
+# MODEL_COVERAGE_REPORT.md section 0.
+declarations:
+  - subject: hf:HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2
+    documents:
+      - url: https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The 135M model was trained on 2 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack, along with new filtered datasets we curated and will release soon."
+          - "- **Pretraining tokens:** 2T"
+      - url: https://arxiv.org/html/2502.02737v1
+        family: arxiv:2502.02737
+        cited_by_card_as: https://arxiv.org/abs/2502.02737
+        assertion: pretraining_declared
+        excerpts:
+          - "we also trained two smaller models: SmolLM2-360M (360M parameters, trained on 4T tokens) and SmolLM2-135M (135M parameters, trained on 2T tokens)"
+          - "these smaller models benefited from a single-stage training approach with consistently high-quality data"
+  - subject: hf:HuggingFaceTB/SmolLM2-360M@f8027fd0eaeea54caa13c31d31b9fdc459c38b49
+    documents:
+      - url: https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The 360M model was trained on 4 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack, along with new filtered datasets we curated and will release soon."
+          - "- **Pretraining tokens:** 4T"
+      - url: https://arxiv.org/html/2502.02737v1
+        family: arxiv:2502.02737
+        cited_by_card_as: https://arxiv.org/abs/2502.02737
+        assertion: pretraining_declared
+        excerpts:
+          - "we also trained two smaller models: SmolLM2-360M (360M parameters, trained on 4T tokens) and SmolLM2-135M (135M parameters, trained on 2T tokens)"
+          - "these smaller models benefited from a single-stage training approach with consistently high-quality data"
+  - subject: hf:Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987
+    review_note: >-
+      FINAL EVIDENCE REVIEW 2026-12-06 (coordinator, independent re-read of the pinned card): RECLASSIFIED pretraining_declared -> training_mentioned. The card names this exact base model and labels its stage 'Pretraining', but gives no token budget and no data mixture for any pretraining run, which the pretraining_declared class requires (header). The Qwen2.5 report (arXiv:2412.15115) is not cited by the card, so nothing bindable supplies them. Kept as evidence; not accepted by publisher-documented-origin (root stays UNDECLARED_ROOT).
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen2.5-0.5B/resolve/060db6499f32faf8b98477b0a26969ef7d8b9987/README.md
+        assertion: training_mentioned
+        excerpts:
+          - "**This repo contains the base 0.5B Qwen2.5 model**, which has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+  - subject: hf:Qwen/Qwen2.5-1.5B@8faed761d45a263340a0528343f099c05c9a4323
+    review_note: >-
+      FINAL EVIDENCE REVIEW 2026-12-06 (coordinator, independent re-read of the pinned card): RECLASSIFIED pretraining_declared -> training_mentioned. The card names this exact base model and labels its stage 'Pretraining', but gives no token budget and no data mixture for any pretraining run, which the pretraining_declared class requires (header). The Qwen2.5 report (arXiv:2412.15115) is not cited by the card, so nothing bindable supplies them. Kept as evidence; not accepted by publisher-documented-origin (root stays UNDECLARED_ROOT).
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen2.5-1.5B/resolve/8faed761d45a263340a0528343f099c05c9a4323/README.md
+        assertion: training_mentioned
+        excerpts:
+          - "**This repo contains the base 1.5B Qwen2.5 model**, which has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+  - subject: hf:Qwen/Qwen2.5-3B@3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+    review_note: >-
+      FINAL EVIDENCE REVIEW 2026-12-06 (coordinator, independent re-read of the pinned card): RECLASSIFIED pretraining_declared -> training_mentioned. The card names this exact base model and labels its stage 'Pretraining', but gives no token budget and no data mixture for any pretraining run, which the pretraining_declared class requires (header). The Qwen2.5 report (arXiv:2412.15115) is not cited by the card, so nothing bindable supplies them. Kept as evidence; not accepted by publisher-documented-origin (root stays UNDECLARED_ROOT). Its license is NOT permissive (card license: other / qwen-research), so it is a declared root that the license rule BLOCKS.
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen2.5-3B/resolve/3aab1f1954e9cc14eb9509a215f9e5ca08227a9b/README.md
+        assertion: training_mentioned
+        excerpts:
+          - "**This repo contains the base 3B Qwen2.5 model**, which has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+  - subject: hf:Qwen/Qwen2.5-7B@d149729398750b98c0af14eb82c78cfe92750796
+    review_note: >-
+      FINAL EVIDENCE REVIEW 2026-12-06 (coordinator, independent re-read of the pinned card): RECLASSIFIED pretraining_declared -> training_mentioned. The card names this exact base model and labels its stage 'Pretraining', but gives no token budget and no data mixture for any pretraining run, which the pretraining_declared class requires (header). The Qwen2.5 report (arXiv:2412.15115) is not cited by the card, so nothing bindable supplies them. Kept as evidence; not accepted by publisher-documented-origin (root stays UNDECLARED_ROOT).
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen2.5-7B/resolve/d149729398750b98c0af14eb82c78cfe92750796/README.md
+        assertion: training_mentioned
+        excerpts:
+          - "**This repo contains the base 7B Qwen2.5 model**, which has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+  - subject: hf:Qwen/Qwen3-0.6B-Base@da87bfb608c14b7cf20ba1ce41287e8de496c0cd
+    review_note: >-
+      Names this exact base model, training stage Pretraining, and the family pretraining corpus (36T tokens, stated for Qwen3 generally rather than per size). The arXiv report is cited only in BibTeX and was not used.
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen3-0.6B-Base/resolve/da87bfb608c14b7cf20ba1ce41287e8de496c0cd/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "**Qwen3-0.6B-Base** has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+          - "Qwen3 is pre-trained on 36 trillion tokens across 119 languages"
+  - subject: hf:Qwen/Qwen3-1.7B-Base@ea980cb0a6c2ae4b936e82123acc929f1cec04c1
+    review_note: >-
+      Names this exact base model, training stage Pretraining, and the family pretraining corpus (36T tokens, stated for Qwen3 generally rather than per size). The arXiv report is cited only in BibTeX and was not used.
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen3-1.7B-Base/resolve/ea980cb0a6c2ae4b936e82123acc929f1cec04c1/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "**Qwen3-1.7B-Base** has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+          - "Qwen3 is pre-trained on 36 trillion tokens across 119 languages"
+  - subject: hf:Qwen/Qwen3-4B-Base@906bfd4b4dc7f14ee4320094d8b41684abff8539
+    review_note: >-
+      Names this exact base model, training stage Pretraining, and the family pretraining corpus (36T tokens, stated for Qwen3 generally rather than per size). The arXiv report is cited only in BibTeX and was not used.
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen3-4B-Base/resolve/906bfd4b4dc7f14ee4320094d8b41684abff8539/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "**Qwen3-4B-Base** has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+          - "Qwen3 is pre-trained on 36 trillion tokens across 119 languages"
+  - subject: hf:Qwen/Qwen3-8B-Base@49e3418fbbbca6ecbdf9608b4d22e5a407081db4
+    review_note: >-
+      Names this exact base model, training stage Pretraining, and the family pretraining corpus (36T tokens, stated for Qwen3 generally rather than per size). The arXiv report is cited only in BibTeX and was not used.
+    documents:
+      - url: https://huggingface.co/Qwen/Qwen3-8B-Base/resolve/49e3418fbbbca6ecbdf9608b4d22e5a407081db4/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "**Qwen3-8B-Base** has the following features: - Type: Causal Language Models - Training Stage: Pretraining"
+          - "Qwen3 is pre-trained on 36 trillion tokens across 119 languages"
+  - subject: hf:microsoft/phi-2@810d367871c1d460086d9f82db8696f2e0a0fcd0
+    review_note: >-
+      The card's own Training section gives this model's training token count and data mixture.
+    documents:
+      - url: https://huggingface.co/microsoft/phi-2/resolve/810d367871c1d460086d9f82db8696f2e0a0fcd0/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "* Training tokens: 1.4T tokens"
+          - "* Dataset size: 250B tokens, combination of NLP synthetic data created by AOAI GPT-3.5 and filtered web data from Falcon RefinedWeb and SlimPajama"
+  - subject: hf:TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T@59f6f375b26bde864a6ca194a9a3044570490064
+    review_note: >-
+      The project statement plus this checkpoint's row in the card's 'Pretrain Tokens' table. The card adopts Llama 2's architecture and tokenizer; it does not state that any other model's weights were used.
+    documents:
+      - url: https://huggingface.co/TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T/resolve/59f6f375b26bde864a6ca194a9a3044570490064/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The TinyLlama project aims to **pretrain** a **1.1B Llama model on 3 trillion tokens**."
+          - "| TinyLlama-1.1B-intermediate-step-1431k-3T | 3T |"
+  - subject: hf:mistralai/Mistral-7B-v0.1@27d67f1b5f57dc0953326b2601d68371d40ea8da
+    review_note: >-
+      FINAL EVIDENCE REVIEW 2026-12-06 (coordinator): RECLASSIFIED pretraining_declared -> training_mentioned. 'a pretrained generative text model' / 'a pretrained base model' describes the model type (a base model); the card gives no token budget, no data mixture and no description of a pretraining run, and the cited paper is unversioned on the card. Kept as evidence; not accepted (root stays UNDECLARED_ROOT). Repository not gated at capture.
+    documents:
+      - url: https://huggingface.co/mistralai/Mistral-7B-v0.1/resolve/27d67f1b5f57dc0953326b2601d68371d40ea8da/README.md
+        assertion: training_mentioned
+        excerpts:
+          - "The Mistral-7B-v0.1 Large Language Model (LLM) is a pretrained generative text model with 7 billion parameters."
+          - "Mistral 7B is a pretrained base model and therefore does not have any moderation mechanisms."
+  - subject: hf:HuggingFaceTB/SmolLM2-1.7B@effd688a12921b4cc83e3312b6feb579f70f9c71
+    review_note: >-
+      Same publisher wording as the accepted SmolLM2-135M/360M declarations.
+    documents:
+      - url: https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/resolve/effd688a12921b4cc83e3312b6feb579f70f9c71/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "It was trained on 11 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack"
+          - "- **Pretraining tokens:** 11T"
+  - subject: hf:HuggingFaceTB/SmolLM-135M@1d461723eec654e65efdc40cf49301c89c0c92f4
+    review_note: >-
+      Card states the repository is a transformers conversion of the publisher's own trained (nanotron) checkpoint, with a small noted performance difference; no other model repository is named.
+    documents:
+      - url: https://huggingface.co/HuggingFaceTB/SmolLM-135M/resolve/1d461723eec654e65efdc40cf49301c89c0c92f4/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "- **Pretraining steps:** 600k - **Pretraining tokens:** 600B"
+  - subject: hf:HuggingFaceTB/SmolLM-360M@59f7ef243ee09a72cbc14cb054393a3e3b771d41
+    review_note: >-
+      Same as SmolLM-135M (conversion of the publisher's own nanotron checkpoint).
+    documents:
+      - url: https://huggingface.co/HuggingFaceTB/SmolLM-360M/resolve/59f7ef243ee09a72cbc14cb054393a3e3b771d41/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "- **Pretraining steps:** 600k - **Pretraining tokens:** 600B"
+  - subject: hf:allenai/OLMo-2-0425-1B@a1847dff35000b4271fa70afc5db10fd29fedbdf
+    review_note: >-
+      Pretraining data mixture plus this model's row in the card's 'Training Tokens' table.
+    documents:
+      - url: https://huggingface.co/allenai/OLMo-2-0425-1B/resolve/a1847dff35000b4271fa70afc5db10fd29fedbdf/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "OLMo 2 was pre-trained on [OLMo-mix-1124](https://huggingface.co/datasets/allenai/olmo-mix-1124)"
+          - "| [OLMo 2-1B](https://huggingface.co/allenai/OLMo-2-0425-1B) | 4 Trillion |"
+  - subject: hf:EleutherAI/pythia-160m@50f5173d932e8e61f858120bcb800b97af589f46
+    review_note: >-
+      Model-named training statement; the token count sentence is shared across the Pythia suite card text.
+    documents:
+      - url: https://huggingface.co/EleutherAI/pythia-160m/resolve/50f5173d932e8e61f858120bcb800b97af589f46/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The Pile was **not** deduplicated before being used to train Pythia-160M."
+          - "model saw 299,892,736,000 tokens during training"
+  - subject: hf:EleutherAI/pythia-410m@9879c9b5f8bea9051dcb0e68dff21493d67e9d4f
+    review_note: >-
+      As pythia-160m.
+    documents:
+      - url: https://huggingface.co/EleutherAI/pythia-410m/resolve/9879c9b5f8bea9051dcb0e68dff21493d67e9d4f/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The Pile was **not** deduplicated before being used to train Pythia-410M."
+          - "model saw 299,892,736,000 tokens during training"
+  - subject: hf:EleutherAI/pythia-1b@f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2
+    review_note: >-
+      As pythia-160m.
+    documents:
+      - url: https://huggingface.co/EleutherAI/pythia-1b/resolve/f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "The Pile was **not** deduplicated before being used to train Pythia-1B."
+          - "model saw 299,892,736,000 tokens during training"
+  - subject: hf:EleutherAI/gpt-neo-125m@21def0189f5705e2521767faed922f1f15e7d7db
+    review_note: >-
+      Model-named training data and token budget.
+    documents:
+      - url: https://huggingface.co/EleutherAI/gpt-neo-125m/resolve/21def0189f5705e2521767faed922f1f15e7d7db/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "GPT-Neo 125M was trained on the Pile, a large scale curated dataset created by EleutherAI for the purpose of training this model."
+          - "This model was trained on the Pile for 300 billion tokens over 572,300 steps."
+  - subject: hf:EleutherAI/gpt-neo-1.3B@dbe59a7f4a88d01d1ba9798d78dbe3fe038792c8
+    review_note: >-
+      Model-named training data and token budget.
+    documents:
+      - url: https://huggingface.co/EleutherAI/gpt-neo-1.3B/resolve/dbe59a7f4a88d01d1ba9798d78dbe3fe038792c8/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "GPT-Neo 1.3B was trained on the Pile, a large scale curated dataset created by EleutherAI for the purpose of training this model."
+          - "This model was trained on the Pile for 380 billion tokens over 362,000 steps."
+  - subject: hf:EleutherAI/gpt-j-6b@47e169305d2e8376be1d31e765533382721b2cc1
+    review_note: >-
+      Model-named training data and token budget.
+    documents:
+      - url: https://huggingface.co/EleutherAI/gpt-j-6b/resolve/47e169305d2e8376be1d31e765533382721b2cc1/README.md
+        assertion: pretraining_declared
+        excerpts:
+          - "GPT-J 6B was trained on [the Pile](https://pile.eleuther.ai), a large-scale curated dataset created by [EleutherAI](https://www.eleuther.ai)."
+          - "This model was trained for 402 billion tokens over 383,500 steps on TPU v3-256 pod."

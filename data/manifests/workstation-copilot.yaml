@@ -1,0 +1,19 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence (model-coverage scenario 3).
+# The application is invented; every model fact comes from pinned Hugging Face evidence in data/modelveto.rl.
+# Requirements use only constraints the captured evidence can check (task, architecture, parameter budget, format).
+application:
+  id: app:workstation-copilot
+  name: Workstation copilot (illustrative wiring)
+  description: Developer copilot running an ~8B GGUF locally.
+  synthetic: true
+slots:
+  - name: chat
+    model:
+      repo_id: bartowski/Meta-Llama-3.1-8B-Instruct-GGUF
+      revision: 'bf5b95e96dac0462e2a09145ec66cae9a3f12067'
+      artifact: Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
+    requirements:
+      task: text-generation
+      allowed_architectures: ["llama", "qwen2", "qwen3", "olmo2"]
+      max_params: 9000000000
+      allowed_formats: ["gguf"]

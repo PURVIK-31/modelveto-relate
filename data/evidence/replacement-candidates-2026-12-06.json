@@ -1,0 +1,477 @@
+{
+  "artifacts": [
+    {
+      "cache_hit": false,
+      "id": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "path": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "result": {
+        "base_models": [],
+        "bytes_transferred": 4000000,
+        "elapsed_ms": 1757,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.basename": "smollm2",
+          "general.file_type": 15,
+          "general.finetune": "8k-lc100k-mix1-ep2",
+          "general.license": "apache-2.0",
+          "general.name": "Smollm2 135M 8k Lc100K Mix1 Ep2",
+          "general.quantization_version": 2,
+          "general.size_label": "135M",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.basename",
+          "general.file_type",
+          "general.finetune",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 37,
+        "parameter_count": 134515008,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 4,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 272,
+        "url": "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/SmolLM2-135M-Instruct-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:08:27.924677+00:00"
+    },
+    {
+      "cache_hit": true,
+      "id": "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+      "path": "smollm2-360m-instruct-q8_0.gguf",
+      "result": {
+        "base_models": [],
+        "bytes_transferred": 4000000,
+        "elapsed_ms": 1689,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.basename": "smollm2",
+          "general.file_type": 7,
+          "general.finetune": "8k-lc100k-mix1-ep2",
+          "general.license": "apache-2.0",
+          "general.name": "Smollm2 360M 8k Lc100K Mix1 Ep2",
+          "general.quantization_version": 2,
+          "general.size_label": "360M",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.basename",
+          "general.file_type",
+          "general.finetune",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 33,
+        "parameter_count": 361821120,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 4,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 290,
+        "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/smollm2-360m-instruct-q8_0.gguf"
+      },
+      "retrieved_at": "2026-12-06T10:05:37.157740+00:00"
+    }
+  ],
+  "cycles": [],
+  "discovery": [],
+  "finished": "2026-12-06T10:08:27.955098+00:00",
+  "gaps": {},
+  "metrics": {
+    "gguf_body_bytes": 4000000,
+    "gguf_requests": 4,
+    "hub_body_bytes": 13035,
+    "hub_cache_hits": 14,
+    "hub_requests": 3
+  },
+  "models": [
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "HuggingFaceTB/SmolLM2-135M-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:HuggingFaceTB/SmolLM2-135M-Instruct",
+        "base_model:quantized:HuggingFaceTB/SmolLM2-135M-Instruct",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/bartowski/SmolLM2-135M-Instruct-GGUF/revision/09816acd5d99df7be770d85ea30822623dab342c",
+      "id": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "pinned_claims": {
+        "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:08:25.653527+00:00",
+      "sha": "09816acd5d99df7be770d85ea30822623dab342c",
+      "sources": {
+        "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:08:25.653527+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/README.md": {
+          "bytes_read": 10039,
+          "retrieved_at": "2026-12-06T10:08:26.032373+00:00",
+          "sha256": "09b1f05942d11f5c47aac9789dde6fa8e431cdd541028532a7fb6f1c0e63d939"
+        },
+        "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:08:25.653527+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:08:25.653527+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "HuggingFaceTB/SmolLM2-135M"
+        ],
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "HuggingFaceTB/SmolLM2-135M"
+      ],
+      "hub_tags": [
+        "base_model:HuggingFaceTB/SmolLM2-135M",
+        "base_model:quantized:HuggingFaceTB/SmolLM2-135M",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-135M-Instruct/revision/12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "pinned_claims": {
+        "base_model": "[\"HuggingFaceTB/SmolLM2-135M\"]",
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:05:34.485104+00:00",
+      "sha": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "sources": {
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.485104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/README.md": {
+          "bytes_read": 6772,
+          "retrieved_at": "2026-12-06T10:05:35.343627+00:00",
+          "sha256": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4"
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.485104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/config.json": {
+          "bytes_read": 861,
+          "retrieved_at": "2026-12-06T10:05:36.070471+00:00",
+          "sha256": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "license": "apache-2.0"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-135M",
+      "id": "HuggingFaceTB/SmolLM2-135M",
+      "pinned_claims": {
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+      "sha": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "sources": {
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/README.md": {
+          "bytes_read": 6340,
+          "retrieved_at": "2026-12-06T10:05:35.343627+00:00",
+          "sha256": "d1ba68cae64a89b6b434b11526e6e2271ee5ffd2c914ec35ed515f9d84c6085c"
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/resolve/93efa2f097d58c2a74874c7e644dbc9b0cee75a2/config.json": {
+          "bytes_read": 704,
+          "retrieved_at": "2026-12-06T10:05:36.329632+00:00",
+          "sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "HuggingFaceTB/SmolLM2-360M-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:HuggingFaceTB/SmolLM2-360M-Instruct",
+        "base_model:quantized:HuggingFaceTB/SmolLM2-360M-Instruct",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+      "id": "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+      "pinned_claims": {
+        "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": null,
+      "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+      "sha": "593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
+      "sources": {
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/README.md": {
+          "bytes_read": 1847,
+          "retrieved_at": "2026-12-06T10:05:35.344628+00:00",
+          "sha256": "5d65a9f761fb64443b565d247593aa3d4ec0f06633a0e16c0231625cdba6a7cd"
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.486104+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "HuggingFaceTB/SmolLM2-360M"
+        ],
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "HuggingFaceTB/SmolLM2-360M"
+      ],
+      "hub_tags": [
+        "base_model:HuggingFaceTB/SmolLM2-360M",
+        "base_model:quantized:HuggingFaceTB/SmolLM2-360M",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct",
+      "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "pinned_claims": {
+        "base_model": "[\"HuggingFaceTB/SmolLM2-360M\"]",
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:05:34.745864+00:00",
+      "sha": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "sources": {
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.745864+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/README.md": {
+          "bytes_read": 7304,
+          "retrieved_at": "2026-12-06T10:05:35.344628+00:00",
+          "sha256": "6b88794416ac9da8f254ebb0bec228967a2bdd0badf9a2853863928b25facd95"
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.745864+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/config.json": {
+          "bytes_read": 846,
+          "retrieved_at": "2026-12-06T10:05:36.560608+00:00",
+          "sha256": "224f72354f10d617a359cc82ad15a3c96e866b9b2ffadb81997eeea9e88e22ee"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "license": "apache-2.0"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M",
+      "id": "HuggingFaceTB/SmolLM2-360M",
+      "pinned_claims": {
+        "license": "apache-2.0"
+      },
+      "pipeline_tag": "text-generation",
+      "retrieved_at": "2026-12-06T10:05:34.987564+00:00",
+      "sha": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+      "sources": {
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.987564+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/README.md": {
+          "bytes_read": 6623,
+          "retrieved_at": "2026-12-06T10:05:36.438079+00:00",
+          "sha256": "631f842e4a02262e07fc522ede86c816114541319dea53dbf86bac4539a24ac9"
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T10:05:34.987564+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/HuggingFaceTB/SmolLM2-360M/resolve/f8027fd0eaeea54caa13c31d31b9fdc459c38b49/config.json": {
+          "bytes_read": 689,
+          "retrieved_at": "2026-12-06T10:05:37.297862+00:00",
+          "sha256": "34f7801487078de7e434e19162c497e5cc6ff397080e40e8586627cb68a5168a"
+        }
+      }
+    }
+  ],
+  "sample": "real",
+  "seeds": [
+    "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "HuggingFaceTB/SmolLM2-135M",
+    "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+    "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "HuggingFaceTB/SmolLM2-360M"
+  ],
+  "started": "2026-12-06T10:08:25.594380+00:00"
+}

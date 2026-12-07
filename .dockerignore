@@ -1,0 +1,20 @@
+# Build context for the API image: only backend/, data/ (selected files) and LICENSE are copied.
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+.git
+.tmp
+tmp
+scratch
+.env
+.env.*
+**/*.rl
+!data/modelveto.rl
+data/cache
+data/raw
+frontend
+tools
+graphify-out
+collaboration

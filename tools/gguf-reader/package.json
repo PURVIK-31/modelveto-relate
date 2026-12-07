@@ -1,0 +1,17 @@
+{
+  "name": "modelveto-gguf-reader",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ModelVeto revision-pinned, byte-capped remote GGUF header reader.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@huggingface/gguf": "0.4.6"
+  }
+}

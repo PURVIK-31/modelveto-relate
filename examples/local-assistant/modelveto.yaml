@@ -1,0 +1,21 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence.
+# The application is invented for the demo; every model fact comes from pinned Hugging Face evidence.
+# Requirements use only constraints the captured evidence can check: task (Hub pipeline_tag), architecture (Hub
+# gguf.architecture: the deployed runtime loads llama-architecture GGUF), parameter budget (Hub gguf.total) and
+# artifact format. The slot pins the exact artifact file; a replacement must name its own artifact.
+application:
+  id: app:demo-local-assistant
+  name: Local assistant (illustrative wiring)
+  description: On-device chat assistant that ships a quantized GGUF model. Wiring is illustrative.
+  synthetic: true
+slots:
+  - name: chat
+    model:
+      repo_id: DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF
+      revision: 'a943905f9d0fe4bb21beaca5702b9e75cd9e16ba'
+      artifact: onellm-doey-v1-llama-3.2-1b-it-q8_0.gguf
+    requirements:
+      task: text-generation
+      allowed_architectures: [llama]
+      max_params: 2000000000
+      allowed_formats: [gguf]

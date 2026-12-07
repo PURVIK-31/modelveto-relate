@@ -1,0 +1,24 @@
+name: acme-illustrative-strict
+version: 1
+description: >-
+  ILLUSTRATIVE EXAMPLE — fictional organization ACME Corp. The same license allowlist, traversal bounds and slot
+  enforcement as strict-permissive; a foundation root is established ONLY by an attestation from ACME's own
+  organization registry (data/org-registries/acme-illustrative.yaml), which is fictional and applied only in a
+  rolled-back transaction for this policy. Results under this policy are a demonstration of the organization-attestation
+  workflow, not genuine independent attestations. Policy decision support, not legal advice.
+license_normalization: default-v1
+rules:
+  - key: license-allowlist
+    kind: license_allowlist
+    allow: [apache-2.0, mit, bsd-3-clause]
+    deny: []
+  - key: ancestry-complete
+    kind: ancestry_completeness
+    accepted_foundation_sources: [org_attestation]
+    organization_registry: acme-illustrative
+  - key: traversal-bounds
+    kind: traversal_limits
+    max_depth: 12
+    max_nodes: 500
+  - key: slot-fit
+    kind: slot_requirements

@@ -1,0 +1,72 @@
+{
+  "backend_suite": {
+    "deselected_network": 2,
+    "passed": 245,
+    "skip_reason": "symlink creation not permitted",
+    "skipped": 1
+  },
+  "commit": "4e0fd1fa725f575055a5aa65e61652d206eb2ec8",
+  "committed_replacement_bundle": {
+    "native_replay_checks": 8,
+    "native_replay_passed": 8,
+    "offline_verification": "VERIFIED",
+    "refetch_checked": 122,
+    "refetch_matched": 122,
+    "refetch_requests": 24,
+    "refetch_result": "VERIFIED",
+    "refetch_skipped": 28
+  },
+  "engine_version": "0.3.0",
+  "policies": {
+    "policy:publisher-documented-origin@1": "a0975fafcec3b16e36f13485a41b046d1f2a14e3057bffb705d29dcad57575b3",
+    "policy:strict-permissive@1": "8630f8b3b5186042985b456f1f4d78a164dd2261c95074e0ef945ad5ac1f931d"
+  },
+  "runtime": {
+    "mcp": "2.3.0",
+    "node_gguf_parser": "0.4.6",
+    "platform": "Windows",
+    "python": "3.12.14",
+    "relate_db": "1.5.0"
+  },
+  "scripted_mcp": [
+    {
+      "best_candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+      "best_candidate_verdict": "PASS",
+      "graph_hash_prefixes": {
+        "after": "dc8aa868a6cb",
+        "before": "dc8aa868a6cb",
+        "during": "61a98c6833bb"
+      },
+      "policy": "policy:publisher-documented-origin@1",
+      "project": "BLOCK",
+      "recomputed": "PASS",
+      "repository": "BLOCK",
+      "rollback_restored": true,
+      "simulation": [
+        "BLOCK",
+        "PASS"
+      ],
+      "verification": "VERIFIED"
+    },
+    {
+      "best_candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+      "best_candidate_verdict": "UNKNOWN",
+      "graph_hash_prefixes": {
+        "after": "dc8aa868a6cb",
+        "before": "dc8aa868a6cb",
+        "during": "61a98c6833bb"
+      },
+      "policy": "policy:strict-permissive@1",
+      "project": "BLOCK",
+      "recomputed": "UNKNOWN",
+      "repository": "BLOCK",
+      "rollback_restored": true,
+      "simulation": [
+        "BLOCK",
+        "UNKNOWN"
+      ],
+      "verification": "VERIFIED"
+    }
+  ],
+  "tag": "v0.1.0-mvp"
+}

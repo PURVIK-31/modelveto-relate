@@ -1,0 +1,19 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence (model-coverage scenario 4).
+# The application is invented; every model fact comes from pinned Hugging Face evidence in data/modelveto.rl.
+# Requirements use only constraints the captured evidence can check (task, architecture, parameter budget, format).
+application:
+  id: app:research-notebook
+  name: Research notebook assistant (illustrative wiring)
+  description: Notebook assistant shipping a 3-4B GGUF whose license string must be recognized.
+  synthetic: true
+slots:
+  - name: assistant
+    model:
+      repo_id: Qwen/Qwen2.5-3B-Instruct-GGUF
+      revision: '7dabda4d13d513e3e842b20f0d435c732f172cbe'
+      artifact: qwen2.5-3b-instruct-q4_k_m.gguf
+    requirements:
+      task: text-generation
+      allowed_architectures: ["qwen2", "qwen3", "phi3", "llama"]
+      max_params: 4100000000
+      allowed_formats: ["gguf"]

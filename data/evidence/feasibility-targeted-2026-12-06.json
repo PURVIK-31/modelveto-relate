@@ -1,0 +1,1255 @@
+{
+  "artifacts": [
+    {
+      "cache_hit": false,
+      "id": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
+      "path": "DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "DeepSeek R1 Distill Llama 8B",
+            "organization": "Deepseek Ai",
+            "repo_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+          }
+        ],
+        "bytes_transferred": 10000000,
+        "elapsed_ms": 3685,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.base_model.count": 1,
+          "general.basename": "Deepseek-R1-Distill-Llama-8B",
+          "general.file_type": 15,
+          "general.license": "mit",
+          "general.name": "Deepseek-R1-Distill-Llama-8B",
+          "general.quantization_version": 2,
+          "general.size_label": "8B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 43,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 10,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 292,
+        "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/615f8936e16dfde29dcc00be71145d4d5ce8ed53/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T09:42:46.187877+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+      "path": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "DeepSeek R1 Distill Qwen 1.5B",
+            "organization": "Deepseek Ai",
+            "repo_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+          }
+        ],
+        "bytes_transferred": 8000000,
+        "elapsed_ms": 3230,
+        "error": null,
+        "general": {
+          "general.architecture": "qwen2",
+          "general.base_model.count": 1,
+          "general.basename": "Deepseek-R1-Distill-Qwen-1.5B",
+          "general.file_type": 15,
+          "general.license": "mit",
+          "general.name": "Deepseek-R1-Distill-Qwen-1.5B",
+          "general.quantization_version": 2,
+          "general.size_label": "1.5B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 38,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 8,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 339,
+        "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/3cb4d15544a2a5e07439592b9a0965b6445fbd34/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T09:42:49.530849+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "lemuralabs/Gemma-2B-Uncensored-GGUF",
+      "path": "Gemma-2B-Uncensored-Q4_K_M.gguf",
+      "result": {
+        "base_models": [],
+        "bytes_transferred": 8000000,
+        "elapsed_ms": 4702,
+        "error": null,
+        "general": {
+          "general.architecture": "gemma",
+          "general.basename": "Nidum-Limitless-Gemma",
+          "general.file_type": 15,
+          "general.name": "Nidum Limitless Gemma 2B",
+          "general.quantization_version": 2,
+          "general.size_label": "2B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.basename",
+          "general.file_type",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 33,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 8,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 164,
+        "url": "https://huggingface.co/lemuralabs/Gemma-2B-Uncensored-GGUF/resolve/6fa789156dcfa02b12afa823dbce86c740a7558f/Gemma-2B-Uncensored-Q4_K_M.gguf"
+      },
+      "retrieved_at": "2026-12-06T09:42:54.351427+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF",
+      "path": "onellm-doey-v1-llama-3.2-1b-it-q8_0.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "Llama 3.2 1B Instruct",
+            "organization": "Meta Llama",
+            "repo_url": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct"
+          }
+        ],
+        "bytes_transferred": 10000000,
+        "elapsed_ms": 8861,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.base_model.count": 1,
+          "general.basename": "OneLLM-Doey-V1-Llama-3.2",
+          "general.file_type": 7,
+          "general.finetune": "it",
+          "general.license": "apache-2.0",
+          "general.name": "OneLLM Doey V1 Llama 3.2 1B It",
+          "general.quantization_version": 2,
+          "general.size_label": "1B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.finetune",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 36,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 10,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 147,
+        "url": "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/resolve/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba/onellm-doey-v1-llama-3.2-1b-it-q8_0.gguf"
+      },
+      "retrieved_at": "2026-12-06T09:43:03.332281+00:00"
+    },
+    {
+      "cache_hit": false,
+      "id": "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF",
+      "path": "onellm-doey-chatqa-v1-llama-3.2-1b-q8_0.gguf",
+      "result": {
+        "base_models": [
+          {
+            "index": 0,
+            "name": "Llama 3.2 1B Instruct",
+            "organization": "Meta Llama",
+            "repo_url": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct"
+          }
+        ],
+        "bytes_transferred": 10000000,
+        "elapsed_ms": 6507,
+        "error": null,
+        "general": {
+          "general.architecture": "llama",
+          "general.base_model.count": 1,
+          "general.basename": "OneLLM-Doey-ChatQA-V1-Llama-3.2",
+          "general.file_type": 7,
+          "general.license": "apache-2.0",
+          "general.name": "OneLLM Doey ChatQA V1 Llama 3.2 1B",
+          "general.quantization_version": 2,
+          "general.size_label": "1B",
+          "general.type": "model"
+        },
+        "keys_present": [
+          "general.architecture",
+          "general.base_model.0.name",
+          "general.base_model.0.organization",
+          "general.base_model.0.repo_url",
+          "general.base_model.count",
+          "general.basename",
+          "general.file_type",
+          "general.license",
+          "general.name",
+          "general.quantization_version",
+          "general.size_label",
+          "general.type"
+        ],
+        "kv_count": 39,
+        "parameter_count": null,
+        "parser": "@huggingface/gguf",
+        "parser_version": "0.4.6",
+        "requests": 10,
+        "schema": "mv-gguf-header/1",
+        "status": "ok",
+        "tensor_count": 147,
+        "url": "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/resolve/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee/onellm-doey-chatqa-v1-llama-3.2-1b-q8_0.gguf"
+      },
+      "retrieved_at": "2026-12-06T09:43:09.969919+00:00"
+    }
+  ],
+  "cycles": [],
+  "discovery": [],
+  "finished": "2026-12-06T09:43:09.971916+00:00",
+  "gaps": {
+    "OpenGVLab/InternViT-300M-448px": "depth_limit",
+    "Qwen/Qwen2.5-0.5B": "depth_limit",
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": "depth_limit"
+  },
+  "metrics": {
+    "gguf_body_bytes": 46000000,
+    "gguf_requests": 46,
+    "hub_body_bytes": 427089,
+    "hub_cache_hits": 0,
+    "hub_requests": 72
+  },
+  "models": [
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "license": "llama3.1"
+      },
+      "hub_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+      ],
+      "hub_tags": [
+        "base_model:deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "base_model:quantized:deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "license:llama3.1"
+      ],
+      "hub_url": "https://huggingface.co/api/models/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/revision/615f8936e16dfde29dcc00be71145d4d5ce8ed53",
+      "id": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
+      "pinned_claims": {
+        "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "license": "llama3.1"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.288486+00:00",
+      "sha": "615f8936e16dfde29dcc00be71145d4d5ce8ed53",
+      "sources": {
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/615f8936e16dfde29dcc00be71145d4d5ce8ed53/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.288486+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/615f8936e16dfde29dcc00be71145d4d5ce8ed53/README.md": {
+          "bytes_read": 25969,
+          "retrieved_at": "2026-12-06T09:42:42.384325+00:00",
+          "sha256": "253ece2c2ca3f0b9cd820d7ef06f0fb97544f893d978c0f8f689eb660be7d709"
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/615f8936e16dfde29dcc00be71145d4d5ce8ed53/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.288486+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/615f8936e16dfde29dcc00be71145d4d5ce8ed53/config.json": {
+          "bytes_read": 826,
+          "retrieved_at": "2026-12-06T09:42:43.122144+00:00",
+          "sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "hub_tags": [
+        "base_model:deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "base_model:quantized:deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/revision/3cb4d15544a2a5e07439592b9a0965b6445fbd34",
+      "id": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+      "pinned_claims": {
+        "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.290007+00:00",
+      "sha": "3cb4d15544a2a5e07439592b9a0965b6445fbd34",
+      "sources": {
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/3cb4d15544a2a5e07439592b9a0965b6445fbd34/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.290007+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/3cb4d15544a2a5e07439592b9a0965b6445fbd34/README.md": {
+          "bytes_read": 24744,
+          "retrieved_at": "2026-12-06T09:42:42.385328+00:00",
+          "sha256": "b0f94d4b228b3c370c19f4ef2d1c56181082d761cb663f3748605a9d9a2f87c6"
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/3cb4d15544a2a5e07439592b9a0965b6445fbd34/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.290007+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/3cb4d15544a2a5e07439592b9a0965b6445fbd34/config.json": {
+          "bytes_read": 679,
+          "retrieved_at": "2026-12-06T09:42:43.122144+00:00",
+          "sha256": "37bd455e9679d2959536270fed49d25cc7c290a64f6e52abb97c71345a9cee41"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "ok",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "license": "mit"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:mit"
+      ],
+      "hub_url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/revision/6a6f4aa4197940add57724a7707d069478df56b1",
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "pinned_claims": {
+        "license": "mit"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.290007+00:00",
+      "sha": "6a6f4aa4197940add57724a7707d069478df56b1",
+      "sources": {
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/resolve/6a6f4aa4197940add57724a7707d069478df56b1/LICENSE": {
+          "bytes_read": 1064,
+          "retrieved_at": "2026-12-06T09:42:44.318689+00:00",
+          "sha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7"
+        },
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/resolve/6a6f4aa4197940add57724a7707d069478df56b1/README.md": {
+          "bytes_read": 15994,
+          "retrieved_at": "2026-12-06T09:42:42.385328+00:00",
+          "sha256": "d26d26ddb518fee60c6c6bf7a708bd751b1619d93a4944f188143693d956c77f"
+        },
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/resolve/6a6f4aa4197940add57724a7707d069478df56b1/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.290007+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/resolve/6a6f4aa4197940add57724a7707d069478df56b1/config.json": {
+          "bytes_read": 826,
+          "retrieved_at": "2026-12-06T09:42:43.591557+00:00",
+          "sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "ok",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "gated"
+      },
+      "gated": "manual",
+      "hub_claims": {
+        "license": "llama3.1"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:llama3.1"
+      ],
+      "hub_url": "https://huggingface.co/api/models/meta-llama/Llama-3.1-8B/revision/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "id": "meta-llama/Llama-3.1-8B",
+      "pinned_claims": {
+        "license": "llama3.1"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.291012+00:00",
+      "sha": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "sources": {
+        "https://huggingface.co/meta-llama/Llama-3.1-8B/resolve/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/LICENSE": {
+          "bytes_read": 7627,
+          "retrieved_at": "2026-12-06T09:42:43.693098+00:00",
+          "sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369"
+        },
+        "https://huggingface.co/meta-llama/Llama-3.1-8B/resolve/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/README.md": {
+          "bytes_read": 40883,
+          "retrieved_at": "2026-12-06T09:42:42.385328+00:00",
+          "sha256": "6615eaa410934067ed31834ab66285acb0dc2d0a36056771601dad47efce194a"
+        },
+        "https://huggingface.co/meta-llama/Llama-3.1-8B/resolve/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.291012+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/meta-llama/Llama-3.1-8B/resolve/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:43.122144+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "google/gemma-2-2b-it",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "google/gemma-2-2b-it"
+      ],
+      "hub_tags": [
+        "base_model:google/gemma-2-2b-it",
+        "base_model:quantized:google/gemma-2-2b-it",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/lemuralabs/Gemma-2B-Uncensored-GGUF/revision/6fa789156dcfa02b12afa823dbce86c740a7558f",
+      "id": "lemuralabs/Gemma-2B-Uncensored-GGUF",
+      "pinned_claims": {
+        "base_model": "google/gemma-2-2b-it",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.639442+00:00",
+      "sha": "6fa789156dcfa02b12afa823dbce86c740a7558f",
+      "sources": {
+        "https://huggingface.co/lemuralabs/Gemma-2B-Uncensored-GGUF/resolve/6fa789156dcfa02b12afa823dbce86c740a7558f/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.639442+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/lemuralabs/Gemma-2B-Uncensored-GGUF/resolve/6fa789156dcfa02b12afa823dbce86c740a7558f/README.md": {
+          "bytes_read": 3749,
+          "retrieved_at": "2026-12-06T09:42:43.835306+00:00",
+          "sha256": "1d4d3a96d71a3f1e22423cc7d0fc21a948f19d634d6877daf8f890653f87ed0e"
+        },
+        "https://huggingface.co/lemuralabs/Gemma-2B-Uncensored-GGUF/resolve/6fa789156dcfa02b12afa823dbce86c740a7558f/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.639442+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/lemuralabs/Gemma-2B-Uncensored-GGUF/resolve/6fa789156dcfa02b12afa823dbce86c740a7558f/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.639442+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "gated"
+      },
+      "gated": "manual",
+      "hub_claims": {
+        "base_model": "google/gemma-2-2b",
+        "license": "gemma"
+      },
+      "hub_parents": [
+        "google/gemma-2-2b"
+      ],
+      "hub_tags": [
+        "base_model:google/gemma-2-2b",
+        "base_model:finetune:google/gemma-2-2b",
+        "license:gemma"
+      ],
+      "hub_url": "https://huggingface.co/api/models/google/gemma-2-2b-it/revision/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+      "id": "google/gemma-2-2b-it",
+      "pinned_claims": {
+        "base_model": "google/gemma-2-2b",
+        "license": "gemma"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.763268+00:00",
+      "sha": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+      "sources": {
+        "https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.763268+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/README.md": {
+          "bytes_read": 29091,
+          "retrieved_at": "2026-12-06T09:42:44.075997+00:00",
+          "sha256": "bb52a3f239a1e7b24907644c29e51ff3159fcff5488333d75b1056ddfdd74950"
+        },
+        "https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.763268+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:44.683280+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "gated"
+      },
+      "gated": "manual",
+      "hub_claims": {
+        "license": "gemma"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:gemma"
+      ],
+      "hub_url": "https://huggingface.co/api/models/google/gemma-2-2b/revision/c5ebcd40d208330abc697524c919956e692655cf",
+      "id": "google/gemma-2-2b",
+      "pinned_claims": {
+        "license": "gemma"
+      },
+      "retrieved_at": "2026-12-06T09:42:40.885723+00:00",
+      "sha": "c5ebcd40d208330abc697524c919956e692655cf",
+      "sources": {
+        "https://huggingface.co/google/gemma-2-2b/resolve/c5ebcd40d208330abc697524c919956e692655cf/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.885723+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/google/gemma-2-2b/resolve/c5ebcd40d208330abc697524c919956e692655cf/README.md": {
+          "bytes_read": 25752,
+          "retrieved_at": "2026-12-06T09:42:44.318689+00:00",
+          "sha256": "8ee47bb6d2af9b4638afbd0683ded6c6bac5e9e01b2b8b4fd1c218182be4d2e9"
+        },
+        "https://huggingface.co/google/gemma-2-2b/resolve/c5ebcd40d208330abc697524c919956e692655cf/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:40.885723+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/google/gemma-2-2b/resolve/c5ebcd40d208330abc697524c919956e692655cf/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:44.807425+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it"
+      ],
+      "hub_tags": [
+        "base_model:DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+        "base_model:quantized:DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/revision/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+      "id": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF",
+      "pinned_claims": {
+        "base_model": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.008560+00:00",
+      "sha": "a943905f9d0fe4bb21beaca5702b9e75cd9e16ba",
+      "sources": {
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/resolve/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.008560+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/resolve/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba/README.md": {
+          "bytes_read": 3538,
+          "retrieved_at": "2026-12-06T09:42:44.806424+00:00",
+          "sha256": "cdc2208645972fd85197705a01509b8ebe46a2105c45a71986874321d136f766"
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/resolve/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.008560+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF/resolve/a943905f9d0fe4bb21beaca5702b9e75cd9e16ba/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.008560+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "meta-llama/Llama-3.2-1B-Instruct"
+        ],
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "meta-llama/Llama-3.2-1B-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:meta-llama/Llama-3.2-1B-Instruct",
+        "base_model:finetune:meta-llama/Llama-3.2-1B-Instruct",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it/revision/74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+      "id": "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+      "pinned_claims": {
+        "base_model": "[\"meta-llama/Llama-3.2-1B-Instruct\"]",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.115139+00:00",
+      "sha": "74f1e86e74e2f2d23176df07281d66eb5ba2b16a",
+      "sources": {
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it/resolve/74f1e86e74e2f2d23176df07281d66eb5ba2b16a/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.115139+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it/resolve/74f1e86e74e2f2d23176df07281d66eb5ba2b16a/README.md": {
+          "bytes_read": 5136,
+          "retrieved_at": "2026-12-06T09:42:45.031880+00:00",
+          "sha256": "f8ec63ceb66f0901cff282288df531540078bca1800a801d316e4a8c19351344"
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it/resolve/74f1e86e74e2f2d23176df07281d66eb5ba2b16a/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.115139+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it/resolve/74f1e86e74e2f2d23176df07281d66eb5ba2b16a/config.json": {
+          "bytes_read": 933,
+          "retrieved_at": "2026-12-06T09:42:46.010507+00:00",
+          "sha256": "92b218d0fc8e84b733d66e4047da3e980529f0321c7d6285aee8d7607f9699f3"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE.txt": "ok",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "gated"
+      },
+      "gated": "manual",
+      "hub_claims": {
+        "license": "llama3.2"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:llama3.2"
+      ],
+      "hub_url": "https://huggingface.co/api/models/meta-llama/Llama-3.2-1B-Instruct/revision/9213176726f574b556790deb65791e0c5aa438b6",
+      "id": "meta-llama/Llama-3.2-1B-Instruct",
+      "pinned_claims": {
+        "license": "llama3.2"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.237937+00:00",
+      "sha": "9213176726f574b556790deb65791e0c5aa438b6",
+      "sources": {
+        "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/LICENSE.txt": {
+          "bytes_read": 7712,
+          "retrieved_at": "2026-12-06T09:42:46.236221+00:00",
+          "sha256": "0b4284c1f87029e67654c7953afa16279961632cf73dcfe33374c4c2f298fa35"
+        },
+        "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/README.md": {
+          "bytes_read": 41742,
+          "retrieved_at": "2026-12-06T09:42:45.168373+00:00",
+          "sha256": "18564977261167ff9f76d8ee3a94c8d1cc59c0e143ba054f1187744086004a93"
+        },
+        "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.237937+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:45.780928+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "missing"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B"
+      ],
+      "hub_tags": [
+        "base_model:DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+        "base_model:quantized:DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/revision/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee",
+      "id": "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF",
+      "pinned_claims": {
+        "base_model": "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.360767+00:00",
+      "sha": "5bb6b1988062fe1d8811c77c0a7edef16a04a9ee",
+      "sources": {
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/resolve/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.360767+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/resolve/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee/README.md": {
+          "bytes_read": 2067,
+          "retrieved_at": "2026-12-06T09:42:45.444772+00:00",
+          "sha256": "a4bef53e5428b408cbfec6837c171f231ae7ce3149538935d567091c996a436a"
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/resolve/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.360767+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF/resolve/5bb6b1988062fe1d8811c77c0a7edef16a04a9ee/config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.360767+00:00",
+          "sha256": null
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "meta-llama/Llama-3.2-1B-Instruct"
+        ],
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "meta-llama/Llama-3.2-1B-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:meta-llama/Llama-3.2-1B-Instruct",
+        "base_model:finetune:meta-llama/Llama-3.2-1B-Instruct",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B/revision/74e0b77cf9c109c4bd3673ec7cdd07215f9917a3",
+      "id": "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+      "pinned_claims": {
+        "base_model": "[\"meta-llama/Llama-3.2-1B-Instruct\"]",
+        "license": "apache-2.0"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.482980+00:00",
+      "sha": "74e0b77cf9c109c4bd3673ec7cdd07215f9917a3",
+      "sources": {
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B/resolve/74e0b77cf9c109c4bd3673ec7cdd07215f9917a3/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.482980+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B/resolve/74e0b77cf9c109c4bd3673ec7cdd07215f9917a3/README.md": {
+          "bytes_read": 5194,
+          "retrieved_at": "2026-12-06T09:42:45.780928+00:00",
+          "sha256": "8599d8d959e0dd8c40cb3af38b009d694bbc390b119bf2558b778d014867da72"
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B/resolve/74e0b77cf9c109c4bd3673ec7cdd07215f9917a3/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.482980+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B/resolve/74e0b77cf9c109c4bd3673ec7cdd07215f9917a3/config.json": {
+          "bytes_read": 938,
+          "retrieved_at": "2026-12-06T09:42:46.630949+00:00",
+          "sha256": "ee357261859e5d25f2555e64c6e03d05f36d73a091c32fdce6b26ffa9bcd3df0"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "ok",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": [
+          "OpenGVLab/InternViT-300M-448px-V2_5",
+          "Qwen/Qwen2.5-0.5B-Instruct"
+        ],
+        "base_model_relation": "merge",
+        "license": "mit"
+      },
+      "hub_parents": [
+        "OpenGVLab/InternViT-300M-448px-V2_5",
+        "Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "hub_tags": [
+        "base_model:OpenGVLab/InternViT-300M-448px-V2_5",
+        "base_model:merge:OpenGVLab/InternViT-300M-448px-V2_5",
+        "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+        "base_model:merge:Qwen/Qwen2.5-0.5B-Instruct",
+        "license:mit"
+      ],
+      "hub_url": "https://huggingface.co/api/models/OpenGVLab/InternVL2_5-1B/revision/9d423ea1ae9f893897ee3f7493141073f5afcf22",
+      "id": "OpenGVLab/InternVL2_5-1B",
+      "pinned_claims": {
+        "base_model": "[\"OpenGVLab/InternViT-300M-448px-V2_5\",\"Qwen/Qwen2.5-0.5B-Instruct\"]",
+        "base_model_relation": "merge",
+        "license": "mit"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.628687+00:00",
+      "sha": "9d423ea1ae9f893897ee3f7493141073f5afcf22",
+      "sources": {
+        "https://huggingface.co/OpenGVLab/InternVL2_5-1B/resolve/9d423ea1ae9f893897ee3f7493141073f5afcf22/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.628687+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/OpenGVLab/InternVL2_5-1B/resolve/9d423ea1ae9f893897ee3f7493141073f5afcf22/README.md": {
+          "bytes_read": 34050,
+          "retrieved_at": "2026-12-06T09:42:46.372911+00:00",
+          "sha256": "75cc821e6e802f3821e7840f5c80ba59d942cab2cd780a22d34308f6ce170886"
+        },
+        "https://huggingface.co/OpenGVLab/InternVL2_5-1B/resolve/9d423ea1ae9f893897ee3f7493141073f5afcf22/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.628687+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/OpenGVLab/InternVL2_5-1B/resolve/9d423ea1ae9f893897ee3f7493141073f5afcf22/config.json": {
+          "bytes_read": 3737,
+          "retrieved_at": "2026-12-06T09:42:47.464044+00:00",
+          "sha256": "7e35f990b9383800fac0383daf804e9243c45d88d93221a60fdb2d42a46e75dc"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "ok",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "OpenGVLab/InternViT-300M-448px",
+        "base_model_relation": "finetune",
+        "license": "mit"
+      },
+      "hub_parents": [
+        "OpenGVLab/InternViT-300M-448px"
+      ],
+      "hub_tags": [
+        "base_model:OpenGVLab/InternViT-300M-448px",
+        "base_model:finetune:OpenGVLab/InternViT-300M-448px",
+        "license:mit"
+      ],
+      "hub_url": "https://huggingface.co/api/models/OpenGVLab/InternViT-300M-448px-V2_5/revision/8f86a5e87697180b439811ca69fabbfccd38d996",
+      "id": "OpenGVLab/InternViT-300M-448px-V2_5",
+      "pinned_claims": {
+        "base_model": "OpenGVLab/InternViT-300M-448px",
+        "base_model_relation": "finetune",
+        "license": "mit"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.736450+00:00",
+      "sha": "8f86a5e87697180b439811ca69fabbfccd38d996",
+      "sources": {
+        "https://huggingface.co/OpenGVLab/InternViT-300M-448px-V2_5/resolve/8f86a5e87697180b439811ca69fabbfccd38d996/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.736450+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/OpenGVLab/InternViT-300M-448px-V2_5/resolve/8f86a5e87697180b439811ca69fabbfccd38d996/README.md": {
+          "bytes_read": 9722,
+          "retrieved_at": "2026-12-06T09:42:46.856658+00:00",
+          "sha256": "00072b4bbbd1179c523b3b247ba11dcec11140fe8cce4937a7273b320ae9ebeb"
+        },
+        "https://huggingface.co/OpenGVLab/InternViT-300M-448px-V2_5/resolve/8f86a5e87697180b439811ca69fabbfccd38d996/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.736450+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/OpenGVLab/InternViT-300M-448px-V2_5/resolve/8f86a5e87697180b439811ca69fabbfccd38d996/config.json": {
+          "bytes_read": 748,
+          "retrieved_at": "2026-12-06T09:42:47.812255+00:00",
+          "sha256": "5d42d1342d4d95ffb4c1bc0cd217c8ccd4240c4e1b8b21dac4ece5368aa35462"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "ok",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "ok",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "ok",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "base_model": "Qwen/Qwen2.5-0.5B",
+        "license": "apache-2.0"
+      },
+      "hub_parents": [
+        "Qwen/Qwen2.5-0.5B"
+      ],
+      "hub_tags": [
+        "base_model:Qwen/Qwen2.5-0.5B",
+        "base_model:finetune:Qwen/Qwen2.5-0.5B",
+        "license:apache-2.0"
+      ],
+      "hub_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/revision/7ae557604adf67be50417f59c2c2f167def9a775",
+      "id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "pinned_claims": {
+        "base_model": "Qwen/Qwen2.5-0.5B",
+        "license": "apache-2.0",
+        "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.865487+00:00",
+      "sha": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "sources": {
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE": {
+          "bytes_read": 11343,
+          "retrieved_at": "2026-12-06T09:42:48.683204+00:00",
+          "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+        },
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/README.md": {
+          "bytes_read": 4917,
+          "retrieved_at": "2026-12-06T09:42:46.857888+00:00",
+          "sha256": "b19c806a904db6dc878a0462e70b551f6b7ac78dfbb88c2eb966ca2b9109ae15"
+        },
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.865487+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json": {
+          "bytes_read": 659,
+          "retrieved_at": "2026-12-06T09:42:48.053969+00:00",
+          "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+        }
+      }
+    },
+    {
+      "evidence_status": {
+        "base_model": "missing",
+        "base_model_name_or_path": "missing",
+        "base_model_relation": "missing",
+        "license": "ok",
+        "license_link": "missing",
+        "license_name": "missing",
+        "peft_type": "missing",
+        "revision": "missing"
+      },
+      "files": {
+        "LICENSE": "missing",
+        "README.md": "ok",
+        "adapter_config.json": "missing",
+        "config.json": "ok"
+      },
+      "gated": false,
+      "hub_claims": {
+        "license": "other"
+      },
+      "hub_parents": [],
+      "hub_tags": [
+        "license:other"
+      ],
+      "hub_url": "https://huggingface.co/api/models/Gryphe/MythoMax-L2-13b/revision/58e77dd48a65176f97f6f376c93efe9caad9c130",
+      "id": "Gryphe/MythoMax-L2-13b",
+      "pinned_claims": {
+        "license": "other"
+      },
+      "retrieved_at": "2026-12-06T09:42:41.987439+00:00",
+      "sha": "58e77dd48a65176f97f6f376c93efe9caad9c130",
+      "sources": {
+        "https://huggingface.co/Gryphe/MythoMax-L2-13b/resolve/58e77dd48a65176f97f6f376c93efe9caad9c130/LICENSE": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.987439+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/Gryphe/MythoMax-L2-13b/resolve/58e77dd48a65176f97f6f376c93efe9caad9c130/README.md": {
+          "bytes_read": 2144,
+          "retrieved_at": "2026-12-06T09:42:47.464044+00:00",
+          "sha256": "b9a21aebaaa8587bcc98f14c4e25b0ae69877106ca326eb8a9f22584a545f200"
+        },
+        "https://huggingface.co/Gryphe/MythoMax-L2-13b/resolve/58e77dd48a65176f97f6f376c93efe9caad9c130/adapter_config.json": {
+          "bytes_read": 0,
+          "retrieved_at": "2026-12-06T09:42:41.987439+00:00",
+          "sha256": null
+        },
+        "https://huggingface.co/Gryphe/MythoMax-L2-13b/resolve/58e77dd48a65176f97f6f376c93efe9caad9c130/config.json": {
+          "bytes_read": 621,
+          "retrieved_at": "2026-12-06T09:42:48.174929+00:00",
+          "sha256": "84ae4dff0046e6ca6501be0876128ed932c256699f412ffc87d8bafbfa917402"
+        }
+      }
+    }
+  ],
+  "sample": "real",
+  "seeds": [
+    "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
+    "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+    "meta-llama/Llama-3.1-8B",
+    "lemuralabs/Gemma-2B-Uncensored-GGUF",
+    "google/gemma-2-2b-it",
+    "google/gemma-2-2b",
+    "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF",
+    "DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it",
+    "meta-llama/Llama-3.2-1B-Instruct",
+    "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B-Q8_0-GGUF",
+    "DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B",
+    "OpenGVLab/InternVL2_5-1B",
+    "OpenGVLab/InternViT-300M-448px-V2_5",
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Gryphe/MythoMax-L2-13b"
+  ],
+  "started": "2026-12-06T09:42:40.234390+00:00"
+}

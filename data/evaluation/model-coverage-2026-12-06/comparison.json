@@ -1,0 +1,344 @@
+{
+ "new": {
+  "gguf_revisions": 39,
+  "revisions": 253
+ },
+ "old": {
+  "gguf_revisions": 18,
+  "revisions": 196
+ },
+ "policies": {
+  "policy:publisher-documented-origin@1": {
+   "changed_on_common": {
+    "hf:microsoft/phi-2@810d367871c1d460086d9f82db8696f2e0a0fcd0": [
+     "UNKNOWN",
+     "PASS"
+    ]
+   },
+   "common_revisions": 196,
+   "false_approval_flags": [],
+   "new": {
+    "mean_audit_ms": 2.83,
+    "pass_by_param_budget": {
+     "0.5-2B": 17,
+     "2-4B": 2,
+     "4-8B": 3,
+     "<=0.5B": 13,
+     ">8B": 3,
+     "unknown": 3
+    },
+    "pass_gguf": 10,
+    "pass_root_families": {
+     "EleutherAI/gpt-j-6b": 1,
+     "EleutherAI/gpt-neo-1.3B": 1,
+     "EleutherAI/gpt-neo-125m": 1,
+     "EleutherAI/pythia-160m": 1,
+     "EleutherAI/pythia-1b": 1,
+     "EleutherAI/pythia-410m": 1,
+     "HuggingFaceTB/SmolLM-135M": 2,
+     "HuggingFaceTB/SmolLM-360M": 2,
+     "HuggingFaceTB/SmolLM2-1.7B": 4,
+     "HuggingFaceTB/SmolLM2-135M": 3,
+     "HuggingFaceTB/SmolLM2-360M": 4,
+     "Qwen/Qwen3-0.6B-Base": 3,
+     "Qwen/Qwen3-1.7B-Base": 3,
+     "Qwen/Qwen3-4B-Base": 3,
+     "Qwen/Qwen3-8B-Base": 3,
+     "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T": 1,
+     "allenai/OLMo-2-0425-1B": 6,
+     "microsoft/phi-2": 1
+    },
+    "unknown_reason_codes": {
+     "CONTRADICTORY_LICENSE_EVIDENCE": 1,
+     "INACCESSIBLE_PARENT": 21,
+     "MISSING_LICENSE_EVIDENCE": 28,
+     "UNDECLARED_ROOT": 136,
+     "UNRESOLVED_PARENT": 56,
+     "UNSUPPORTED_LICENSE_EXPRESSION": 11
+    },
+    "verdicts": {
+     "BLOCK": 66,
+     "PASS": 41,
+     "UNKNOWN": 146
+    }
+   },
+   "new_pass_revisions": [
+    "hf:EleutherAI/gpt-j-6b@47e169305d2e8376be1d31e765533382721b2cc1",
+    "hf:EleutherAI/gpt-neo-1.3B@dbe59a7f4a88d01d1ba9798d78dbe3fe038792c8",
+    "hf:EleutherAI/gpt-neo-125m@21def0189f5705e2521767faed922f1f15e7d7db",
+    "hf:EleutherAI/pythia-160m@50f5173d932e8e61f858120bcb800b97af589f46",
+    "hf:EleutherAI/pythia-1b@f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2",
+    "hf:EleutherAI/pythia-410m@9879c9b5f8bea9051dcb0e68dff21493d67e9d4f",
+    "hf:HuggingFaceTB/SmolLM-135M-Instruct@b5f4b394abe60fe0e4d666139e57bfce520302a9",
+    "hf:HuggingFaceTB/SmolLM-135M@1d461723eec654e65efdc40cf49301c89c0c92f4",
+    "hf:HuggingFaceTB/SmolLM-360M-Instruct@f208704b329bb362d3df06b0da251075b17ab7b0",
+    "hf:HuggingFaceTB/SmolLM-360M@59f7ef243ee09a72cbc14cb054393a3e3b771d41",
+    "hf:HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF@2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+    "hf:HuggingFaceTB/SmolLM2-1.7B-Instruct@31b70e2e869a7173562077fd711b654946d38674",
+    "hf:HuggingFaceTB/SmolLM2-1.7B@effd688a12921b4cc83e3312b6feb579f70f9c71",
+    "hf:HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "hf:HuggingFaceTB/SmolLM2-135M@93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "hf:HuggingFaceTB/SmolLM2-360M-Instruct-GGUF@593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
+    "hf:HuggingFaceTB/SmolLM2-360M-Instruct@a10cc1512eabd3dde888204e902eca88bddb4951",
+    "hf:HuggingFaceTB/SmolLM2-360M@f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+    "hf:Qwen/Qwen3-0.6B-Base@da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+    "hf:Qwen/Qwen3-0.6B-GGUF@23749fefcc72300e3a2ad315e1317431b06b590a",
+    "hf:Qwen/Qwen3-0.6B@c1899de289a04d12100db370d81485cdf75e47ca",
+    "hf:Qwen/Qwen3-1.7B-Base@ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "hf:Qwen/Qwen3-1.7B-GGUF@90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+    "hf:Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "hf:Qwen/Qwen3-4B-Base@906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "hf:Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "hf:Qwen/Qwen3-4B@1cfa9a7208912126459214e8b04321603b3df60c",
+    "hf:Qwen/Qwen3-8B-Base@49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "hf:Qwen/Qwen3-8B-GGUF@7c41481f57cb95916b40956ab2f0b139b296d974",
+    "hf:Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+    "hf:TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T@59f6f375b26bde864a6ca194a9a3044570490064",
+    "hf:allenai/OLMo-2-0425-1B-DPO@c4b0485961ab24c2433b090f3b922f0913a9290f",
+    "hf:allenai/OLMo-2-0425-1B-Instruct-GGUF@62f8c199538474c3e33ed5d7e0580abd66686a27",
+    "hf:allenai/OLMo-2-0425-1B-Instruct@48d788eca847d4d7548f375ad03d3c9312f6139e",
+    "hf:allenai/OLMo-2-0425-1B-RLVR1@12cb33498d26b411c38ac3ca9df27180a1d291b8",
+    "hf:allenai/OLMo-2-0425-1B-SFT@0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+    "hf:allenai/OLMo-2-0425-1B@a1847dff35000b4271fa70afc5db10fd29fedbdf",
+    "hf:bartowski/SmolLM2-1.7B-Instruct-GGUF@1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+    "hf:bartowski/SmolLM2-360M-Instruct-GGUF@7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "hf:microsoft/phi-2@810d367871c1d460086d9f82db8696f2e0a0fcd0"
+   ],
+   "old": {
+    "mean_audit_ms": 2.53,
+    "pass_by_param_budget": {
+     "<=0.5B": 6
+    },
+    "pass_gguf": 2,
+    "pass_root_families": {
+     "HuggingFaceTB/SmolLM2-135M": 3,
+     "HuggingFaceTB/SmolLM2-360M": 3
+    },
+    "unknown_reason_codes": {
+     "CONTRADICTORY_LICENSE_EVIDENCE": 1,
+     "INACCESSIBLE_PARENT": 17,
+     "MISSING_LICENSE_EVIDENCE": 28,
+     "UNDECLARED_ROOT": 115,
+     "UNRESOLVED_PARENT": 60,
+     "UNSUPPORTED_LICENSE_EXPRESSION": 7
+    },
+    "verdicts": {
+     "BLOCK": 66,
+     "PASS": 6,
+     "UNKNOWN": 124
+    }
+   },
+   "pass_families_new": 18,
+   "pass_families_old": 2,
+   "policy_sha256": "a0975fafcec3b16e36f13485a41b046d1f2a14e3057bffb705d29dcad57575b3",
+   "transitions_on_common": {
+    "BLOCK->BLOCK": 66,
+    "PASS->PASS": 6,
+    "UNKNOWN->PASS": 1,
+    "UNKNOWN->UNKNOWN": 123
+   }
+  },
+  "policy:strict-permissive@1": {
+   "changed_on_common": {},
+   "common_revisions": 196,
+   "false_approval_flags": [],
+   "new": {
+    "mean_audit_ms": 2.82,
+    "pass_by_param_budget": {},
+    "pass_gguf": 0,
+    "pass_root_families": {},
+    "unknown_reason_codes": {
+     "CONTRADICTORY_LICENSE_EVIDENCE": 1,
+     "INACCESSIBLE_PARENT": 21,
+     "MISSING_LICENSE_EVIDENCE": 28,
+     "UNDECLARED_ROOT": 178,
+     "UNRESOLVED_PARENT": 56,
+     "UNSUPPORTED_LICENSE_EXPRESSION": 11
+    },
+    "verdicts": {
+     "BLOCK": 66,
+     "UNKNOWN": 187
+    }
+   },
+   "new_pass_revisions": [],
+   "old": {
+    "mean_audit_ms": 2.36,
+    "pass_by_param_budget": {},
+    "pass_gguf": 0,
+    "pass_root_families": {},
+    "unknown_reason_codes": {
+     "CONTRADICTORY_LICENSE_EVIDENCE": 1,
+     "INACCESSIBLE_PARENT": 17,
+     "MISSING_LICENSE_EVIDENCE": 28,
+     "UNDECLARED_ROOT": 121,
+     "UNRESOLVED_PARENT": 60,
+     "UNSUPPORTED_LICENSE_EXPRESSION": 7
+    },
+    "verdicts": {
+     "BLOCK": 66,
+     "UNKNOWN": 130
+    }
+   },
+   "pass_families_new": 0,
+   "pass_families_old": 0,
+   "policy_sha256": "8630f8b3b5186042985b456f1f4d78a164dd2261c95074e0ef945ad5ac1f931d",
+   "transitions_on_common": {
+    "BLOCK->BLOCK": 66,
+    "UNKNOWN->UNKNOWN": 130
+   }
+  }
+ },
+ "sample": "every revision of each store (targeted corpus; not representative of all Hugging Face)",
+ "scenarios": {
+  "new": {
+   "applications": [
+    "app:demo-local-assistant",
+    "app:edge-summarizer",
+    "app:research-notebook",
+    "app:support-server",
+    "app:visual-qa",
+    "app:workstation-copilot"
+   ],
+   "by_policy": {
+    "policy:publisher-documented-origin@1": {
+     "chosen": {
+      "app:demo-local-assistant": {
+       "candidate": "hf:HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF@2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+       "candidate_params": 1711376384,
+       "original_params": 1235814432,
+       "same_size_class": true
+      },
+      "app:edge-summarizer": {
+       "candidate": "hf:Qwen/Qwen3-1.7B-GGUF@90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+       "candidate_params": 1720574976,
+       "original_params": 2614341888,
+       "same_size_class": true
+      },
+      "app:research-notebook": {
+       "candidate": "hf:Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b",
+       "candidate_params": 4022468096,
+       "original_params": 3397103616,
+       "same_size_class": true
+      },
+      "app:support-server": {
+       "candidate": "hf:Qwen/Qwen3-4B-Base@906bfd4b4dc7f14ee4320094d8b41684abff8539",
+       "candidate_params": 4022468096,
+       "original_params": 8030326784,
+       "same_size_class": true
+      },
+      "app:workstation-copilot": {
+       "candidate": "hf:Qwen/Qwen3-8B-GGUF@7c41481f57cb95916b40956ab2f0b139b296d974",
+       "candidate_params": 8190735360,
+       "original_params": 8030261312,
+       "same_size_class": true
+      }
+     },
+     "families": [
+      "HuggingFaceTB/SmolLM2-1.7B",
+      "Qwen/Qwen3-1.7B-Base",
+      "Qwen/Qwen3-4B-Base",
+      "Qwen/Qwen3-8B-Base"
+     ],
+     "mean_find_ms": 338.1,
+     "mean_simulate_ms": 689.6,
+     "no_compliant": [
+      "app:visual-qa"
+     ],
+     "with_approved_replacement": [
+      "app:demo-local-assistant",
+      "app:edge-summarizer",
+      "app:research-notebook",
+      "app:support-server",
+      "app:workstation-copilot"
+     ]
+    },
+    "policy:strict-permissive@1": {
+     "families": [],
+     "mean_find_ms": 335.2,
+     "mean_simulate_ms": null,
+     "no_compliant": [
+      "app:demo-local-assistant",
+      "app:edge-summarizer",
+      "app:research-notebook",
+      "app:support-server",
+      "app:visual-qa",
+      "app:workstation-copilot"
+     ],
+     "with_approved_replacement": []
+    }
+   }
+  },
+  "old": {
+   "applications": [
+    "app:demo-local-assistant",
+    "app:edge-summarizer",
+    "app:research-notebook",
+    "app:support-server",
+    "app:visual-qa",
+    "app:workstation-copilot"
+   ],
+   "by_policy": {
+    "policy:publisher-documented-origin@1": {
+     "chosen": {
+      "app:demo-local-assistant": {
+       "candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+       "candidate_params": 134515008,
+       "original_params": 1235814432,
+       "same_size_class": false
+      },
+      "app:edge-summarizer": {
+       "candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+       "candidate_params": 134515008,
+       "original_params": 2614341888,
+       "same_size_class": false
+      },
+      "app:support-server": {
+       "candidate": "hf:HuggingFaceTB/SmolLM2-360M-Instruct@a10cc1512eabd3dde888204e902eca88bddb4951",
+       "candidate_params": 361821120,
+       "original_params": 8030326784,
+       "same_size_class": false
+      },
+      "app:workstation-copilot": {
+       "candidate": "hf:bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c",
+       "candidate_params": 134515008,
+       "original_params": 8030261312,
+       "same_size_class": false
+      }
+     },
+     "families": [
+      "HuggingFaceTB/SmolLM2-135M",
+      "HuggingFaceTB/SmolLM2-360M"
+     ],
+     "mean_find_ms": 227.2,
+     "mean_simulate_ms": 532.5,
+     "no_compliant": [
+      "app:visual-qa"
+     ],
+     "with_approved_replacement": [
+      "app:demo-local-assistant",
+      "app:edge-summarizer",
+      "app:support-server",
+      "app:workstation-copilot"
+     ]
+    },
+    "policy:strict-permissive@1": {
+     "families": [],
+     "mean_find_ms": 233.4,
+     "mean_simulate_ms": null,
+     "no_compliant": [
+      "app:demo-local-assistant",
+      "app:edge-summarizer",
+      "app:support-server",
+      "app:visual-qa",
+      "app:workstation-copilot"
+     ],
+     "with_approved_replacement": []
+    }
+   },
+   "original_absent_from_store": [
+    "app:research-notebook"
+   ]
+  }
+ }
+}

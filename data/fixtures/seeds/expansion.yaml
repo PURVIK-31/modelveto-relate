@@ -1,0 +1,34 @@
+explicit: []
+pins:
+  Qwen/Qwen2.5-0.5B-Instruct-GGUF: 9217f5db79a29953eb74d5343926648285ec7e67
+strata:
+  - label: MergeKit-tagged repos
+    query: {filter: mergekit, limit: 90}
+  - label: GGUF repos around Llama 3.1
+    query: {search: Llama-3.1-8B-GGUF, limit: 32}
+  - label: GGUF repos around Llama 3.2
+    query: {search: Llama-3.2-3B-GGUF, limit: 32}
+  - label: GGUF repos around Gemma 3
+    query: {search: Gemma-3-4b-GGUF, limit: 32}
+  - label: GGUF repos around Qwen 2.5
+    query: {search: Qwen2.5-7B-GGUF, limit: 32}
+  - label: GGUF repos around Qwen 3
+    query: {search: Qwen3-4B-GGUF, limit: 32}
+  - label: GGUF repos around Mistral Nemo
+    query: {search: Mistral-Nemo-GGUF, limit: 24}
+  - label: Falcon-family derivatives
+    query: {search: Falcon3, limit: 22}
+  - label: Public repositories declaring an adapter of Qwen 2.5 7B Instruct
+    query: {filter: 'base_model:adapter:Qwen/Qwen2.5-7B-Instruct', limit: 24}
+  - label: Public repositories declaring a fine-tune of Qwen 2.5 7B Instruct
+    query: {filter: 'base_model:finetune:Qwen/Qwen2.5-7B-Instruct', limit: 24}
+  - label: Direct Gemma 3 4B IT variants
+    query: {filter: 'base_model:google/gemma-3-4b-it', limit: 28}
+  - label: Direct Llama 3.2 3B Instruct variants
+    query: {filter: 'base_model:meta-llama/Llama-3.2-3B-Instruct', limit: 28}
+  - label: Apache-2.0 metadata in Gemma-named repos
+    query: {search: gemma, filter: 'license:apache-2.0', limit: 20}
+  - label: MIT metadata in Llama-named repos
+    query: {search: llama, filter: 'license:mit', limit: 20}
+gguf: []
+artifacts: {}

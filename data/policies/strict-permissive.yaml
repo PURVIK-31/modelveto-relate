@@ -1,0 +1,20 @@
+name: strict-permissive
+version: 1
+description: >-
+  Only selected permissive licenses anywhere in the lineage; foundation roots must be evidenced by an
+  organization attestation; bounded closure; slot requirements enforced. Policy decision support, not legal advice.
+license_normalization: default-v1
+rules:
+  - key: license-allowlist
+    kind: license_allowlist
+    allow: [apache-2.0, mit, bsd-3-clause]
+    deny: []
+  - key: ancestry-complete
+    kind: ancestry_completeness
+    accepted_foundation_sources: [org_attestation]
+  - key: traversal-bounds
+    kind: traversal_limits
+    max_depth: 12
+    max_nodes: 500
+  - key: slot-fit
+    kind: slot_requirements

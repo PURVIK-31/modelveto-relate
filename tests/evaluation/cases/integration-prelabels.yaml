@@ -1,0 +1,101 @@
+# Independently specified before real reconciliation ran. Human adjudication pending.
+# Policy: mv-policy/0.2 strict-permissive. Reasons list required evidence outcomes, not exhaustive fixtures.
+reviewer: Codex
+review_date: '2026-12-06'
+human_review: pending
+cases:
+  - id: real-onellm-two-hop
+    provenance: real
+    sources: ../../../data/evidence/mv007-onellm-v1-records.json
+    subject: DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba
+    fixture_condition: Preserve the card's immediate-parent edge and the header's upstream-base observation.
+    expected_verdict: BLOCK
+    expected_approved: false
+    required_reasons: [LICENSE_NOT_ALLOWED]
+    required_closure:
+      - DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it-Q8_0-GGUF@a943905f9d0fe4bb21beaca5702b9e75cd9e16ba
+      - DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it@74f1e86e74e2f2d23176df07281d66eb5ba2b16a
+      - meta-llama/Llama-3.2-1B-Instruct@9213176726f574b556790deb65791e0c5aa438b6
+  - id: real-unsloth-distill-llama-conflict
+    provenance: real
+    sources: ../../../data/evidence/feasibility-targeted-2026-12-06.json
+    subject: unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF@615f8936e16dfde29dcc00be71145d4d5ce8ed53
+    fixture_condition: Use structured ancestry only and pin the inspected Q4_K_M artifact. Expect a node-level mixed-source license UNKNOWN and an ancestry gap at the distill revision.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [CONTRADICTORY_LICENSE_EVIDENCE]
+  - id: real-unsloth-distill-qwen-two-allowed-labels
+    provenance: real
+    sources: ../../../data/evidence/feasibility-targeted-2026-12-06.json
+    subject: unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF@3cb4d15544a2a5e07439592b9a0965b6445fbd34
+    fixture_condition: Use structured ancestry only and pin the inspected Q4_K_M artifact. The two top license labels are allowlisted. The targeted replay omits the declared parent revision.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNRESOLVED_PARENT]
+  - id: real-internvl-merge
+    provenance: real
+    sources: ../../../data/evidence/feasibility-targeted-2026-12-06.json
+    subject: OpenGVLab/InternVL2_5-1B@9d423ea1ae9f893897ee3f7493141073f5afcf22
+    fixture_condition: Use the fixed targeted snapshot, which omits an upstream vision-model revision and the Qwen base revision.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNRESOLVED_PARENT]
+    required_closure_subset:
+      - OpenGVLab/InternViT-300M-448px-V2_5@8f86a5e87697180b439811ca69fabbfccd38d996
+      - Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775
+  - id: real-smollm2-no-accepted-attestation
+    provenance: real
+    sources: ../../../data/evidence/replacement-candidates-2026-12-06.json
+    subject: bartowski/SmolLM2-135M-Instruct-GGUF@09816acd5d99df7be770d85ea30822623dab342c
+    fixture_condition: Text generation, llama, single-file GGUF, max 1 billion parameters. Publisher training evidence exists; no organization attestation is present.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNDECLARED_ROOT]
+  - id: synthetic-restrictive-second-parent
+    provenance: synthetic
+    fixture_condition: The two-parent target and first root declare Apache-2.0. The second root declares Llama 3.2. Both have synthetic accepted-origin attestations and resolved pins.
+    expected_verdict: BLOCK
+    expected_approved: false
+    required_reasons: [LICENSE_NOT_ALLOWED]
+  - id: synthetic-missing-parent-declaration
+    provenance: synthetic
+    fixture_condition: A readable Apache-2.0 card omits base_model and the root has no foundation claim.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNDECLARED_ROOT]
+  - id: synthetic-inaccessible-parent
+    provenance: synthetic
+    fixture_condition: Child declares one ancestor and an allowed license. The ancestor repo returns gated; no fetched revision is available.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [INACCESSIBLE_PARENT]
+  - id: synthetic-unresolved-pin
+    provenance: synthetic
+    fixture_condition: A card names a specific parent revision and the repo is available; the named SHA has no resolved record. Do not substitute its head.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNRESOLVED_PARENT]
+  - id: synthetic-unsupported-license-prevents-pass
+    provenance: synthetic
+    fixture_condition: A foundation root has a policy-accepted synthetic attestation, but a source asserts an unsupported expression alongside an Apache-2.0 claim.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [UNSUPPORTED_LICENSE_EXPRESSION]
+  - id: synthetic-candidate-eligible
+    provenance: synthetic
+    fixture_condition: An Apache-2.0 foundation has a policy-accepted synthetic attestation, exact pinned GGUF, supported llama/text-generation slot and declared 300M parameters under a 1B cap.
+    expected_verdict: PASS
+    expected_approved: true
+    required_reasons: [FOUNDATION_ROOT_EVIDENCED]
+  - id: synthetic-candidate-over-budget
+    provenance: synthetic
+    fixture_condition: Same supported slot and accepted foundation evidence; candidate declares 1.1B parameters under the 1B cap.
+    expected_verdict: BLOCK
+    expected_approved: false
+    required_reasons: [SLOT_REQUIREMENT_VIOLATED]
+  - id: synthetic-missing-artifact-count
+    provenance: synthetic
+    fixture_condition: A candidate otherwise meets the license and origin rules and has a GGUF artifact, but the parameter count required by the slot is unavailable.
+    expected_verdict: UNKNOWN
+    expected_approved: false
+    required_reasons: [MISSING_SLOT_METADATA]

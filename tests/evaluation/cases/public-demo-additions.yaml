@@ -1,0 +1,125 @@
+# Independently specified extensions. The source manifest scope is part of each expected outcome.
+reviewer: Codex
+review_date: '2026-12-06'
+human_review: pending
+cases:
+  - id: public-doey-ancestry-multiroute
+    provenance: real
+    task: ancestry
+    input: public-demo-v1 OneLLM GGUF, immediate fine-tune and Meta base
+    expect: BLOCK with both direct artifact and card-mediated route edges marked to Meta.
+  - id: public-gemma-two-hop-block
+    provenance: real
+    task: policy
+    input: public-demo-v1 Apache-2.0 Lemuralabs GGUF and two pinned Gemma upstream cards
+    expect: BLOCK with LICENSE_NOT_ALLOWED on Gemma.
+  - id: public-internvl-merged-and-resolved
+    provenance: real
+    task: ancestry
+    input: public-demo-v1 InternVL2.5 with Qwen and InternViT branches including both newly fetched bases
+    expect: UNKNOWN for undeclared roots. Both branches resolve, and no UNRESOLVED_PARENT reason is expected.
+  - id: public-qwen-header-absent-claims
+    provenance: real
+    task: evidence
+    input: public-demo-v1 official Qwen 0.5B Q2_K GGUF and pinned permissive card
+    expect: Missing header license and ancestry keys produce no competing claim. Closure includes the two pinned Qwen parents.
+  - id: public-coder-all-parents-but-no-root-attestation
+    provenance: real
+    task: replacement
+    input: public-demo-v1 Coder 1.5B GGUF with full named chain in the illustrative 2B slot
+    expect: UNKNOWN and not approved, with UNDECLARED_ROOT and no unresolved parent.
+  - id: public-smol-360-card-task-gap
+    provenance: real
+    task: replacement
+    input: public-demo-v1 official 360M GGUF under exact text-generation task requirement
+    expect: Candidate cannot pass. Its own task is not evidenced by a structured Hub tag; its root lacks accepted evidence.
+  - id: public-smol-135-no-generic-root-promotion
+    provenance: real
+    task: foundation
+    input: SmolLM2-135M base card and publisher training paper dossier, strict-permissive@1
+    expect: UNKNOWN with UNDECLARED_ROOT. Publisher documentation does not create an organizational attestation.
+  - id: public-smol-360-from-scratch-unresolved
+    provenance: real
+    task: foundation
+    input: SmolLM2-360M publisher documentation under a proposed policy requiring explicit checkpoint initialization
+    expect: Evidence review unresolved. Section 6 documents training, while initialization is unspecified.
+  - id: synthetic-normalization-exact-legacy-alias
+    provenance: synthetic
+    task: normalization
+    input: ' Apache License, Version 2.0 '
+    expect: Recognized apache-2.0.
+  - id: synthetic-normalization-confusable
+    provenance: synthetic
+    task: normalization
+    input: Unicode lookalike for MIT
+    expect: Unrecognized and cannot authorize a model.
+  - id: synthetic-normalization-long-value
+    provenance: synthetic
+    task: normalization
+    input: Valid ID followed by a long extra suffix
+    expect: Unrecognized and cannot authorize a model.
+  - id: synthetic-normalization-spdx-with
+    provenance: synthetic
+    task: normalization
+    input: Apache-2.0 WITH example-exception
+    expect: Unsupported expression, not reduced to Apache-2.0.
+  - id: synthetic-closure-cycle
+    provenance: synthetic
+    task: ancestry
+    input: Two permissively tagged revisions each declare the other as a parent
+    expect: UNKNOWN with CYCLE_DETECTED and bounded termination.
+  - id: synthetic-closure-node-cap
+    provenance: synthetic
+    task: ancestry
+    input: Fan-out extends beyond the policy frontier
+    expect: UNKNOWN with TRAVERSAL_LIMIT and the frontier represented.
+  - id: synthetic-contested-only-path
+    provenance: synthetic
+    task: policy
+    input: Restrictive ancestor reachable only via an edge contradicted by accepted root evidence
+    expect: UNKNOWN, with contradictory ancestry identified.
+  - id: synthetic-deny-rule-precedes-contradiction
+    provenance: synthetic
+    task: policy
+    input: Same subject with one allowlisted and one explicitly deny-listed recognized claim
+    expect: BLOCK with DENIED_LICENSE despite the competing claim.
+  - id: synthetic-root-does-not-launder-license
+    provenance: synthetic
+    task: foundation
+    input: Accepted organizational root evidence and an outside-allowlist license
+    expect: BLOCK with LICENSE_NOT_ALLOWED and foundation evidence retained.
+  - id: synthetic-root-evidence-unaccepted-kind
+    provenance: synthetic
+    task: foundation
+    input: Root claim from a source omitted by the selected policy
+    expect: UNKNOWN with UNDECLARED_ROOT.
+  - id: synthetic-cert-deleted-evidence-file
+    provenance: synthetic
+    task: certificate
+    input: Remove a listed source file from an otherwise unchanged valid bundle
+    expect: MISSING_EVIDENCE; native replay refuses.
+  - id: synthetic-cert-edited-evidence-record
+    provenance: synthetic
+    task: certificate
+    input: Change the bytes of a named evidence record without changing the manifest
+    expect: TAMPERED; native replay refuses.
+  - id: synthetic-cert-omission-with-retained-evidence
+    provenance: synthetic
+    task: certificate
+    input: Omit a parent branch from a graph while retaining the declaring source observation
+    expect: INCOMPLETE_CLOSURE.
+  - id: synthetic-cert-omission-outside-trust-boundary
+    provenance: synthetic
+    task: certificate
+    input: An independently supplied original catalog lists source evidence absent from the bundle
+    expect: Offline integrity alone cannot prove original-source completeness; compare against the trusted catalog.
+  - id: synthetic-linked-rollback-independent-check
+    provenance: synthetic
+    task: remediation
+    input: A simulation evaluates a different eligible target then releases the write transaction
+    expect: Before equals after, during differs, and a separate audit still sees the original target.
+  - id: synthetic-node-unavailable-evidence-status
+    provenance: synthetic
+    task: acquisition
+    input: Pinned GGUF request on a machine missing the reader runtime
+    expect: Unavailable transport/evidence status rather than a malformed-header classification.

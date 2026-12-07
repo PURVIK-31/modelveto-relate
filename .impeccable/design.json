@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T14:34:43.701457+00:00",
+  "title": "Design System: ModelVeto",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#111827",
+        "tonalRamp": [
+          "#05070d",
+          "#111827",
+          "#2a3342",
+          "#4b5565",
+          "#667085",
+          "#98a2b3",
+          "#d0d5dd",
+          "#f5f7fa"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#4b5565"
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#667085"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(17 24 39 / 0.08)"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "rgb(17 24 39 / 0.14)"
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#f5f7fa"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff"
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#05070d",
+        "tonalRamp": [
+          "#05070d",
+          "#070b16",
+          "#0d1b33",
+          "#1f4f7a",
+          "#3f86b8",
+          "#7cc8ee",
+          "#c4e8f9",
+          "#ffffff"
+        ]
+      },
+      "night-panel": {
+        "role": "neutral",
+        "displayName": "Night Panel",
+        "canonical": "#070b16"
+      },
+      "sky": {
+        "role": "primary",
+        "displayName": "Sky",
+        "canonical": "#0ea5e9",
+        "tonalRamp": [
+          "#082f49",
+          "#0c4a6e",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#7dd3fc",
+          "#bae6fd",
+          "#eaf6fd"
+        ]
+      },
+      "sky-ink": {
+        "role": "primary",
+        "displayName": "Sky Ink",
+        "canonical": "#0369a1"
+      },
+      "sky-soft": {
+        "role": "primary",
+        "displayName": "Sky Mist",
+        "canonical": "#eaf6fd"
+      },
+      "block": {
+        "role": "semantic",
+        "displayName": "Block Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#55160c",
+          "#7a271a",
+          "#912018",
+          "#b42318",
+          "#d92d20",
+          "#f97066",
+          "#fecdca",
+          "#fef3f2"
+        ]
+      },
+      "block-soft": {
+        "role": "semantic",
+        "displayName": "Block Tint",
+        "canonical": "#fef3f2"
+      },
+      "unknown": {
+        "role": "semantic",
+        "displayName": "Unknown Amber",
+        "canonical": "#a15c07",
+        "tonalRamp": [
+          "#4e1d09",
+          "#7a2e0e",
+          "#93370d",
+          "#a15c07",
+          "#dc6803",
+          "#fdb022",
+          "#fedf89",
+          "#fffaeb"
+        ]
+      },
+      "unknown-soft": {
+        "role": "semantic",
+        "displayName": "Unknown Tint",
+        "canonical": "#fffaeb"
+      },
+      "pass": {
+        "role": "semantic",
+        "displayName": "Pass Green",
+        "canonical": "#067647",
+        "tonalRamp": [
+          "#053321",
+          "#074d31",
+          "#085d3a",
+          "#067647",
+          "#079455",
+          "#47cd89",
+          "#abefc6",
+          "#ecfdf3"
+        ]
+      },
+      "pass-soft": {
+        "role": "semantic",
+        "displayName": "Pass Tint",
+        "canonical": "#ecfdf3"
+      }
+    },
+    "typographyMeta": {
+      "verdict": {
+        "displayName": "Verdict",
+        "purpose": "The BLOCK / PASS / UNKNOWN word on the audit stage (56px, 36px icon); medium 28px variant (22px icon) for the simulation before-verdict and the certificate claimed = recomputed pair."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Subject model name, the page h1."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "ModelVeto in the night band; the only 600 weight."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Lead reason under the verdict, max 72ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reason messages, inputs, primary buttons, stage tabs."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Secondary buttons, segmented options, path chips, in-panel section headings."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, meta lines, counts; sentence case."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Counts in the certificate replay stat grid; 22px, tabular, label below."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Ids, SHAs, hashes, slot ids, Cypher only (11-13px)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 12px 32px rgba(5,7,13,0.10), 0 1px 2px rgba(5,7,13,0.06)",
+        "purpose": "The subject panel floating on the night band's fade. Nowhere else."
+      },
+      {
+        "name": "thumb",
+        "value": "0 1px 2px rgba(16,24,40,0.08)",
+        "purpose": "Selected option of a light segmented control."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "All authored motion."
+      },
+      {
+        "name": "verdict-cascade",
+        "value": "420ms, 45ms per-letter stagger, translateY(0.35em) + blur(3px) to none",
+        "purpose": "Verdict word lands."
+      },
+      {
+        "name": "path-rise",
+        "value": "420ms, 120ms + 90ms per-chip stagger, translateY(8px) to none",
+        "purpose": "Traced-path chips land after the verdict."
+      },
+      {
+        "name": "stage-enter",
+        "value": "360ms, translateY(8px) to none",
+        "purpose": "Stage switch. All motion off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Brand Mark",
+      "kind": "brand",
+      "refersTo": "brand-mark",
+      "description": "Owner-supplied logo mark (frontend/public/brand/modelveto-mark-96.png) on a 36px white tile with a 10px radius in the night band, beside the two-tone wordmark (Model white, Veto sky). Light grounds only; never recolored or redrawn.",
+      "html": "<span class=\"ds-brand\"><span class=\"ds-brand-tile\"><img src=\"/brand/modelveto-mark-96.png\" alt=\"\" width=\"28\" height=\"28\"></span><span class=\"ds-wordmark\">Model<span>Veto</span></span></span>",
+      "css": ".ds-brand{display:inline-flex;align-items:center;gap:12px}.ds-brand-tile{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#fff}.ds-wordmark{font:600 19px/1 'Geist Variable',sans-serif;letter-spacing:-0.015em;color:#fff}.ds-wordmark span{color:#0ea5e9}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action per view, e.g. Run audit. Its label carries state: Running, Waiting for backend, Retry in Ns.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polygon points=\"6 3 20 12 6 21 6 3\"/></svg>Run audit</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 8px; background: #111827; color: #fff; font: 500 14px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s, transform .15s; } .ds-btn-primary:hover { background: rgb(17 24 39 / 0.9); } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet alternative actions: Edit, Simulate, Reconnect, Explore real evidence offline.",
+      "html": "<button class=\"ds-btn-secondary\">Open real evidence</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border: 0; border-radius: 8px; background: #fff; color: #111827; box-shadow: inset 0 0 0 1px rgb(17 24 39 / 0.14); font: 400 13px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s; } .ds-btn-secondary:hover { background: #f5f7fa; } .ds-btn-secondary:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; }"
+    },
+    {
+      "name": "Sky Action",
+      "kind": "button",
+      "refersTo": "link-action",
+      "description": "Inline path-following action, e.g. Trace 2 hops, example presets.",
+      "html": "<button class=\"ds-sky-action\">Trace 2 hops <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-sky-action { display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #0369a1; font: 400 13px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s; } .ds-sky-action:hover { background: #eaf6fd; } .ds-sky-action:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field; ids set in mono.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Application</span><input class=\"ds-input ds-mono\" value=\"app:demo-local-assistant\"></label>",
+      "css": ".ds-field { display: block; width: 320px; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-field-label { display: block; margin-bottom: 6px; font-size: 12px; color: #667085; } .ds-input { box-sizing: border-box; width: 100%; height: 40px; padding: 0 12px; border: 1px solid rgb(17 24 39 / 0.14); border-radius: 8px; background: #fff; color: #111827; font-size: 14px; transition: border-color .15s; } .ds-input:hover { border-color: rgb(17 24 39 / 0.25); } .ds-input:focus-visible { border-color: #0ea5e9; outline: 2px solid #0ea5e9; outline-offset: 2px; } .ds-mono { font-family: 'Geist Mono Variable', ui-monospace, Consolas, monospace; font-size: 13px; }"
+    },
+    {
+      "name": "Stage Navigation",
+      "kind": "nav",
+      "refersTo": "stage-tab",
+      "description": "AUDIT / EXPLAIN / REPLACE / VERIFY tabs on the night band.",
+      "html": "<nav class=\"ds-stages\"><ol><li><button class=\"ds-stage\" aria-current=\"step\"><span class=\"ds-num ds-num-active\">1</span>Audit</button></li><li><button class=\"ds-stage\"><span class=\"ds-num\">2</span>Explain</button></li><li><button class=\"ds-stage\"><span class=\"ds-num\">3</span>Replace</button></li><li><button class=\"ds-stage\"><span class=\"ds-num\">4</span>Verify</button></li></ol></nav>",
+      "css": ".ds-stages { background: #05070d; padding: 16px; display: inline-block; } .ds-stages ol { display: flex; gap: 4px; margin: 0; padding: 4px; list-style: none; border-radius: 12px; background: #070b16; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1); } .ds-stage { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: rgb(255 255 255 / 0.75); font: 400 14px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s, color .15s; } .ds-stage:hover { background: rgb(255 255 255 / 0.1); color: #fff; } .ds-stage[aria-current] { background: #fff; color: #111827; } .ds-stage:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; } .ds-num { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 9999px; font-size: 11px; font-variant-numeric: tabular-nums; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.35); } .ds-num-active { background: #0ea5e9; color: #fff; box-shadow: none; }"
+    },
+    {
+      "name": "Traced Path",
+      "kind": "chip",
+      "refersTo": "path-chip",
+      "description": "Signature: the ancestry path, star to star, ending at the offending node.",
+      "html": "<ol class=\"ds-path\"><li><button class=\"ds-chip\"><i class=\"ds-star\"></i>OneLLM-Doey-V1</button></li><li aria-hidden=\"true\" class=\"ds-link\"></li><li><button class=\"ds-chip ds-chip-end\"><i class=\"ds-star ds-star-end\"></i>Llama-3.2-1B-Instruct</button></li></ol>",
+      "css": ".ds-path { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; } .ds-chip { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 10px; border: 0; border-radius: 8px; background: transparent; color: #111827; font: 400 13px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s; } .ds-chip:hover { background: #f5f7fa; } .ds-chip:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; } .ds-chip-end { background: #eaf6fd; color: #0369a1; } .ds-chip-end:hover { background: #eaf6fd; } .ds-star { width: 8px; height: 8px; border-radius: 9999px; box-shadow: inset 0 0 0 2px #0ea5e9; } .ds-star-end { background: #0ea5e9; } .ds-link { width: 24px; height: 2px; margin: 0 4px; border-radius: 9999px; background: #0ea5e9; }"
+    },
+    {
+      "name": "Verdict Badge",
+      "kind": "chip",
+      "refersTo": "badge-block",
+      "description": "Verdict or severity: word + icon + tone, never color alone.",
+      "html": "<span class=\"ds-badge ds-badge-block\" role=\"status\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m4.9 4.9 14.2 14.2\"/></svg>BLOCK</span> <span class=\"ds-badge ds-badge-pass\" role=\"status\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>PASS</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 6px; font: 500 13px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-badge-block { background: #fef3f2; color: #b42318; box-shadow: inset 0 0 0 1px rgb(180 35 24 / 0.2); } .ds-badge-pass { background: #ecfdf3; color: #067647; box-shadow: inset 0 0 0 1px rgb(6 118 71 / 0.2); }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat bordered container for every stage section.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-h\">Other reasons <span>4</span></h2><p class=\"ds-panel-p\">Undeclared root, 1 gap.</p></section>",
+      "css": ".ds-panel { width: 360px; padding: 24px 32px; border: 1px solid rgb(17 24 39 / 0.08); border-radius: 16px; background: #fff; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-panel-h { display: flex; justify-content: space-between; margin: 0 0 8px; font-size: 13px; font-weight: 400; color: #667085; } .ds-panel-h span { font-variant-numeric: tabular-nums; } .ds-panel-p { margin: 0; font-size: 14px; color: #111827; }"
+    },
+    {
+      "name": "Night Band",
+      "kind": "custom",
+      "refersTo": "night",
+      "description": "Signature, user-pinned: static starfield fading from night through sky into white.",
+      "html": "<div class=\"ds-night\"><svg class=\"ds-stars\" viewBox=\"0 0 400 140\" preserveAspectRatio=\"xMidYMin slice\" aria-hidden=\"true\"><circle cx=\"30\" cy=\"20\" r=\"1.4\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"90\" cy=\"45\" r=\".6\" fill=\"#fff\" opacity=\".6\"/><circle cx=\"160\" cy=\"15\" r=\".5\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"220\" cy=\"60\" r=\".7\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"300\" cy=\"30\" r=\"1.2\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"360\" cy=\"55\" r=\".5\" fill=\"#fff\" opacity=\".45\"/></svg></div>",
+      "css": ".ds-night { position: relative; width: 400px; height: 140px; background: linear-gradient(180deg, #05070d 0%, #070b16 30%, #0d1b33 52%, #1f4f7a 70%, #7cc8ee 86%, #ffffff 100%); overflow: hidden; } .ds-stars { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 45%, transparent 78%); mask-image: linear-gradient(180deg, #000 0%, #000 45%, transparent 78%); }"
+    },
+    {
+      "name": "Backend Connecting Strip",
+      "kind": "custom",
+      "refersTo": "status-strip-connecting",
+      "description": "Shown while the backend wakes; offers the offline evidence escape.",
+      "html": "<div class=\"ds-strip\" role=\"status\"><p><svg class=\"ds-spin\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-6.219-8.56\"/></svg>Starting the backend <span>· attempt 2 of 6</span></p><button class=\"ds-strip-btn\">Explore real evidence offline</button></div>",
+      "css": ".ds-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; width: 640px; padding: 12px 16px; border-radius: 12px; background: #eaf6fd; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-strip p { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; color: #111827; } .ds-strip p span { color: #4b5565; } .ds-spin { color: #0369a1; animation: ds-rot 1s linear infinite; } @keyframes ds-rot { to { transform: rotate(360deg); } } .ds-strip-btn { height: 36px; padding: 0 12px; border: 0; border-radius: 8px; background: #fff; color: #111827; box-shadow: inset 0 0 0 1px rgb(17 24 39 / 0.14); font: 400 13px/1 'Geist Variable', ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color .15s; } .ds-strip-btn:hover { background: #f5f7fa; } .ds-strip-btn:focus-visible { outline: 2px solid #0ea5e9; outline-offset: 2px; } @media (prefers-reduced-motion: reduce) { .ds-spin { animation: none; } }"
+    },
+    {
+      "name": "Rollback Hash Figure",
+      "kind": "custom",
+      "refersTo": "hash-chip",
+      "description": "Before / during / after store hashes; matching before and after chips turn sky-soft.",
+      "html": "<figure class=\"ds-hash\"><ol><li class=\"ds-hchip ds-hmatch\"><span>Before</span><b>3f9a1c07e2</b></li><li class=\"ds-harrow\" aria-hidden=\"true\">&rarr;</li><li class=\"ds-hchip\"><span>During</span><b>b81d55a04c</b></li><li class=\"ds-harrow\" aria-hidden=\"true\">&rarr;</li><li class=\"ds-hchip ds-hmatch\"><span>After</span><b>3f9a1c07e2</b></li></ol><figcaption>Store hash before and after match; it changed only inside the transaction</figcaption></figure>",
+      "css": ".ds-hash { width: 420px; margin: 0; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-hash ol { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; } .ds-hchip { min-width: 0; padding: 10px 12px; border-radius: 12px; background: #f5f7fa; } .ds-hchip span { display: block; font-size: 12px; color: #667085; } .ds-hchip b { display: block; margin-top: 2px; font: 400 13px/1.3 'Geist Mono Variable', ui-monospace, Consolas, monospace; color: #111827; overflow: hidden; text-overflow: ellipsis; } .ds-hmatch { background: #eaf6fd; box-shadow: inset 0 0 0 1px rgb(14 165 233 / 0.3); } .ds-harrow { color: #667085; font-size: 14px; } .ds-hash figcaption { margin-top: 8px; font-size: 12px; color: #667085; }"
+    },
+    {
+      "name": "Replay Stat Grid",
+      "kind": "card",
+      "refersTo": "stat-cell",
+      "description": "Certificate replay counts: 22px tabular figures over 12px labels, hairline-gapped cells.",
+      "html": "<dl class=\"ds-stats\"><div><dt>Evidence</dt><dd>14</dd></div><div><dt>Claims</dt><dd>9</dd></div><div><dt>Policy rules</dt><dd>4</dd></div></dl>",
+      "css": ".ds-stats { display: flex; flex-wrap: wrap; gap: 1px; width: 480px; margin: 0; overflow: hidden; border: 1px solid rgb(17 24 39 / 0.08); border-radius: 12px; background: rgb(17 24 39 / 0.08); font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; } .ds-stats div { display: flex; flex-direction: column-reverse; flex: 1 1 30%; min-width: 128px; padding: 12px 16px; background: #fff; } .ds-stats dt { margin-top: 6px; font-size: 12px; color: #667085; } .ds-stats dd { margin: 0; font-size: 22px; line-height: 1; font-weight: 500; font-variant-numeric: tabular-nums; color: #111827; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Lineage Under a Night Sky",
+    "overview": "A white work surface under one night band. A model's ancestry is read like a constellation, star to star, and the verdict is read off the line. The page is quiet: ink text on white, hairlines at 8%, toned semantic color for verdicts, and a single sky-blue accent that only ever means \"this is the traced path, the selection, focus, or where you are\".\n\nDensity is that of a working tool, not a landing page: 13-14px controls, sentence case, weights 400-600, minimal copy. Hierarchy comes from scale (a 56px verdict word against 14px body) rather than from color or decoration. The night band at the top (user-pinned) is the one atmospheric element; everything below it is plain paper.",
+    "keyCharacteristics": [
+      "One night band at the top, black to navy to sky to white, with static white stars.",
+      "White paper with ink text and 8% hairlines; flat, bordered panels.",
+      "Sky blue is the only accent and is reserved for path, selection, focus and active stage.",
+      "Verdicts carry an icon and the word as well as color; never color alone.",
+      "Geist for UI, Geist Mono only for ids, hashes and Cypher."
+    ],
+    "rules": [
+      {
+        "name": "The One Sky Rule",
+        "body": "Sky appears only for the traced path, the selection, focus, the active stage, and the state the user is waiting on or checking (the backend-connecting strip, matching before/after hashes). A sky-colored thing is always something the user is following, has chosen, or is waiting for.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sky-Ink Rule",
+        "body": "Sky blue (`sky`) never sets text on white; text in the accent uses `sky-ink`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never-Color-Alone Rule",
+        "body": "A verdict is always the word plus its icon (CircleSlash, CircleAlert, CircleCheck, Info, 1.5 stroke) plus the tone.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono-Is-Data Rule",
+        "body": "Geist Mono sets only identifiers, hashes and Cypher. Prose and labels are always Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Counts and version strings use `font-variant-numeric: tabular-nums`.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Float Rule",
+        "body": "Only the subject panel floats. Every other container is a bordered flat panel.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep sky for the traced path, selection, focus, the active stage and the state being waited on or checked, and use `sky-ink` whenever the accent is text.",
+      "**Do** pair every verdict tone with its word and icon; where only the icon shows (requirement checks), carry the word as screen-reader text and title.",
+      "**Do** label synthetic data with the amber soft \"Synthetic\" tag wherever it appears.",
+      "**Do** set ids, SHAs and Cypher in Geist Mono and everything else in Geist, sentence case, weights 400-600.",
+      "**Do** keep containers flat and bordered (`line`, 16px radius); only the subject panel floats.",
+      "**Do** put transient state into the primary button's label (\"Waiting for backend\", \"Retry in Ns\") instead of adding controls."
+    ],
+    "donts": [
+      "**Don't** add a second accent hue or use semantic red/amber/green for decoration.",
+      "**Don't** use uppercase, letter-spaced labels or kicker lines above headings.",
+      "**Don't** animate the night band or add effects beyond the verdict cascade and path rise.",
+      "**Don't** add shadows to ordinary panels or cards."
+    ]
+  }
+}

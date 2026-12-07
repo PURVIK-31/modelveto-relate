@@ -1,0 +1,44 @@
+{
+  "format": "mv-store-manifest/1",
+  "store": "data/modelveto.rl",
+  "corpus": "real",
+  "engine_version": "0.3.0",
+  "schema_version": "mv-graph/0.2",
+  "built_from": {
+    "evidence_snapshot": "data/evidence/canonical/modelveto-evidence-2026-12-06-coverage.json",
+    "evidence_snapshot_sha256": "b406350883233ba20ec7c3a21799183dbc2dff6af18137d625b9457a58a3ecc1",
+    "sources": [
+      "feasibility-2026-12-06.json",
+      "feasibility-targeted-2026-12-06.json",
+      "integration-validation-2026-12-06.json",
+      "replacement-candidates-2026-12-06.json",
+      "public-demo-v1.json (new repositories only)",
+      "publisher-origin/records-2026-12-06.json",
+      "model-coverage-2026-12-06.json (bounded live capture: 68 pinned revisions, 21 GGUF headers; new repositories + artifacts on identical existing revisions)",
+      "publisher-origin/records-2026-12-06-coverage.json (21 reviewed publisher declarations after the final evidence review: 16 pretraining_declared, 5 training_mentioned; 2 withdrawn)"
+    ],
+    "supersedes": {
+      "evidence_snapshot": "data/evidence/canonical/modelveto-evidence-2026-12-06.json",
+      "evidence_snapshot_sha256": "0501f930b180cacc3d3eb06ec2d4393899ac3c8410a8a31a9f6e2a9780a45e0c",
+      "logical_snapshot_sha256": "1e06fbb3a4d9e8e9b8c466a50bdacaf25170a2298b78aabf73d84cfe40dc1a23",
+      "available_at": "git tag v0.1.0-mvp / commit bbc9b16"
+    }
+  },
+  "logical_snapshot_sha256": "f3f5580d016b7f87a0bfba17ff57eca9b866a1455aeacebdd0443a349c25af39",
+  "counts": {
+    "repositories": 314,
+    "revisions": 253,
+    "artifacts": 39,
+    "evidence": 6027,
+    "license_claims": 470,
+    "ancestry_claims": 438,
+    "foundation_claims": 25,
+    "derived_from": 292,
+    "gaps": 164,
+    "applications": 0,
+    "slots": 0
+  },
+  "rebuild": "cd backend && uv run python -m app.evidence.corpus --store ../data/modelveto.rl --force --evidence-snapshot ../data/evidence/canonical/modelveto-evidence-2026-12-06-coverage.json",
+  "check": "cd backend && uv run python -m app.graph.snapshot ../data/modelveto.rl",
+  "note": "Real public evidence only: no application wiring, no synthetic records. The .rl bytes differ between builds; reproducibility is the logical snapshot (all nodes, relationships and properties). No organization-registry (illustrative) data: data/org-registries/ is applied only in rolled-back transactions (D-035)."
+}

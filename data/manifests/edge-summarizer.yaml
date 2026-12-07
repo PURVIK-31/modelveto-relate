@@ -1,0 +1,19 @@
+# Illustrative application wiring (synthetic: true) over REAL captured model evidence (model-coverage scenario 2).
+# The application is invented; every model fact comes from pinned Hugging Face evidence in data/modelveto.rl.
+# Requirements use only constraints the captured evidence can check (task, architecture, parameter budget, format).
+application:
+  id: app:edge-summarizer
+  name: Edge summarizer (illustrative wiring)
+  description: On-device summarizer shipping a ~2.6B GGUF; llama.cpp runtime supports several architectures.
+  synthetic: true
+slots:
+  - name: summarize
+    model:
+      repo_id: bartowski/gemma-2-2b-it-GGUF
+      revision: '855f67caed130e1befc571b52bd181be2e858883'
+      artifact: gemma-2-2b-it-Q4_K_M.gguf
+    requirements:
+      task: text-generation
+      allowed_architectures: ["gemma2", "llama", "qwen2", "qwen3", "phi3", "olmo2"]
+      max_params: 3000000000
+      allowed_formats: ["gguf"]
